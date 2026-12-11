@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AxomPrep — Assam competitive exam mock tests, question banks and explanations in English, Assamese and Hindi.">
+  <title>AxomPrep 2.0 — Assam Exam Preparation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="AxomPrep home"><span class="brand-mark">A</span><span>Axom<span class="brand-accent">Prep</span><small>ASSAM EXAM PREPARATION</small></span></a>
+  <nav class="main-nav">
+    <a href="#tests" data-i18n="navTests">Mock Tests</a><a href="#banks" data-i18n="navBanks">Question Banks</a><a href="#plans" data-i18n="navPlans">Plans</a>
+  </nav>
+  <div class="top-actions">
+    <select id="language" aria-label="Select language"><option value="en">English</option><option value="as">অসমীয়া</option><option value="hi">हिन्दी</option></select>
+    <button class="btn btn-outline" id="adminOpen" data-i18n="adminLogin">Admin</button>
+    <button class="btn btn-primary" id="studentSignIn" data-i18n="signIn">Sign in</button>
+  </div>
+  <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="live-dot"></span><span data-i18n="heroEyebrow">YOUR ASSAM EXAM COMPANION</span></div>
+      <h1 data-i18n="heroTitle">Prepare smarter.<br><em>Achieve more.</em></h1>
+      <p data-i18n="heroDesc">Practice exam-focused mock tests, strengthen concepts with question banks and learn from clear explanations — in your language.</p>
+      <div class="hero-buttons"><a class="btn btn-primary btn-large" href="#tests" data-i18n="exploreTests">Explore mock tests →</a><a class="btn btn-light btn-large" href="#banks" data-i18n="browseBanks">Browse question banks</a></div>
+      <div class="hero-proof"><div class="avatar-stack"><span>A</span><span>অ</span><span>अ</span></div><span data-i18n="heroProof">Built for Assam aspirants • Learn at your pace</span></div>
+    </div>
+    <div class="hero-art">
+      <div class="art-glow"></div><div class="exam-card">
+        <div class="exam-card-top"><span class="mini-logo">A</span><span>AXOMPREP / PRACTICE</span><span class="pill pill-green">LIVE</span></div>
+        <div class="exam-card-title">ADRE Grade III</div><div class="exam-meta">Mock Test 01 <span>•</span> 100 Questions <span>•</span> 120 min</div>
+        <div class="progress-label"><span>YOUR PREPARATION</span><b>78%</b></div><div class="progress"><i></i></div>
+        <div class="mini-question"><b>Q. 01</b><p>Which river is known as the lifeline of Assam?</p><div class="mini-option selected">Brahmaputra <span>✓</span></div><div class="mini-option">Barak</div><div class="mini-option">Subansiri</div></div>
+        <div class="exam-card-bottom"><span>✦ Learn. Practice. Improve.</span><span>01 / 100</span></div>
+      </div>
+      <div class="float-note note-one">📚 <b>3 languages</b><small>English • অসমীয়া • हिन्दी</small></div>
+      <div class="float-note note-two">✓ <b>Instant explanations</b><small>Understand every answer</small></div>
+    </div>
+  </section>
+
+  <section class="stats-strip"><div><b>7+</b><span>Assam exam categories</span></div><div><b>3</b><span>Learning languages</span></div><div><b>Free + Pro</b><span>Flexible practice access</span></div><div><b>24/7</b><span>Self-paced learning</span></div></section>
+
+  <section class="section" id="tests">
+    <div class="section-heading"><div><span class="eyebrow">PRACTICE WITH PURPOSE</span><h2 data-i18n="testsTitle">Popular mock test series</h2><p data-i18n="testsDesc">Choose your target exam and start preparing today.</p></div><a href="#all-tests" class="text-link" data-i18n="viewAll">View all tests →</a></div>
+    <div class="filter-row" id="testFilters">
+      <button class="filter active" data-filter="All">All exams</button><button class="filter" data-filter="ADRE">ADRE</button><button class="filter" data-filter="Assam Police">Assam Police</button><button class="filter" data-filter="Forest">Forest</button><button class="filter" data-filter="TET">TET</button><button class="filter" data-filter="APSC">APSC</button><button class="filter" data-filter="Other">Other</button>
+    </div>
+    <div class="test-grid" id="testGrid"></div>
+  </section>
+
+  <section class="bank-section" id="banks"><div class="section">
+    <div class="section-heading"><div><span class="eyebrow">BUILD YOUR FOUNDATION</span><h2 data-i18n="banksTitle">Explore Assam question banks</h2><p data-i18n="banksDesc">Topic-wise practice for the subjects that matter.</p></div></div>
+    <div class="bank-grid" id="bankGrid"></div>
+  </div></section>
+
+  <section class="section feature-section"><div class="feature-copy"><span class="eyebrow">MORE THAN A MOCK TEST</span><h2>Every attempt is a step forward.</h2><p>Timed practice, answer review and simple explanations help you understand your strengths and work on weak areas.</p><ul class="feature-list"><li><span>✓</span> Timed tests with question navigation</li><li><span>✓</span> Review answers with explanations</li><li><span>✓</span> Free and premium learning paths</li><li><span>✓</span> English, Assamese and Hindi interface</li></ul></div><div class="feature-panel"><div class="score-head"><span>YOUR MOCK TEST SUMMARY</span><span class="pill pill-green">SAMPLE</span></div><div class="score-number">82<span>/100</span></div><div class="score-caption">Practice score</div><div class="score-bars"><div><span>Correct</span><b>82%</b><i><em style="width:82%"></em></i></div><div><span>Incorrect</span><b>12%</b><i><em class="bar-orange" style="width:12%"></em></i></div><div><span>Unattempted</span><b>6%</b><i><em class="bar-grey" style="width:6%"></em></i></div></div><div class="score-foot">Keep going — consistency makes the difference.</div></div></section>
+
+  <section class="plans-section" id="plans"><div class="section">
+    <div class="section-heading centered"><div><span class="eyebrow">CHOOSE YOUR PREPARATION PATH</span><h2 data-i18n="plansTitle">Start free. Go further with Pro.</h2><p data-i18n="plansDesc">Access essential practice for free or unlock premium test series.</p></div></div>
+    <div class="plans-grid">
+      <article class="plan-card"><span class="plan-label">STARTER</span><h3>Free</h3><p class="plan-price">₹0 <small>/ forever</small></p><p>Build your routine with selected practice resources.</p><ul><li>Selected mock tests</li><li>Topic-wise question banks</li><li>Answer explanations</li><li>3 language interface</li></ul><button class="btn btn-outline btn-block" onclick="showToast('Free tests are ready to explore.')">Start practising</button></article>
+      <article class="plan-card plan-pro"><div class="popular-tag">POPULAR</div><span class="plan-label">AXOMPREP PRO</span><h3>Pro Access</h3><p class="plan-price">₹299 <small>/ demo price</small></p><p>Unlock the complete practice library for your target exam.</p><ul><li>All premium mock test series</li><li>Full topic-wise question banks</li><li>Detailed answer explanations</li><li>New practice sets as added</li></ul><button class="btn btn-primary btn-block" id="buyPro">Unlock Pro access</button><small class="demo-note">Demo checkout only — no payment is collected.</small></article>
+    </div>
+  </div></section>
+  <section class="cta-band"><div><span class="eyebrow">YOUR NEXT STEP STARTS HERE</span><h2>Make your preparation count.</h2></div><a href="#tests" class="btn btn-white btn-large">Find your mock test →</a></section>
+</main>
+
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">A</span><span>Axom<span class="brand-accent">Prep</span><small>ASSAM EXAM PREPARATION</small></span></a><p>Practice with purpose. Prepare with confidence.</p><div>© <span id="year"></span> AxomPrep. Educational practice platform.</div></footer>
+
+<div class="modal-backdrop hidden" id="quizModal"><div class="modal quiz-modal"><button class="modal-close" data-close="quizModal">×</button><div id="quizContent"></div></div></div>
+<div class="modal-backdrop hidden" id="adminModal"><div class="modal admin-modal"><button class="modal-close" data-close="adminModal">×</button><div id="adminContent"></div></div></div>
+<div class="modal-backdrop hidden" id="signInModal"><div class="modal small-modal"><button class="modal-close" data-close="signInModal">×</button><h2>Student sign in</h2><p class="muted">Account sign-in is a demo in this static version.</p><label>Email address<input type="email" placeholder="you@example.com"></label><button class="btn btn-primary btn-block" onclick="showToast('Student accounts require backend setup.')">Continue</button></div></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
