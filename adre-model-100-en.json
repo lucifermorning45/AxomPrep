@@ -1,0 +1,1709 @@
+{
+  "title": "AxomPrep ADRE Original Model Question Bank — English",
+  "version": "1.0.0",
+  "language": "English",
+  "question_count": 100,
+  "note": "Original model questions for practice. Not an official paper and not copied from the uploaded sample papers or commercial books. Verify current exam syllabus and official notifications.",
+  "questions": [
+    {
+      "id": "adre-en-001",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Assam History",
+      "difficulty": "easy",
+      "question": "Who founded the Ahom kingdom in the Brahmaputra Valley?",
+      "options": [
+        "Sukaphaa",
+        "Suhungmung",
+        "Rudra Singha",
+        "Lachit Borphukan"
+      ],
+      "answer": 0,
+      "explanation": "Sukaphaa entered the Brahmaputra Valley in 1228 and established the Ahom polity.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-002",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Assam History",
+      "difficulty": "easy",
+      "question": "The Battle of Saraighat (1671) was fought mainly between the Ahoms and the:",
+      "options": [
+        "Bengal Sultanate",
+        "Mughal Empire",
+        "British East India Company",
+        "Koch kingdom"
+      ],
+      "answer": 1,
+      "explanation": "The Ahom forces resisted the Mughal campaign at Saraighat on the Brahmaputra.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-003",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Assam History",
+      "difficulty": "easy",
+      "question": "Who led the Ahom forces at the Battle of Saraighat?",
+      "options": [
+        "Piyali Phukan",
+        "Lachit Borphukan",
+        "Chilarai",
+        "Momai Tamuli Borbarua"
+      ],
+      "answer": 1,
+      "explanation": "Lachit Borphukan commanded the Ahom forces during the 1671 battle.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-004",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Assam History",
+      "difficulty": "easy",
+      "question": "The Treaty of Yandabo was signed in:",
+      "options": [
+        "1816",
+        "1826",
+        "1833",
+        "1857"
+      ],
+      "answer": 1,
+      "explanation": "The treaty of 24 February 1826 ended the First Anglo-Burmese War and brought Assam under British control.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-005",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Assam History",
+      "difficulty": "medium",
+      "question": "The Assam Association was formed in:",
+      "options": [
+        "1885",
+        "1903",
+        "1919",
+        "1926"
+      ],
+      "answer": 1,
+      "explanation": "The Assam Association was established in 1903 as an important early political organisation.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-006",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Assam History",
+      "difficulty": "medium",
+      "question": "The first session of the Assam Association was held at:",
+      "options": [
+        "Guwahati",
+        "Dibrugarh",
+        "Jorhat",
+        "Tezpur"
+      ],
+      "answer": 1,
+      "explanation": "The Association held its first session at Dibrugarh in 1905.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-007",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Assam History",
+      "difficulty": "hard",
+      "question": "Who is widely associated with the first secretaryship of the Assam Association?",
+      "options": [
+        "Manik Chandra Baruah",
+        "Tarun Ram Phukan",
+        "Nabin Chandra Bordoloi",
+        "Gopinath Bordoloi"
+      ],
+      "answer": 0,
+      "explanation": "Manik Chandra Baruah served as the first secretary of the Assam Association.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-008",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Assam History",
+      "difficulty": "hard",
+      "question": "The Moamoria rebellion began during the reign of which Ahom ruler?",
+      "options": [
+        "Rudra Singha",
+        "Lakshmi Singha",
+        "Siva Singha",
+        "Gadadhar Singha"
+      ],
+      "answer": 1,
+      "explanation": "The rebellion began in 1769 during the reign of Lakshmi Singha.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-009",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Assam History",
+      "difficulty": "medium",
+      "question": "Which Ahom ruler is associated with the expansion of the kingdom westward in the 16th century?",
+      "options": [
+        "Suhungmung",
+        "Sukaphaa",
+        "Purandar Singha",
+        "Jayadhwaj Singha"
+      ],
+      "answer": 0,
+      "explanation": "Suhungmung, also known as Dihingia Raja, expanded Ahom influence substantially.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-010",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Assam History",
+      "difficulty": "hard",
+      "question": "The capital of the Ahom kingdom was shifted to Rangpur by:",
+      "options": [
+        "Rudra Singha",
+        "Sukaphaa",
+        "Pratap Singha",
+        "Chakradhwaj Singha"
+      ],
+      "answer": 0,
+      "explanation": "Rudra Singha established Rangpur as the Ahom capital in the early 18th century.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-011",
+      "exam": "ADRE",
+      "subject": "Assam Geography",
+      "topic": "Assam Geography",
+      "difficulty": "easy",
+      "question": "Which is the principal river flowing through the Brahmaputra Valley?",
+      "options": [
+        "Barak",
+        "Brahmaputra",
+        "Teesta",
+        "Subarnarekha"
+      ],
+      "answer": 1,
+      "explanation": "The Brahmaputra is the principal river system of the valley and shapes much of Assam.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-012",
+      "exam": "ADRE",
+      "subject": "Assam Geography",
+      "topic": "Assam Geography",
+      "difficulty": "easy",
+      "question": "Majuli is located in the river:",
+      "options": [
+        "Barak",
+        "Brahmaputra",
+        "Manas",
+        "Dibang"
+      ],
+      "answer": 1,
+      "explanation": "Majuli is a river island in the Brahmaputra in Assam.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-013",
+      "exam": "ADRE",
+      "subject": "Assam Geography",
+      "topic": "Assam Geography",
+      "difficulty": "easy",
+      "question": "The Barak Valley is located in which part of Assam?",
+      "options": [
+        "Northern",
+        "Western",
+        "Southern",
+        "Central"
+      ],
+      "answer": 2,
+      "explanation": "The Barak Valley lies in southern Assam and includes Cachar, Hailakandi and Sribhumi (formerly Karimganj).",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-014",
+      "exam": "ADRE",
+      "subject": "Assam Geography",
+      "topic": "Assam Geography",
+      "difficulty": "easy",
+      "question": "Which national park in Assam is especially known for the greater one-horned rhinoceros?",
+      "options": [
+        "Dibru-Saikhowa",
+        "Kaziranga",
+        "Nameri",
+        "Dehing Patkai"
+      ],
+      "answer": 1,
+      "explanation": "Kaziranga is internationally recognised for its greater one-horned rhinoceros population.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-015",
+      "exam": "ADRE",
+      "subject": "Assam Geography",
+      "topic": "Assam Geography",
+      "difficulty": "medium",
+      "question": "The Brahmaputra enters Assam near which area?",
+      "options": [
+        "Sadiya",
+        "Dhubri",
+        "Silchar",
+        "Goalpara"
+      ],
+      "answer": 0,
+      "explanation": "The river enters the Assam valley near Sadiya after flowing through Arunachal Pradesh.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-016",
+      "exam": "ADRE",
+      "subject": "Assam Geography",
+      "topic": "Assam Geography",
+      "difficulty": "easy",
+      "question": "Which of these is a tributary of the Brahmaputra in Assam?",
+      "options": [
+        "Subansiri",
+        "Godavari",
+        "Mahanadi",
+        "Pennar"
+      ],
+      "answer": 0,
+      "explanation": "The Subansiri is a major northern tributary of the Brahmaputra.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-017",
+      "exam": "ADRE",
+      "subject": "Assam Geography",
+      "topic": "Assam Geography",
+      "difficulty": "medium",
+      "question": "Which national park is associated with the Manas River and the Bhutan border?",
+      "options": [
+        "Manas National Park",
+        "Orang National Park",
+        "Raimona National Park",
+        "Kaziranga National Park"
+      ],
+      "answer": 0,
+      "explanation": "Manas National Park lies along the Himalayan foothills adjoining Bhutan.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-018",
+      "exam": "ADRE",
+      "subject": "Assam Geography",
+      "topic": "Assam Geography",
+      "difficulty": "easy",
+      "question": "Deepor Beel, a Ramsar wetland, is near:",
+      "options": [
+        "Guwahati",
+        "Jorhat",
+        "Silchar",
+        "Dibrugarh"
+      ],
+      "answer": 0,
+      "explanation": "Deepor Beel is a freshwater wetland on the outskirts of Guwahati.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-019",
+      "exam": "ADRE",
+      "subject": "Assam Geography",
+      "topic": "Assam Geography",
+      "difficulty": "hard",
+      "question": "Which hill range lies along the southern edge of the Brahmaputra Valley in central Assam?",
+      "options": [
+        "Patkai",
+        "Barail",
+        "Garo",
+        "Aravalli"
+      ],
+      "answer": 1,
+      "explanation": "The Barail range forms part of the hill system south of the Brahmaputra Valley.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-020",
+      "exam": "ADRE",
+      "subject": "Assam Geography",
+      "topic": "Assam Geography",
+      "difficulty": "medium",
+      "question": "Assam shares an international boundary with:",
+      "options": [
+        "Nepal and Bhutan",
+        "Bhutan and Bangladesh",
+        "China and Myanmar",
+        "Bangladesh and Myanmar"
+      ],
+      "answer": 1,
+      "explanation": "Assam borders Bhutan to the north and Bangladesh to the southwest.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-021",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Assam Culture",
+      "difficulty": "easy",
+      "question": "Rongali Bihu is primarily associated with:",
+      "options": [
+        "Harvest after winter",
+        "Assamese New Year and spring",
+        "End of monsoon",
+        "Worship at harvest storage"
+      ],
+      "answer": 1,
+      "explanation": "Rongali or Bohag Bihu marks the Assamese New Year and the arrival of spring.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-022",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Assam Culture",
+      "difficulty": "easy",
+      "question": "Sattriya is a classical dance form associated with:",
+      "options": [
+        "Srimanta Sankardeva",
+        "Jyoti Prasad Agarwala",
+        "Lakshminath Bezbaroa",
+        "Bhupen Hazarika"
+      ],
+      "answer": 0,
+      "explanation": "Sattriya developed in the Vaishnavite monasteries (satras) established in the Sankardeva tradition.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-023",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Assam Culture",
+      "difficulty": "easy",
+      "question": "The traditional Assamese gamosa is commonly used as a:",
+      "options": [
+        "Ceremonial cloth and symbol of respect",
+        "Musical instrument",
+        "Type of boat",
+        "Traditional headgear only"
+      ],
+      "answer": 0,
+      "explanation": "The gamosa is a versatile cultural cloth offered as a mark of respect and used in daily and ceremonial life.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-024",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Assam Culture",
+      "difficulty": "easy",
+      "question": "Which musical instrument is commonly associated with Bihu performance?",
+      "options": [
+        "Pepa",
+        "Sitar",
+        "Santoor",
+        "Shehnai"
+      ],
+      "answer": 0,
+      "explanation": "The pepa, traditionally made from buffalo horn, is a distinctive Bihu instrument.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-025",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Assam Culture",
+      "difficulty": "easy",
+      "question": "The Ambubachi Mela is held at:",
+      "options": [
+        "Umananda Temple",
+        "Kamakhya Temple",
+        "Navagraha Temple",
+        "Hayagriva Madhava Temple"
+      ],
+      "answer": 1,
+      "explanation": "Ambubachi Mela is an annual festival at the Kamakhya Temple in Guwahati.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-026",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Assam Culture",
+      "difficulty": "medium",
+      "question": "Which text is associated with the devotional literary tradition of Srimanta Sankardeva?",
+      "options": [
+        "Kirtan Ghoxa",
+        "Buranji of Bengal",
+        "Arthashastra",
+        "Rajatarangini"
+      ],
+      "answer": 0,
+      "explanation": "Kirtan Ghoxa is a major devotional work associated with Sankardeva.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-027",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Assam Culture",
+      "difficulty": "easy",
+      "question": "The traditional Assamese handloom is particularly known for weaving:",
+      "options": [
+        "Muga and eri silk",
+        "Pashmina wool",
+        "Kanchipuram silk",
+        "Banarasi brocade only"
+      ],
+      "answer": 0,
+      "explanation": "Assam is noted for its silk traditions, especially muga, eri and pat.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-028",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Assam Culture",
+      "difficulty": "medium",
+      "question": "The term “Satra” in Assam most closely refers to a:",
+      "options": [
+        "Vaishnavite monastic institution",
+        "Military cantonment",
+        "Ancient port",
+        "Revenue court"
+      ],
+      "answer": 0,
+      "explanation": "Satras are institutional centres of the Neo-Vaishnavite movement in Assam.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-029",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Assam Culture",
+      "difficulty": "easy",
+      "question": "Which festival is commonly called the harvest festival celebrated in the month of Magh?",
+      "options": [
+        "Rongali Bihu",
+        "Kongali Bihu",
+        "Bhogali Bihu",
+        "Ali-Aye-Ligang"
+      ],
+      "answer": 2,
+      "explanation": "Bhogali or Magh Bihu is associated with harvest, feasting and community celebrations.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-030",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Assam Culture",
+      "difficulty": "medium",
+      "question": "Who composed the song “O Mur Apunar Desh”?",
+      "options": [
+        "Lakshminath Bezbaroa",
+        "Bhupen Hazarika",
+        "Bishnu Prasad Rabha",
+        "Jyoti Prasad Agarwala"
+      ],
+      "answer": 0,
+      "explanation": "Lakshminath Bezbaroa wrote “O Mur Apunar Desh”, which became Assam’s state anthem.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-031",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Indian Polity",
+      "difficulty": "easy",
+      "question": "Fundamental Rights are contained in which part of the Constitution of India?",
+      "options": [
+        "Part II",
+        "Part III",
+        "Part IV",
+        "Part IVA"
+      ],
+      "answer": 1,
+      "explanation": "Part III, Articles 12–35, contains the Fundamental Rights.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-032",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Indian Polity",
+      "difficulty": "easy",
+      "question": "Article 21 protects:",
+      "options": [
+        "Equality before law",
+        "Life and personal liberty",
+        "Freedom of religion only",
+        "Right to property"
+      ],
+      "answer": 1,
+      "explanation": "Article 21 states that no person shall be deprived of life or personal liberty except according to procedure established by law.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-033",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Indian Polity",
+      "difficulty": "easy",
+      "question": "The Finance Commission is provided for under:",
+      "options": [
+        "Article 148",
+        "Article 280",
+        "Article 324",
+        "Article 356"
+      ],
+      "answer": 1,
+      "explanation": "Article 280 provides for a Finance Commission constituted by the President.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-034",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Indian Polity",
+      "difficulty": "easy",
+      "question": "The Election Commission of India is provided for under:",
+      "options": [
+        "Article 280",
+        "Article 315",
+        "Article 324",
+        "Article 368"
+      ],
+      "answer": 2,
+      "explanation": "Article 324 vests the superintendence, direction and control of elections in the Election Commission.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-035",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Indian Polity",
+      "difficulty": "easy",
+      "question": "The Directive Principles of State Policy are contained in:",
+      "options": [
+        "Part III",
+        "Part IV",
+        "Part V",
+        "Part VI"
+      ],
+      "answer": 1,
+      "explanation": "Part IV (Articles 36–51) contains the Directive Principles of State Policy.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-036",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Indian Polity",
+      "difficulty": "medium",
+      "question": "Which constitutional amendment removed the right to property from the list of Fundamental Rights?",
+      "options": [
+        "42nd",
+        "44th",
+        "52nd",
+        "61st"
+      ],
+      "answer": 1,
+      "explanation": "The 44th Amendment (1978) removed Article 19(1)(f) and Article 31; property is now protected under Article 300A.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-037",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Indian Polity",
+      "difficulty": "easy",
+      "question": "The power to issue writs for enforcement of Fundamental Rights is expressly given to the Supreme Court by:",
+      "options": [
+        "Article 14",
+        "Article 19",
+        "Article 32",
+        "Article 226 only"
+      ],
+      "answer": 2,
+      "explanation": "Article 32 empowers the Supreme Court to issue writs for enforcement of Fundamental Rights.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-038",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Indian Polity",
+      "difficulty": "medium",
+      "question": "The concept of the “basic structure” limitation on Parliament’s amending power was laid down in:",
+      "options": [
+        "Kesavananda Bharati case",
+        "A.K. Gopalan case",
+        "Maneka Gandhi case",
+        "Golaknath case"
+      ],
+      "answer": 0,
+      "explanation": "The 1973 Kesavananda Bharati judgment held that Parliament cannot alter the Constitution’s basic structure.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-039",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Indian Polity",
+      "difficulty": "easy",
+      "question": "The minimum age to become a member of the Lok Sabha is:",
+      "options": [
+        "21 years",
+        "25 years",
+        "30 years",
+        "35 years"
+      ],
+      "answer": 1,
+      "explanation": "A Lok Sabha candidate must be at least 25 years old.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-040",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Indian Polity",
+      "difficulty": "easy",
+      "question": "Who appoints the Governor of a state in India?",
+      "options": [
+        "Chief Minister",
+        "President of India",
+        "Chief Justice of India",
+        "State Legislative Assembly"
+      ],
+      "answer": 1,
+      "explanation": "The President appoints the Governor under Article 155.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-041",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Indian Polity",
+      "difficulty": "medium",
+      "question": "The 73rd Constitutional Amendment is primarily related to:",
+      "options": [
+        "Municipalities",
+        "Panchayati Raj institutions",
+        "Anti-defection",
+        "GST"
+      ],
+      "answer": 1,
+      "explanation": "The 73rd Amendment gave constitutional status to Panchayati Raj institutions.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-042",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Indian Polity",
+      "difficulty": "easy",
+      "question": "The Comptroller and Auditor General of India is appointed by the:",
+      "options": [
+        "Prime Minister",
+        "President",
+        "Parliament",
+        "Chief Justice"
+      ],
+      "answer": 1,
+      "explanation": "The President appoints the CAG under Article 148.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-043",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Indian History",
+      "difficulty": "easy",
+      "question": "The Jallianwala Bagh massacre took place in:",
+      "options": [
+        "Lahore",
+        "Amritsar",
+        "Delhi",
+        "Kanpur"
+      ],
+      "answer": 1,
+      "explanation": "The massacre occurred at Jallianwala Bagh in Amritsar on 13 April 1919.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-044",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Indian History",
+      "difficulty": "easy",
+      "question": "The Quit India Movement was launched in:",
+      "options": [
+        "1920",
+        "1930",
+        "1942",
+        "1946"
+      ],
+      "answer": 2,
+      "explanation": "The Congress launched the Quit India Movement in August 1942.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-045",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Indian History",
+      "difficulty": "easy",
+      "question": "The Indian National Congress was founded in:",
+      "options": [
+        "1857",
+        "1885",
+        "1905",
+        "1919"
+      ],
+      "answer": 1,
+      "explanation": "The Indian National Congress was founded in 1885; its first session was held in Bombay.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-046",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Indian History",
+      "difficulty": "medium",
+      "question": "Who was the first President of the Indian National Congress?",
+      "options": [
+        "Dadabhai Naoroji",
+        "W.C. Bonnerjee",
+        "A.O. Hume",
+        "Surendranath Banerjee"
+      ],
+      "answer": 1,
+      "explanation": "Womesh Chunder Bonnerjee presided over the first Congress session in 1885.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-047",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Indian History",
+      "difficulty": "easy",
+      "question": "The Dandi March of 1930 was associated with protest against the:",
+      "options": [
+        "Land revenue",
+        "Salt tax",
+        "Rowlatt Act",
+        "Partition of Bengal"
+      ],
+      "answer": 1,
+      "explanation": "Gandhi’s Salt March challenged the British monopoly and tax on salt.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-048",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Indian History",
+      "difficulty": "medium",
+      "question": "The Permanent Settlement in Bengal was introduced by:",
+      "options": [
+        "Lord Wellesley",
+        "Lord Cornwallis",
+        "Lord Curzon",
+        "Warren Hastings"
+      ],
+      "answer": 1,
+      "explanation": "Lord Cornwallis introduced the Permanent Settlement in 1793.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-049",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Indian History",
+      "difficulty": "easy",
+      "question": "The first battle of Panipat (1526) was fought between Babur and:",
+      "options": [
+        "Rana Sanga",
+        "Ibrahim Lodi",
+        "Sher Shah Suri",
+        "Hemu"
+      ],
+      "answer": 1,
+      "explanation": "Babur defeated Ibrahim Lodi in 1526, establishing Mughal rule in northern India.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-050",
+      "exam": "ADRE",
+      "subject": "Indian Geography",
+      "topic": "Indian Geography",
+      "difficulty": "medium",
+      "question": "Which is the longest river in India by length within the country?",
+      "options": [
+        "Ganga",
+        "Godavari",
+        "Narmada",
+        "Krishna"
+      ],
+      "answer": 0,
+      "explanation": "The Ganga is generally identified as the longest river flowing within India.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-051",
+      "exam": "ADRE",
+      "subject": "Indian Geography",
+      "topic": "Indian Geography",
+      "difficulty": "medium",
+      "question": "The Tropic of Cancer passes through how many Indian states?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "The Tropic of Cancer passes through eight states in India.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-052",
+      "exam": "ADRE",
+      "subject": "Indian Geography",
+      "topic": "Indian Geography",
+      "difficulty": "easy",
+      "question": "Black soil is especially suitable for the cultivation of:",
+      "options": [
+        "Tea",
+        "Cotton",
+        "Jute",
+        "Rubber"
+      ],
+      "answer": 1,
+      "explanation": "Regur or black cotton soil retains moisture and is well suited to cotton.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-053",
+      "exam": "ADRE",
+      "subject": "Indian Geography",
+      "topic": "Indian Geography",
+      "difficulty": "easy",
+      "question": "The Western Ghats run roughly parallel to India’s:",
+      "options": [
+        "Eastern coast",
+        "Western coast",
+        "Northern border",
+        "Indo-Gangetic plain"
+      ],
+      "answer": 1,
+      "explanation": "The Western Ghats form a north–south mountain chain parallel to the western coast.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-054",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "General Science",
+      "difficulty": "easy",
+      "question": "The SI unit of force is:",
+      "options": [
+        "Joule",
+        "Newton",
+        "Watt",
+        "Pascal"
+      ],
+      "answer": 1,
+      "explanation": "Force is measured in newtons (N).",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-055",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "General Science",
+      "difficulty": "easy",
+      "question": "Which gas do green plants absorb during photosynthesis?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "answer": 2,
+      "explanation": "Plants use carbon dioxide and water to produce carbohydrates during photosynthesis.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-056",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "General Science",
+      "difficulty": "easy",
+      "question": "The normal boiling point of pure water at standard atmospheric pressure is:",
+      "options": [
+        "0°C",
+        "50°C",
+        "100°C",
+        "150°C"
+      ],
+      "answer": 2,
+      "explanation": "At 1 atmosphere, pure water boils at 100°C.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-057",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "General Science",
+      "difficulty": "easy",
+      "question": "Which part of the human cell contains most of its genetic material?",
+      "options": [
+        "Ribosome",
+        "Nucleus",
+        "Cell membrane",
+        "Golgi apparatus"
+      ],
+      "answer": 1,
+      "explanation": "In typical human cells, most DNA is located in the nucleus.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-058",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "General Science",
+      "difficulty": "easy",
+      "question": "Deficiency of vitamin C causes:",
+      "options": [
+        "Rickets",
+        "Scurvy",
+        "Night blindness",
+        "Beriberi"
+      ],
+      "answer": 1,
+      "explanation": "Vitamin C deficiency causes scurvy.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-059",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "General Science",
+      "difficulty": "easy",
+      "question": "Which blood component is primarily responsible for clotting?",
+      "options": [
+        "Red blood cells",
+        "White blood cells",
+        "Platelets",
+        "Plasma proteins only"
+      ],
+      "answer": 2,
+      "explanation": "Platelets help form a clot at sites of blood-vessel injury.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-060",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "General Science",
+      "difficulty": "easy",
+      "question": "The pH of a neutral aqueous solution at 25°C is approximately:",
+      "options": [
+        "0",
+        "5",
+        "7",
+        "14"
+      ],
+      "answer": 2,
+      "explanation": "At 25°C, a neutral solution has pH 7.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-061",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "General Science",
+      "difficulty": "easy",
+      "question": "Which planet is the largest in the Solar System?",
+      "options": [
+        "Earth",
+        "Saturn",
+        "Jupiter",
+        "Neptune"
+      ],
+      "answer": 2,
+      "explanation": "Jupiter is the largest planet by diameter and mass in the Solar System.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-062",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "General Science",
+      "difficulty": "easy",
+      "question": "Sound cannot travel through:",
+      "options": [
+        "Air",
+        "Water",
+        "Steel",
+        "Vacuum"
+      ],
+      "answer": 3,
+      "explanation": "Sound requires a material medium and cannot propagate through a vacuum.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-063",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "General Science",
+      "difficulty": "easy",
+      "question": "The main function of red blood cells is to:",
+      "options": [
+        "Fight infection",
+        "Transport oxygen",
+        "Produce hormones",
+        "Digest food"
+      ],
+      "answer": 1,
+      "explanation": "Haemoglobin in red blood cells binds and transports oxygen.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-064",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "General Science",
+      "difficulty": "easy",
+      "question": "Which metal is liquid at ordinary room temperature?",
+      "options": [
+        "Iron",
+        "Mercury",
+        "Aluminium",
+        "Copper"
+      ],
+      "answer": 1,
+      "explanation": "Mercury is liquid at ordinary room temperature.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-065",
+      "exam": "ADRE",
+      "subject": "Mathematics",
+      "topic": "Mathematics",
+      "difficulty": "easy",
+      "question": "What is 25% of 360?",
+      "options": [
+        "60",
+        "75",
+        "90",
+        "120"
+      ],
+      "answer": 2,
+      "explanation": "25% is one quarter; 360 ÷ 4 = 90.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-066",
+      "exam": "ADRE",
+      "subject": "Mathematics",
+      "topic": "Mathematics",
+      "difficulty": "easy",
+      "question": "A sum of ₹800 is increased by 10%. What is the new amount?",
+      "options": [
+        "₹820",
+        "₹860",
+        "₹880",
+        "₹900"
+      ],
+      "answer": 2,
+      "explanation": "10% of 800 is 80; the new amount is ₹880.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-067",
+      "exam": "ADRE",
+      "subject": "Mathematics",
+      "topic": "Mathematics",
+      "difficulty": "easy",
+      "question": "The average of 12, 18, 20 and 10 is:",
+      "options": [
+        "12",
+        "15",
+        "16",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "The sum is 60; 60 divided by 4 is 15.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-068",
+      "exam": "ADRE",
+      "subject": "Mathematics",
+      "topic": "Mathematics",
+      "difficulty": "medium",
+      "question": "If 5 workers complete a task in 12 days at the same rate, how many days would 10 workers take?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Total work is 5 × 12 = 60 worker-days; 60 ÷ 10 = 6 days.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-069",
+      "exam": "ADRE",
+      "subject": "Mathematics",
+      "topic": "Mathematics",
+      "difficulty": "easy",
+      "question": "A train travels 150 km in 3 hours. Its average speed is:",
+      "options": [
+        "40 km/h",
+        "45 km/h",
+        "50 km/h",
+        "60 km/h"
+      ],
+      "answer": 2,
+      "explanation": "Average speed = distance ÷ time = 150 ÷ 3 = 50 km/h.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-070",
+      "exam": "ADRE",
+      "subject": "Mathematics",
+      "topic": "Mathematics",
+      "difficulty": "easy",
+      "question": "The ratio 24:36 in simplest form is:",
+      "options": [
+        "2:3",
+        "3:2",
+        "4:5",
+        "6:9"
+      ],
+      "answer": 0,
+      "explanation": "Divide both terms by 12 to get 2:3.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-071",
+      "exam": "ADRE",
+      "subject": "Mathematics",
+      "topic": "Mathematics",
+      "difficulty": "medium",
+      "question": "The simple interest on ₹2,000 at 5% per annum for 2 years is:",
+      "options": [
+        "₹100",
+        "₹150",
+        "₹200",
+        "₹250"
+      ],
+      "answer": 2,
+      "explanation": "SI = P × R × T ÷ 100 = 2000 × 5 × 2 ÷ 100 = ₹200.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-072",
+      "exam": "ADRE",
+      "subject": "Mathematics",
+      "topic": "Mathematics",
+      "difficulty": "easy",
+      "question": "If x + 7 = 19, then x equals:",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "answer": 2,
+      "explanation": "Subtract 7 from both sides: x = 12.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-073",
+      "exam": "ADRE",
+      "subject": "Mathematics",
+      "topic": "Mathematics",
+      "difficulty": "medium",
+      "question": "A shopkeeper buys an item for ₹400 and sells it for ₹460. The profit percentage is:",
+      "options": [
+        "10%",
+        "12%",
+        "15%",
+        "20%"
+      ],
+      "answer": 2,
+      "explanation": "Profit is ₹60; (60 ÷ 400) × 100 = 15%.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-074",
+      "exam": "ADRE",
+      "subject": "Mathematics",
+      "topic": "Mathematics",
+      "difficulty": "easy",
+      "question": "The perimeter of a square with side 9 cm is:",
+      "options": [
+        "18 cm",
+        "27 cm",
+        "36 cm",
+        "81 cm"
+      ],
+      "answer": 2,
+      "explanation": "Perimeter of a square = 4 × side = 36 cm.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-075",
+      "exam": "ADRE",
+      "subject": "Reasoning",
+      "topic": "Reasoning",
+      "difficulty": "easy",
+      "question": "Find the next number: 3, 6, 12, 24, __.",
+      "options": [
+        "30",
+        "36",
+        "42",
+        "48"
+      ],
+      "answer": 3,
+      "explanation": "Each term is twice the preceding term; 24 × 2 = 48.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-076",
+      "exam": "ADRE",
+      "subject": "Reasoning",
+      "topic": "Reasoning",
+      "difficulty": "easy",
+      "question": "Choose the odd one out:",
+      "options": [
+        "Triangle",
+        "Square",
+        "Circle",
+        "Cube"
+      ],
+      "answer": 3,
+      "explanation": "Cube is three-dimensional; the other options are two-dimensional plane shapes.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-077",
+      "exam": "ADRE",
+      "subject": "Reasoning",
+      "topic": "Reasoning",
+      "difficulty": "easy",
+      "question": "If CAT is coded as DBU by shifting each letter one step forward, DOG is coded as:",
+      "options": [
+        "EPH",
+        "EOG",
+        "FPH",
+        "DPH"
+      ],
+      "answer": 0,
+      "explanation": "D→E, O→P and G→H.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-078",
+      "exam": "ADRE",
+      "subject": "Reasoning",
+      "topic": "Reasoning",
+      "difficulty": "easy",
+      "question": "Complete the analogy: Book : Read :: Food : __.",
+      "options": [
+        "Cook",
+        "Eat",
+        "Buy",
+        "Serve"
+      ],
+      "answer": 1,
+      "explanation": "A book is read; food is eaten.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-079",
+      "exam": "ADRE",
+      "subject": "Reasoning",
+      "topic": "Reasoning",
+      "difficulty": "easy",
+      "question": "A is taller than B. B is taller than C. Who is the shortest?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "Cannot be determined"
+      ],
+      "answer": 2,
+      "explanation": "The order is A > B > C, so C is the shortest.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-080",
+      "exam": "ADRE",
+      "subject": "Reasoning",
+      "topic": "Reasoning",
+      "difficulty": "medium",
+      "question": "Find the missing number: 2, 5, 10, 17, 26, __.",
+      "options": [
+        "35",
+        "36",
+        "37",
+        "38"
+      ],
+      "answer": 2,
+      "explanation": "The differences are 3, 5, 7, 9; the next difference is 11, giving 37.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-081",
+      "exam": "ADRE",
+      "subject": "Reasoning",
+      "topic": "Reasoning",
+      "difficulty": "easy",
+      "question": "If yesterday was Monday, what day will it be tomorrow?",
+      "options": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Sunday"
+      ],
+      "answer": 1,
+      "explanation": "If yesterday was Monday, today is Tuesday and tomorrow is Wednesday.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-082",
+      "exam": "ADRE",
+      "subject": "Reasoning",
+      "topic": "Reasoning",
+      "difficulty": "easy",
+      "question": "Which word does not belong?",
+      "options": [
+        "January",
+        "March",
+        "Monday",
+        "July"
+      ],
+      "answer": 2,
+      "explanation": "Monday is a day of the week; the others are months.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-083",
+      "exam": "ADRE",
+      "subject": "Reasoning",
+      "topic": "Reasoning",
+      "difficulty": "easy",
+      "question": "A person faces north, turns right, then turns right again. Which direction is the person facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "answer": 1,
+      "explanation": "A right turn from north faces east; another right turn faces south.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-084",
+      "exam": "ADRE",
+      "subject": "Reasoning",
+      "topic": "Reasoning",
+      "difficulty": "medium",
+      "question": "Complete the series: AZ, BY, CX, DW, __.",
+      "options": [
+        "EV",
+        "FU",
+        "EX",
+        "EW"
+      ],
+      "answer": 0,
+      "explanation": "The first letters move forward A, B, C, D, E while the second move backward Z, Y, X, W, V.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-085",
+      "exam": "ADRE",
+      "subject": "English",
+      "topic": "English",
+      "difficulty": "easy",
+      "question": "Choose the correctly spelled word.",
+      "options": [
+        "Accomodation",
+        "Accommodation",
+        "Acommodation",
+        "Accommadation"
+      ],
+      "answer": 1,
+      "explanation": "“Accommodation” is spelled with double c and double m.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-086",
+      "exam": "ADRE",
+      "subject": "English",
+      "topic": "English",
+      "difficulty": "easy",
+      "question": "Choose the antonym of “ancient”.",
+      "options": [
+        "Old",
+        "Historic",
+        "Modern",
+        "Antique"
+      ],
+      "answer": 2,
+      "explanation": "“Modern” is the opposite of “ancient”.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-087",
+      "exam": "ADRE",
+      "subject": "English",
+      "topic": "English",
+      "difficulty": "easy",
+      "question": "Choose the synonym of “rapid”.",
+      "options": [
+        "Slow",
+        "Swift",
+        "Weak",
+        "Late"
+      ],
+      "answer": 1,
+      "explanation": "“Swift” means fast or rapid.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-088",
+      "exam": "ADRE",
+      "subject": "English",
+      "topic": "English",
+      "difficulty": "easy",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "She do not like tea.",
+        "She does not likes tea.",
+        "She does not like tea.",
+        "She not like tea."
+      ],
+      "answer": 2,
+      "explanation": "With third-person singular “she”, use “does not” followed by the base verb “like”.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-089",
+      "exam": "ADRE",
+      "subject": "English",
+      "topic": "English",
+      "difficulty": "easy",
+      "question": "Choose the correct article: He is ___ honest person.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "answer": 1,
+      "explanation": "“Honest” begins with a vowel sound, so “an” is used.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-090",
+      "exam": "ADRE",
+      "subject": "English",
+      "topic": "English",
+      "difficulty": "medium",
+      "question": "The plural form of “criterion” is:",
+      "options": [
+        "Criterions",
+        "Criteria",
+        "Criterias",
+        "Criterion"
+      ],
+      "answer": 1,
+      "explanation": "“Criteria” is the standard plural form of “criterion”.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-091",
+      "exam": "ADRE",
+      "subject": "English",
+      "topic": "English",
+      "difficulty": "easy",
+      "question": "Choose the correct preposition: She is interested ___ music.",
+      "options": [
+        "on",
+        "at",
+        "in",
+        "for"
+      ],
+      "answer": 2,
+      "explanation": "The standard expression is “interested in”.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-092",
+      "exam": "ADRE",
+      "subject": "English",
+      "topic": "English",
+      "difficulty": "easy",
+      "question": "A person who writes poems is called a:",
+      "options": [
+        "Novelist",
+        "Poet",
+        "Editor",
+        "Dramatist"
+      ],
+      "answer": 1,
+      "explanation": "A poet is a person who writes poetry.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-093",
+      "exam": "ADRE",
+      "subject": "English",
+      "topic": "English",
+      "difficulty": "medium",
+      "question": "Choose the correct passive form: “The committee approved the plan.”",
+      "options": [
+        "The plan approved the committee.",
+        "The plan was approved by the committee.",
+        "The plan is approve by the committee.",
+        "The committee was approved by the plan."
+      ],
+      "answer": 1,
+      "explanation": "The object “the plan” becomes the subject; past simple passive is “was approved”.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-094",
+      "exam": "ADRE",
+      "subject": "English",
+      "topic": "English",
+      "difficulty": "easy",
+      "question": "What does the idiom “once in a blue moon” mean?",
+      "options": [
+        "Very often",
+        "At night",
+        "Very rarely",
+        "Unexpectedly"
+      ],
+      "answer": 2,
+      "explanation": "The idiom means something happens very rarely.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-095",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Assam History",
+      "difficulty": "medium",
+      "question": "Which Ahom administrative chronicle records the history of the Ahom kingdom?",
+      "options": [
+        "Buranji",
+        "Charita",
+        "Purana",
+        "Vamsavali"
+      ],
+      "answer": 0,
+      "explanation": "Buranjis are historical chronicles maintained under the Ahom state tradition.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-096",
+      "exam": "ADRE",
+      "subject": "Assam Geography",
+      "topic": "Assam Geography",
+      "difficulty": "easy",
+      "question": "Which of the following is a major tea-growing district of Assam?",
+      "options": [
+        "Dibrugarh",
+        "Kutch",
+        "Kota",
+        "Kollam"
+      ],
+      "answer": 0,
+      "explanation": "Dibrugarh is one of Assam’s major tea-producing districts in the Upper Assam region.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-097",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Assam Culture",
+      "difficulty": "medium",
+      "question": "Ali-Aye-Ligang is a major festival of which community?",
+      "options": [
+        "Mising",
+        "Bodo",
+        "Karbi",
+        "Rabha"
+      ],
+      "answer": 0,
+      "explanation": "Ali-Aye-Ligang is celebrated by the Mising community and is associated with the agricultural cycle.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-098",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Indian Polity",
+      "difficulty": "easy",
+      "question": "The procedure for amendment of the Constitution is mainly laid down in:",
+      "options": [
+        "Article 32",
+        "Article 226",
+        "Article 368",
+        "Article 370"
+      ],
+      "answer": 2,
+      "explanation": "Article 368 sets out the constitutional amendment procedure.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-099",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "General Science",
+      "difficulty": "easy",
+      "question": "Which instrument is used to measure atmospheric pressure?",
+      "options": [
+        "Thermometer",
+        "Barometer",
+        "Hygrometer",
+        "Ammeter"
+      ],
+      "answer": 1,
+      "explanation": "A barometer measures atmospheric pressure.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-100",
+      "exam": "ADRE",
+      "subject": "Mathematics",
+      "topic": "Mathematics",
+      "difficulty": "easy",
+      "question": "What is the least common multiple (LCM) of 6 and 8?",
+      "options": [
+        "12",
+        "18",
+        "24",
+        "48"
+      ],
+      "answer": 2,
+      "explanation": "The smallest positive number divisible by both 6 and 8 is 24.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    }
+  ]
+}

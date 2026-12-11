@@ -1,0 +1,3 @@
+AxomPrep original model question bank
+
+Questions in question-bank/adre-model-100-en.json were independently authored for this starter project. They are provided for educational practice. They are not official exam questions and are not endorsed by any recruiting authority. Please independently review factual accuracy before high-stakes or commercial use.
