@@ -1,0 +1,2169 @@
+{
+  "title": "AxomPrep ADRE High-Importance Original Practice Bank",
+  "version": "2.0.0",
+  "language": "English",
+  "question_count": 120,
+  "note": "Original model questions. Not an official ADRE paper and not copied from the supplied books. Topic coverage and question formats were informed by the user-provided references. Verify current exam syllabus and official notifications.",
+  "questions": [
+    {
+      "id": "axp-001",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ancient Assam",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "Which inscription is an important source for the history of the Varman king Bhaskaravarman?",
+      "options": [
+        "Junagadh inscription",
+        "Allahabad Pillar inscription",
+        "Nidhanpur copper-plate inscription",
+        "Aihole inscription"
+      ],
+      "answer": 2,
+      "explanation": "The Nidhanpur copper-plate grant is a major epigraphic source for the Varman dynasty and Bhaskaravarman.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-002",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ancient Assam",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "The ancient kingdom of Kamarupa was also known in early tradition as:",
+      "options": [
+        "Pragjyotisha",
+        "Avanti",
+        "Dakshinapatha",
+        "Kalinga"
+      ],
+      "answer": 0,
+      "explanation": "Pragjyotisha is the earlier traditional name associated with the region later known as Kamarupa.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-003",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Kingdom",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "Who established the Ahom kingdom in the Brahmaputra Valley in 1228?",
+      "options": [
+        "Pratap Singha",
+        "Rudra Singha",
+        "Sukaphaa",
+        "Suhungmung"
+      ],
+      "answer": 2,
+      "explanation": "Sukaphaa crossed the Patkai region and established the Ahom polity in the Brahmaputra Valley.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-004",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Kingdom",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "The Battle of Saraighat (1671) was fought between the Ahoms and the:",
+      "options": [
+        "Marathas",
+        "Bengal Sultanate",
+        "Mughals",
+        "British East India Company"
+      ],
+      "answer": 2,
+      "explanation": "The Ahom forces resisted the Mughal campaign in the Battle of Saraighat.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-005",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Kingdom",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "Who is most closely associated with the Ahom defence at Saraighat?",
+      "options": [
+        "Chilarai",
+        "Piyali Phukan",
+        "Maniram Dewan",
+        "Lachit Borphukan"
+      ],
+      "answer": 3,
+      "explanation": "Lachit Borphukan commanded the Ahom forces during the 1671 battle.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-006",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Colonial Assam",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "The Treaty of Yandabo was signed in:",
+      "options": [
+        "1833",
+        "1826",
+        "1817",
+        "1857"
+      ],
+      "answer": 1,
+      "explanation": "The treaty was signed in 1826 and ended the First Anglo-Burmese War.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-007",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Colonial Assam",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "The Assam Association was formed in:",
+      "options": [
+        "1903",
+        "1919",
+        "1885",
+        "1926"
+      ],
+      "answer": 0,
+      "explanation": "The Assam Association was formed in 1903 as an early political organisation in the province.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-008",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Colonial Assam",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "The first session of the Assam Association was held at:",
+      "options": [
+        "Guwahati",
+        "Silchar",
+        "Tezpur",
+        "Dibrugarh"
+      ],
+      "answer": 3,
+      "explanation": "The first session was held at Dibrugarh in 1905.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-009",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Colonial Assam",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "Who is associated with the first secretaryship of the Assam Association?",
+      "options": [
+        "Manik Chandra Baruah",
+        "Tarun Ram Phukan",
+        "Nabin Chandra Bordoloi",
+        "Gopinath Bordoloi"
+      ],
+      "answer": 0,
+      "explanation": "Manik Chandra Baruah was the first secretary of the Assam Association.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-010",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Kingdom",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "The Paik system of the Ahoms was primarily a system of:",
+      "options": [
+        "Cash-only land revenue",
+        "Organised compulsory service",
+        "Hereditary priesthood",
+        "Overseas trade"
+      ],
+      "answer": 1,
+      "explanation": "The Paik system organised adult male subjects for state service, including military and public works.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-011",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Kingdom",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "The Moamoria rebellion began during the reign of:",
+      "options": [
+        "Siva Singha",
+        "Lakshmi Singha",
+        "Rudra Singha",
+        "Gadadhar Singha"
+      ],
+      "answer": 1,
+      "explanation": "The first phase of the Moamoria rebellion began in 1769 during Lakshmi Singha’s reign.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-012",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Kingdom",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "Which Ahom ruler shifted the capital to Rangpur?",
+      "options": [
+        "Sukaphaa",
+        "Rudra Singha",
+        "Pratap Singha",
+        "Chakradhwaj Singha"
+      ],
+      "answer": 1,
+      "explanation": "Rudra Singha developed Rangpur as the Ahom capital in the early eighteenth century.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-013",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Ancient India",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "Who was the author of the Arthashastra?",
+      "options": [
+        "Patanjali",
+        "Kautilya",
+        "Banabhatta",
+        "Kalidasa"
+      ],
+      "answer": 1,
+      "explanation": "The Arthashastra is traditionally attributed to Kautilya, also known as Chanakya.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-014",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Ancient India",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "Which ruler is associated with the Kalinga War and the policy of Dhamma?",
+      "options": [
+        "Bindusara",
+        "Ashoka",
+        "Samudragupta",
+        "Chandragupta Maurya"
+      ],
+      "answer": 1,
+      "explanation": "The Kalinga War deeply influenced Ashoka and preceded his wider propagation of Dhamma.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-015",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Ancient India",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "The Fourth Buddhist Council is traditionally associated with which Kushan ruler?",
+      "options": [
+        "Kanishka",
+        "Harsha",
+        "Ashoka",
+        "Chandragupta II"
+      ],
+      "answer": 0,
+      "explanation": "The Fourth Buddhist Council is traditionally associated with Kanishka, though accounts differ across Buddhist traditions.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-016",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Medieval India",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "Who founded the Mughal Empire in India?",
+      "options": [
+        "Sher Shah Suri",
+        "Humayun",
+        "Akbar",
+        "Babur"
+      ],
+      "answer": 3,
+      "explanation": "Babur established Mughal rule after his victory at the First Battle of Panipat in 1526.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-017",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Modern India",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "The Indian National Congress was founded in:",
+      "options": [
+        "1919",
+        "1905",
+        "1929",
+        "1885"
+      ],
+      "answer": 3,
+      "explanation": "The Indian National Congress was founded in 1885, with its first session held in Bombay.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-018",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Modern India",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "The Quit India Movement was launched in:",
+      "options": [
+        "1930",
+        "1942",
+        "1946",
+        "1919"
+      ],
+      "answer": 1,
+      "explanation": "The Quit India Movement was launched by the Congress in August 1942.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-019",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Constitution",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "The Constitution of India was adopted on:",
+      "options": [
+        "2 October 1949",
+        "15 August 1947",
+        "26 November 1949",
+        "26 January 1950"
+      ],
+      "answer": 2,
+      "explanation": "The Constituent Assembly adopted the Constitution on 26 November 1949; it came into force on 26 January 1950.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-020",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Constitution",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "Which Article provides for the Finance Commission?",
+      "options": [
+        "Article 368",
+        "Article 280",
+        "Article 324",
+        "Article 356"
+      ],
+      "answer": 1,
+      "explanation": "Article 280 provides for the constitution of a Finance Commission by the President.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-021",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Fundamental Rights",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "The Right to Constitutional Remedies is guaranteed under:",
+      "options": [
+        "Article 19",
+        "Article 21A",
+        "Article 32",
+        "Article 40"
+      ],
+      "answer": 2,
+      "explanation": "Article 32 allows individuals to approach the Supreme Court for enforcement of Fundamental Rights.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-022",
+      "exam": "ADRE",
+      "subject": "Indian Geography",
+      "topic": "Physical Geography",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "Which is the longest river that flows entirely within India?",
+      "options": [
+        "Godavari",
+        "Ganga",
+        "Narmada",
+        "Krishna"
+      ],
+      "answer": 0,
+      "explanation": "The Godavari is commonly recognised as the longest river flowing entirely within India.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-023",
+      "exam": "ADRE",
+      "subject": "Indian Geography",
+      "topic": "Assam Geography",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "Majuli is located in which river system?",
+      "options": [
+        "Subansiri",
+        "Barak",
+        "Brahmaputra",
+        "Teesta"
+      ],
+      "answer": 2,
+      "explanation": "Majuli is a large river island in the Brahmaputra in Assam.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-024",
+      "exam": "ADRE",
+      "subject": "Indian Geography",
+      "topic": "Assam Geography",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "Deepor Beel is located near:",
+      "options": [
+        "Dibrugarh",
+        "Guwahati",
+        "Jorhat",
+        "Silchar"
+      ],
+      "answer": 1,
+      "explanation": "Deepor Beel is a freshwater wetland on the outskirts of Guwahati.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-025",
+      "exam": "ADRE",
+      "subject": "Environment",
+      "topic": "Biodiversity",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "Kaziranga National Park is especially known for the:",
+      "options": [
+        "Wild ass",
+        "Asiatic lion",
+        "Greater one-horned rhinoceros",
+        "Snow leopard"
+      ],
+      "answer": 2,
+      "explanation": "Kaziranga is internationally recognised for its population of the greater one-horned rhinoceros.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-026",
+      "exam": "ADRE",
+      "subject": "Environment",
+      "topic": "Protected Areas",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "Manas National Park is located along the border with:",
+      "options": [
+        "Myanmar",
+        "Nepal",
+        "Bangladesh",
+        "Bhutan"
+      ],
+      "answer": 3,
+      "explanation": "Manas lies in the Himalayan foothills adjoining Bhutan.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-027",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "Physics",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "The SI unit of electric current is:",
+      "options": [
+        "Ampere",
+        "Watt",
+        "Ohm",
+        "Volt"
+      ],
+      "answer": 0,
+      "explanation": "Electric current is measured in amperes, named after André-Marie Ampère.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-028",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "Biology",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "Which organelle is commonly called the powerhouse of the cell?",
+      "options": [
+        "Golgi apparatus",
+        "Mitochondrion",
+        "Ribosome",
+        "Lysosome"
+      ],
+      "answer": 1,
+      "explanation": "Mitochondria generate much of the cell’s usable energy through cellular respiration.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-029",
+      "exam": "ADRE",
+      "subject": "Indian Economy",
+      "topic": "Basic Concepts",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "Inflation refers to a sustained rise in the:",
+      "options": [
+        "Level of exports only",
+        "General price level",
+        "Stock of physical goods",
+        "Value of money"
+      ],
+      "answer": 1,
+      "explanation": "Inflation is a sustained increase in the general price level, reducing purchasing power.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-030",
+      "exam": "ADRE",
+      "subject": "Computer",
+      "topic": "Basics",
+      "difficulty": "easy",
+      "questionType": "single",
+      "question": "Which memory is volatile and loses its contents when power is switched off?",
+      "options": [
+        "ROM",
+        "RAM",
+        "DVD",
+        "Hard disk"
+      ],
+      "answer": 1,
+      "explanation": "RAM is volatile primary memory; its contents are generally lost when power is removed.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-031",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ancient Assam",
+      "difficulty": "medium",
+      "questionType": "multi_statement",
+      "question": "Consider the following pairs: 1. Nidhanpur — copper-plate grant 2. Umachal — rock inscription 3. Allahabad pillar — source for Samudragupta’s campaigns. Which pairs are correctly matched?",
+      "options": [
+        "1, 2 and 3",
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only"
+      ],
+      "answer": 0,
+      "explanation": "All three are correctly matched: the Nidhanpur plates relate to Bhaskaravarman, Umachal has an early inscription, and the Allahabad pillar inscription records Samudragupta’s achievements.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-032",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Administration",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "Which statement best describes the role of the Borbarua in the Ahom administration?",
+      "options": [
+        "The hereditary head of every satra",
+        "A high civil and military official with broad executive responsibilities",
+        "The chief priest of the royal family",
+        "A Mughal-appointed provincial governor"
+      ],
+      "answer": 1,
+      "explanation": "The Borbarua was a senior Ahom official with important civil, military and judicial responsibilities.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-033",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Administration",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "In the Ahom administrative structure, the Borphukan was principally associated with:",
+      "options": [
+        "The western region and military-civil administration",
+        "The management of satras",
+        "The royal treasury alone",
+        "The hereditary village priesthood"
+      ],
+      "answer": 0,
+      "explanation": "The Borphukan was a senior official whose authority was especially important in the western part of the kingdom.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-034",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Kingdom",
+      "difficulty": "medium",
+      "questionType": "chronology",
+      "question": "Which sequence places the following events in chronological order? 1. Treaty of Yandabo 2. Battle of Saraighat 3. Beginning of the Moamoria rebellion",
+      "options": [
+        "1–2–3",
+        "3–2–1",
+        "2–1–3",
+        "2–3–1"
+      ],
+      "answer": 3,
+      "explanation": "Saraighat occurred in 1671, the Moamoria rebellion began in 1769, and the Treaty of Yandabo was signed in 1826.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-035",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Kingdom",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "The Battle of Saraighat was fought during the reign of which Ahom king?",
+      "options": [
+        "Udayaditya Singha",
+        "Purandar Singha",
+        "Sukaphaa",
+        "Rudra Singha"
+      ],
+      "answer": 0,
+      "explanation": "Udayaditya Singha was the Ahom ruler at the time of the Battle of Saraighat in 1671.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-036",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Kingdom",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "Which of the following best explains why the Paik system was central to the Ahom state?",
+      "options": [
+        "It gave all cultivators permanent tax-free ownership",
+        "It was designed only to collect customs duties",
+        "It replaced all forms of local administration with zamindari",
+        "It mobilised labour and military manpower for the state"
+      ],
+      "answer": 3,
+      "explanation": "The Paik system enabled the state to mobilise manpower for military, construction and other public duties.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-037",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Colonial Assam",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "Which event directly brought the First Anglo-Burmese War to an end?",
+      "options": [
+        "Treaty of Yandabo",
+        "Treaty of Allahabad",
+        "Treaty of Sugauli",
+        "Treaty of Salbai"
+      ],
+      "answer": 0,
+      "explanation": "The Treaty of Yandabo, signed in 1826, ended the First Anglo-Burmese War.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-038",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Colonial Assam",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "Which statement about the Assam Association is correct?",
+      "options": [
+        "It was formed in 1903 and held its first session at Dibrugarh in 1905",
+        "It was formed in 1885 and first met at Guwahati",
+        "It was formed in 1919 as a branch of the Muslim League",
+        "It was formed after independence"
+      ],
+      "answer": 0,
+      "explanation": "The source PDF records its formation in 1903 and first session at Dibrugarh in 1905.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-039",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Colonial Assam",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "The first English tea garden in Assam, established in 1837, is associated with which area?",
+      "options": [
+        "Dhubri",
+        "Haflong",
+        "Chabua",
+        "Barpeta"
+      ],
+      "answer": 2,
+      "explanation": "The Tea Board of India identifies Chabua as the site of the first English tea garden in 1837. The Government of Assam also notes an earlier government tea garden in 1833, so the wording specifies the first English garden.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-040",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Colonial Assam",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "Which pair is correctly matched?",
+      "options": [
+        "Kushal Konwar — Battle of Saraighat",
+        "Piyali Phukan — Treaty of Yandabo",
+        "Maniram Dewan — anti-British uprising of 1857 in Assam",
+        "Tarun Ram Phukan — Moamoria rebellion"
+      ],
+      "answer": 2,
+      "explanation": "Maniram Dewan was associated with the 1857 uprising in Assam and was executed by the British.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-041",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Modern Assam",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "The Assam Sahitya Sabha was established in:",
+      "options": [
+        "1935",
+        "1917",
+        "1921",
+        "1903"
+      ],
+      "answer": 1,
+      "explanation": "The Assam Sahitya Sabha was founded in 1917 to promote Assamese language and literature.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-042",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Modern Assam",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "Which leader is closely associated with the Quit India Movement in Assam and the Gohpur incident?",
+      "options": [
+        "Pushpalata Das",
+        "Chandraprabha Saikiani",
+        "Bhogeswari Phukanani",
+        "Kanaklata Barua"
+      ],
+      "answer": 3,
+      "explanation": "Kanaklata Barua was killed while leading a procession to hoist the national flag at Gohpur in 1942.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-043",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Ancient India",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "Which of the following correctly matches the text with its author?",
+      "options": [
+        "Mudrarakshasa — Megasthenes",
+        "Harshacharita — Banabhatta",
+        "Rajatarangini — Kalidasa",
+        "Indica — Vishakhadatta"
+      ],
+      "answer": 1,
+      "explanation": "Banabhatta wrote Harshacharita, a biography of Harshavardhana.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-044",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Ancient India",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "Which statement about the Allahabad Pillar inscription is correct?",
+      "options": [
+        "It describes the reign of Kanishka",
+        "It records Ashoka’s Kalinga edict",
+        "It praises the conquests of Samudragupta",
+        "It was composed by Kalidasa"
+      ],
+      "answer": 2,
+      "explanation": "The Prayaga Prashasti, composed by Harisena, celebrates Samudragupta’s achievements.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-045",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Medieval India",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "The Mansabdari system under the Mughals primarily determined an officer’s:",
+      "options": [
+        "Judicial jurisdiction only",
+        "Rank and military obligations",
+        "Religious denomination",
+        "Village land ownership"
+      ],
+      "answer": 1,
+      "explanation": "Mansab indicated an official’s rank and corresponding service obligations, including cavalry responsibilities.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-046",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Modern India",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "The Swadeshi Movement was launched in response to:",
+      "options": [
+        "Cripps Mission of 1942",
+        "Rowlatt Act of 1919",
+        "Partition of Bengal in 1905",
+        "Simon Commission of 1927"
+      ],
+      "answer": 2,
+      "explanation": "The 1905 partition of Bengal triggered the Swadeshi and boycott movements.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-047",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Modern India",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "The Poona Pact of 1932 was an agreement between:",
+      "options": [
+        "Jawaharlal Nehru and M. A. Jinnah",
+        "Subhas Chandra Bose and Lord Mountbatten",
+        "Bal Gangadhar Tilak and Gopal Krishna Gokhale",
+        "Mahatma Gandhi and B. R. Ambedkar"
+      ],
+      "answer": 3,
+      "explanation": "The Poona Pact addressed political representation for the Depressed Classes and was signed by representatives of Gandhi and Ambedkar.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-048",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Parliament",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "A Money Bill can be introduced only in the:",
+      "options": [
+        "Either House of Parliament",
+        "Lok Sabha",
+        "Joint sitting of Parliament",
+        "Rajya Sabha"
+      ],
+      "answer": 1,
+      "explanation": "Article 109 and related provisions require a Money Bill to originate in the Lok Sabha.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-049",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Constitutional Bodies",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "The Comptroller and Auditor General of India is appointed by the:",
+      "options": [
+        "Prime Minister",
+        "President of India",
+        "Lok Sabha Speaker",
+        "Chief Justice of India"
+      ],
+      "answer": 1,
+      "explanation": "The President appoints the CAG under Article 148.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-050",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Fundamental Rights",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "Which writ is issued to secure the release of a person unlawfully detained?",
+      "options": [
+        "Habeas corpus",
+        "Quo warranto",
+        "Mandamus",
+        "Certiorari"
+      ],
+      "answer": 0,
+      "explanation": "Habeas corpus requires the detaining authority to produce the detained person before the court.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-051",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Local Government",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "The 73rd Constitutional Amendment is primarily associated with:",
+      "options": [
+        "Panchayati Raj institutions",
+        "Co-operative societies",
+        "Municipal corporations",
+        "Anti-defection law"
+      ],
+      "answer": 0,
+      "explanation": "The 73rd Amendment constitutionalised the Panchayati Raj system.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-052",
+      "exam": "ADRE",
+      "subject": "Indian Geography",
+      "topic": "Physical Geography",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "The Brahmaputra is known as the Yarlung Tsangpo in:",
+      "options": [
+        "Bhutan",
+        "Bangladesh",
+        "Nepal",
+        "Tibet"
+      ],
+      "answer": 3,
+      "explanation": "The river flows eastward across the Tibetan Plateau as the Yarlung Tsangpo before entering the eastern Himalaya region.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-053",
+      "exam": "ADRE",
+      "subject": "Indian Geography",
+      "topic": "Assam Geography",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "Which pair of Assam national parks is associated with UNESCO World Heritage status?",
+      "options": [
+        "Dibru-Saikhowa and Raimona",
+        "Dehing Patkai and Orang",
+        "Kaziranga and Manas",
+        "Nameri and Orang"
+      ],
+      "answer": 2,
+      "explanation": "Kaziranga and Manas are the two Assam national parks inscribed as UNESCO World Heritage Sites.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-054",
+      "exam": "ADRE",
+      "subject": "Environment",
+      "topic": "Ecology",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "A biodiversity hotspot is identified mainly by high endemism and:",
+      "options": [
+        "Presence of a single flagship species",
+        "Large human population",
+        "High degree of habitat loss",
+        "High annual rainfall alone"
+      ],
+      "answer": 2,
+      "explanation": "Hotspot criteria include exceptional endemic plant diversity and severe habitat loss.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-055",
+      "exam": "ADRE",
+      "subject": "Environment",
+      "topic": "Climate Change",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "Which gas is the largest contributor to human-caused global warming in terms of total contribution?",
+      "options": [
+        "Neon",
+        "Helium",
+        "Carbon dioxide",
+        "Ozone"
+      ],
+      "answer": 2,
+      "explanation": "Carbon dioxide is the largest contributor to anthropogenic warming, particularly due to fossil-fuel use and land-use change.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-056",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "Biology",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "Which blood cells are primarily responsible for antibody production?",
+      "options": [
+        "Platelets",
+        "Red blood cells",
+        "Neutrophils only",
+        "B lymphocytes"
+      ],
+      "answer": 3,
+      "explanation": "B lymphocytes can differentiate into plasma cells that secrete antibodies.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-057",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "Which of the following is a strong electrolyte in aqueous solution?",
+      "options": [
+        "Ethanol",
+        "Sodium chloride",
+        "Glucose",
+        "Urea"
+      ],
+      "answer": 1,
+      "explanation": "Sodium chloride dissociates into ions in water and conducts electricity effectively.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-058",
+      "exam": "ADRE",
+      "subject": "Indian Economy",
+      "topic": "Banking",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "The repo rate is the rate at which:",
+      "options": [
+        "The RBI lends short-term funds to banks against eligible securities",
+        "Banks lend to one another without collateral",
+        "Banks lend to the public for home loans",
+        "The government borrows from foreign governments"
+      ],
+      "answer": 0,
+      "explanation": "The repo rate is the policy rate at which the RBI provides short-term liquidity to banks against securities.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-059",
+      "exam": "ADRE",
+      "subject": "Computer",
+      "topic": "Networking",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "In a URL, HTTPS primarily indicates:",
+      "options": [
+        "That the website is government-owned",
+        "That the site is stored offline",
+        "That the page contains no advertisements",
+        "An encrypted connection using TLS"
+      ],
+      "answer": 3,
+      "explanation": "HTTPS uses TLS to encrypt data in transit and authenticate the server.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-060",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ancient Assam",
+      "difficulty": "hard",
+      "questionType": "multi_statement",
+      "question": "Consider the following statements about Bhaskaravarman: 1. He belonged to the Varman dynasty. 2. He was a contemporary and ally of Harshavardhana. 3. Xuanzang visited Kamarupa during his reign. Which are correct?",
+      "options": [
+        "1 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3",
+        "2 and 3 only"
+      ],
+      "answer": 2,
+      "explanation": "All three statements are correct and connect epigraphic, literary and travel-account evidence.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-061",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ancient Assam",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Which source is most directly associated with the land grants of Bhaskaravarman and the Varman dynasty?",
+      "options": [
+        "Hathigumpha inscription",
+        "Junagadh rock inscription",
+        "Nidhanpur copper plates",
+        "Aihole inscription"
+      ],
+      "answer": 2,
+      "explanation": "The Nidhanpur copper plates are a key primary epigraphic source for Varman-era land grants.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-062",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Administration",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Which set contains only offices associated with the Ahom administrative system?",
+      "options": [
+        "Mansabdar, Subahdar, Mir Bakshi",
+        "Borbarua, Borphukan, Barbarua",
+        "Amil, Qanungo, Jagirdar",
+        "Peshwa, Amatya, Senapati"
+      ],
+      "answer": 1,
+      "explanation": "Borbarua and Borphukan were important Ahom offices; the other sets belong to other administrative traditions.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-063",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Kingdom",
+      "difficulty": "hard",
+      "questionType": "multi_statement",
+      "question": "Consider the following statements about the Battle of Saraighat: 1. It took place in 1671. 2. Lachit Borphukan led the Ahom forces. 3. Ram Singh I led the Mughal expedition. Which are correct?",
+      "options": [
+        "1, 2 and 3",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1 and 2 only"
+      ],
+      "answer": 0,
+      "explanation": "All three statements are correct: the battle took place in 1671, with Lachit Borphukan opposing the Mughal campaign led by Ram Singh I.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-064",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Kingdom",
+      "difficulty": "hard",
+      "questionType": "chronology",
+      "question": "Which sequence correctly orders these events?",
+      "options": [
+        "Saraighat (1671) → Moamoria rebellion begins (1769) → Treaty of Yandabo (1826)",
+        "Saraighat (1671) → Treaty of Yandabo (1826) → Moamoria rebellion (1769)",
+        "Moamoria rebellion begins (1769) → Saraighat (1671) → Treaty of Yandabo (1826)",
+        "Treaty of Yandabo (1826) → Saraighat (1671) → Moamoria rebellion (1769)"
+      ],
+      "answer": 0,
+      "explanation": "The correct chronology is 1671, 1769 and 1826.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-065",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Administration",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Which statement best captures a structural weakness that contributed to tensions within the late Ahom state?",
+      "options": [
+        "The state relied entirely on imported mercenary soldiers",
+        "The Paik system’s demands interacted with social, economic and political pressures",
+        "The Ahom state abolished all local offices in the seventeenth century",
+        "The kingdom had no organised system of public service"
+      ],
+      "answer": 1,
+      "explanation": "The Moamoria rebellion reflected multiple pressures, including burdens and inequalities associated with the Paik system and religious-political conflict.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-066",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Kingdom",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "The Moamoria rebellion is best understood as:",
+      "options": [
+        "A conflict between the Ahoms and the Koch kingdom in the sixteenth century",
+        "A single battle against the Mughal Empire",
+        "A revolt led by the British against Burmese rule",
+        "A prolonged socio-political and religious challenge to Ahom authority"
+      ],
+      "answer": 3,
+      "explanation": "The rebellion was prolonged and involved social, political and religious dimensions rather than a single battle.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-067",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Colonial Assam",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Which of the following correctly describes the immediate significance of the Treaty of Yandabo for Assam?",
+      "options": [
+        "It transferred Assam from the British to the French",
+        "It restored the Ahom kingdom to its pre-1821 boundaries",
+        "It created the province of Eastern Bengal and Assam",
+        "It marked the end of Burmese occupation and opened the way for British expansion"
+      ],
+      "answer": 3,
+      "explanation": "The treaty ended the First Anglo-Burmese War and enabled the British to establish control over Assam.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-068",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Colonial Assam",
+      "difficulty": "hard",
+      "questionType": "matching",
+      "question": "Consider the following pairs: 1. Maniram Dewan — 1857 uprising 2. Assam Association — 1903 3. Kanaklata Barua — Quit India Movement. Which are correctly matched?",
+      "options": [
+        "1, 2 and 3",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only"
+      ],
+      "answer": 0,
+      "explanation": "All three pairs are correct and cover distinct phases of modern Assam history.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-069",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Modern Assam",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Which statement about the role of women in Assam’s freedom movement is correct?",
+      "options": [
+        "Both were associated with the Moamoria rebellion",
+        "Neither participated in anti-colonial activity",
+        "Kanaklata Barua and Bhogeswari Phukanani are remembered for participation in the 1942 movement",
+        "Both were leaders of the 1857 uprising"
+      ],
+      "answer": 2,
+      "explanation": "Kanaklata Barua and Bhogeswari Phukanani are prominent women martyrs associated with the Quit India phase in Assam.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-070",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Culture",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "The Buranjis are historically important because they:",
+      "options": [
+        "Record chronicles of the Ahom state and events in Assam",
+        "Contain only British revenue settlement maps",
+        "Are exclusively devotional songs of the Neo-Vaishnavite movement",
+        "Are copper-plate grants issued by the Varman rulers"
+      ],
+      "answer": 0,
+      "explanation": "Buranjis are historical chronicles, especially associated with the Ahom court and historical record-keeping.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-071",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Assam Culture",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Which statement about Sattriya is correct?",
+      "options": [
+        "It is a martial dance performed only during Bihu",
+        "It was developed by the British colonial administration",
+        "It is a classical dance form rooted in the Vaishnavite satra tradition of Assam",
+        "It originated as a court dance under the Mughal emperors"
+      ],
+      "answer": 2,
+      "explanation": "Sattriya emerged from the Neo-Vaishnavite tradition associated with Srimanta Sankardeva and the satras.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-072",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Ancient India",
+      "difficulty": "hard",
+      "questionType": "matching",
+      "question": "Consider the following pairs: 1. Harisena — Prayaga Prashasti 2. Banabhatta — Harshacharita 3. Kalhana — Rajatarangini. Which are correctly matched?",
+      "options": [
+        "1, 2 and 3",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1 and 2 only"
+      ],
+      "answer": 0,
+      "explanation": "All three author-work pairs are correctly matched.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-073",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Ancient India",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Which statement distinguishes the Junagadh inscription of Rudradaman from the Allahabad pillar inscription?",
+      "options": [
+        "Both are copper-plate land grants",
+        "Junagadh records Rudradaman’s achievements and repairs to the Sudarshana lake; Allahabad praises Samudragupta",
+        "Junagadh describes Harsha’s court; Allahabad records Kanishka’s council",
+        "Both are Ashokan edicts on Dhamma"
+      ],
+      "answer": 1,
+      "explanation": "The Junagadh inscription is associated with the Western Kshatrapa ruler Rudradaman; the Prayaga Prashasti celebrates Samudragupta.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-074",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Modern India",
+      "difficulty": "hard",
+      "questionType": "chronology",
+      "question": "Arrange the following in chronological order: 1. Surat Split 2. Lucknow Pact 3. Non-Cooperation Movement 4. Civil Disobedience Movement",
+      "options": [
+        "2–1–3–4",
+        "3–1–2–4",
+        "1–2–3–4",
+        "1–3–2–4"
+      ],
+      "answer": 2,
+      "explanation": "The Surat Split occurred in 1907, Lucknow Pact in 1916, Non-Cooperation began in 1920, and Civil Disobedience began in 1930.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-075",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Modern India",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Which pair is incorrectly matched?",
+      "options": [
+        "Kheda Satyagraha — Revenue remission",
+        "Ahmedabad Mill Strike — Industrial workers",
+        "Champaran Satyagraha — Indigo cultivators",
+        "Bardoli Satyagraha — Indigo cultivators"
+      ],
+      "answer": 3,
+      "explanation": "Bardoli Satyagraha (1928) concerned land revenue assessment, not indigo cultivation.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-076",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Medieval India",
+      "difficulty": "hard",
+      "questionType": "multi_statement",
+      "question": "Consider the following statements about the Mughal Mansabdari system: 1. Mansab indicated rank. 2. Zat and Sawar were important components. 3. Every mansabdar automatically held hereditary ownership of the land assigned. Which are correct?",
+      "options": [
+        "1, 2 and 3",
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "answer": 2,
+      "explanation": "Mansab indicated rank; zat and sawar were key components. Assignment of jagir revenue did not confer hereditary ownership.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-077",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Constitution",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Which of the following is NOT a feature of a Money Bill under Article 110?",
+      "options": [
+        "The Speaker certifies whether a Bill is a Money Bill",
+        "It may be introduced in either House of Parliament",
+        "It deals with specified financial matters",
+        "The Rajya Sabha may make recommendations within 14 days"
+      ],
+      "answer": 1,
+      "explanation": "A Money Bill can be introduced only in the Lok Sabha, not in either House.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-078",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Constitutional Bodies",
+      "difficulty": "hard",
+      "questionType": "multi_statement",
+      "question": "Consider the following statements about the Finance Commission: 1. It is constituted by the President. 2. Article 280 provides for it. 3. It recommends the distribution of certain tax revenues between the Union and states. Which are correct?",
+      "options": [
+        "1, 2 and 3",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1 and 2 only"
+      ],
+      "answer": 0,
+      "explanation": "All three statements accurately describe the constitutional basis and key function of the Finance Commission.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-079",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Fundamental Rights",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Which writ is most directly used to question the legal authority by which a person holds a public office?",
+      "options": [
+        "Prohibition",
+        "Quo warranto",
+        "Mandamus",
+        "Habeas corpus"
+      ],
+      "answer": 1,
+      "explanation": "Quo warranto asks by what authority a person claims to hold a public office.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-080",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Federalism",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Which feature most clearly reflects the federal character of the Indian Constitution?",
+      "options": [
+        "Constitutional distribution of legislative powers between Union and states",
+        "Appointment of state governors by the President",
+        "An integrated judiciary",
+        "A single citizenship"
+      ],
+      "answer": 0,
+      "explanation": "The constitutional division of legislative subjects between Union and states is a central federal feature, although India has a strong Centre.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-081",
+      "exam": "ADRE",
+      "subject": "Indian Geography",
+      "topic": "Physical Geography",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Which combination best explains the high sediment load of the Brahmaputra?",
+      "options": [
+        "A stable shield region with little rainfall",
+        "Young, tectonically active mountains, intense monsoon rainfall and extensive erosion",
+        "Absence of tributaries and floodplains",
+        "A very low gradient throughout its entire course"
+      ],
+      "answer": 1,
+      "explanation": "The river drains young, tectonically active terrain and receives intense monsoon rainfall, contributing to high sediment loads.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-082",
+      "exam": "ADRE",
+      "subject": "Indian Geography",
+      "topic": "Assam Geography",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Which of the following correctly pairs a protected area with its broad ecological setting?",
+      "options": [
+        "Nameri — coastal mangroves",
+        "Dehing Patkai — alpine tundra",
+        "Dibru-Saikhowa — riverine and wetland ecosystems",
+        "Kaziranga — cold desert"
+      ],
+      "answer": 2,
+      "explanation": "Dibru-Saikhowa is characterised by riverine, wetland and grassland habitats.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-083",
+      "exam": "ADRE",
+      "subject": "Environment",
+      "topic": "Conservation",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Which statement about an ecological corridor is most accurate?",
+      "options": [
+        "It is a barrier separating animal populations",
+        "It prevents all human-wildlife conflict",
+        "It connects habitat patches and can support movement and gene flow",
+        "It is always a legally notified national park"
+      ],
+      "answer": 2,
+      "explanation": "Corridors connect fragmented habitats and can facilitate movement, dispersal and genetic exchange.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-084",
+      "exam": "ADRE",
+      "subject": "Environment",
+      "topic": "Climate Change",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Which pairing is correct?",
+      "options": [
+        "Mitigation — disaster relief; adaptation — carbon capture only",
+        "Mitigation — reducing greenhouse-gas emissions; adaptation — adjusting to climate impacts",
+        "Mitigation — increasing exposure; adaptation — stopping all emissions",
+        "Mitigation and adaptation are identical terms"
+      ],
+      "answer": 1,
+      "explanation": "Mitigation addresses the causes of climate change; adaptation reduces vulnerability to its impacts.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-085",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "Biology",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "A person with blood group AB positive is often called a universal recipient for red-cell transfusion because:",
+      "options": [
+        "The person generally lacks anti-A and anti-B antibodies and is Rh positive",
+        "The person has no red blood cells",
+        "The person has only one type of antigen",
+        "The person produces antibodies against all blood groups"
+      ],
+      "answer": 0,
+      "explanation": "AB-positive individuals generally have A, B and Rh antigens and lack anti-A/anti-B antibodies; clinical compatibility testing is still essential.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-086",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "Physics",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "A transformer works on the principle of:",
+      "options": [
+        "Photoelectric effect",
+        "Electrostatic induction",
+        "Thermionic emission",
+        "Mutual electromagnetic induction"
+      ],
+      "answer": 3,
+      "explanation": "A transformer transfers energy between coils through changing magnetic flux and mutual induction.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-087",
+      "exam": "ADRE",
+      "subject": "Indian Economy",
+      "topic": "Public Finance",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Fiscal deficit is broadly the:",
+      "options": [
+        "Difference between direct and indirect taxes",
+        "Excess of exports over imports",
+        "Total revenue receipts of the government",
+        "Excess of total expenditure over total receipts excluding borrowings"
+      ],
+      "answer": 3,
+      "explanation": "Fiscal deficit measures the government’s borrowing requirement: total expenditure minus receipts excluding borrowings.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-088",
+      "exam": "ADRE",
+      "subject": "Computer",
+      "topic": "Cyber Security",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Which practice most directly reduces the risk of account compromise through password reuse?",
+      "options": [
+        "Use unique passwords and enable multi-factor authentication",
+        "Share passwords with trusted contacts",
+        "Use the same complex password everywhere",
+        "Disable account recovery options"
+      ],
+      "answer": 0,
+      "explanation": "Unique passwords limit credential-stuffing risk; MFA adds a second layer of protection.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-089",
+      "exam": "ADRE",
+      "subject": "Indian Geography",
+      "topic": "Drainage System",
+      "difficulty": "hard",
+      "questionType": "single",
+      "question": "Which river is an antecedent river that cuts across the Himalaya before entering the Assam plains?",
+      "options": [
+        "Luni",
+        "Godavari",
+        "Brahmaputra",
+        "Mahanadi"
+      ],
+      "answer": 2,
+      "explanation": "The Brahmaputra follows an antecedent course across the eastern Himalaya before entering the Assam valley.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-090",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Constitutional Amendments",
+      "difficulty": "medium",
+      "questionType": "single",
+      "question": "Which statement about the basic structure doctrine is correct?",
+      "options": [
+        "It is expressly listed as a separate article in Part III",
+        "It prevents every constitutional amendment",
+        "It limits Parliament’s power to amend the Constitution without invalidating the entire amending power",
+        "It applies only to ordinary laws passed by state legislatures"
+      ],
+      "answer": 2,
+      "explanation": "The basic structure doctrine, developed by the Supreme Court, limits the amending power where an amendment damages the Constitution’s basic structure.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-093",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Administration",
+      "difficulty": "very hard",
+      "questionType": "multi_statement",
+      "question": "Consider the following statements about the Ahom Paik system: 1. It was linked to organised service obligations. 2. It helped the state mobilise labour for public works and military needs. 3. It was identical to the Mughal mansabdari system. Which are correct?",
+      "options": [
+        "1, 2 and 3",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1 and 2 only"
+      ],
+      "answer": 3,
+      "explanation": "The first two statements are correct. The Paik system and Mughal mansabdari were different institutions with distinct structures.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-094",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Kingdom",
+      "difficulty": "very hard",
+      "questionType": "assertion_reason",
+      "question": "Assertion: The Battle of Saraighat should be understood as more than a naval encounter.\nReason: The Ahom defence made strategic use of river geography, fortifications, logistics and coordinated command.",
+      "options": [
+        "The Assertion is true, but the Reason is false.",
+        "The Assertion is false, but the Reason is true.",
+        "The Assertion and the Reason are both true, but the Reason does not explain the Assertion.",
+        "The Assertion and the Reason are both true, and the Reason correctly explains the Assertion."
+      ],
+      "answer": 3,
+      "explanation": "The riverine setting, defensive preparations and military coordination made the battle a wider strategic contest, not simply a clash of boats.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-095",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Ahom Kingdom",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "Which set correctly links the event, period and historical significance?",
+      "options": [
+        "Assam Association — eighteenth century — resistance to the Moamoria rebellion",
+        "Moamoria rebellion — late eighteenth century — prolonged internal challenge to Ahom authority",
+        "Yandabo — seventeenth century — Ahom victory over the Mughals",
+        "Saraighat — early nineteenth century — end of Burmese occupation"
+      ],
+      "answer": 1,
+      "explanation": "The Moamoria rebellion began in 1769 and became a prolonged internal challenge to Ahom authority.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-096",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Colonial Assam",
+      "difficulty": "very hard",
+      "questionType": "multi_statement",
+      "question": "Consider the following statements: 1. The Treaty of Yandabo was signed in 1826. 2. It followed the First Anglo-Burmese War. 3. It restored the Ahom monarchy as an independent sovereign power over all Assam. Which are correct?",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 1,
+      "explanation": "The treaty ended the war and facilitated British expansion; it did not restore an independent Ahom sovereign state over all Assam.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-097",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Colonial Assam",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "A question asks you to distinguish early political organisation from mass nationalist mobilisation in colonial Assam. Which sequence is most defensible?",
+      "options": [
+        "Quit India phase → Assam Association → Non-Cooperation phase → Civil Disobedience phase",
+        "Non-Cooperation phase → Quit India phase → Assam Association → Civil Disobedience phase",
+        "Civil Disobedience phase → Assam Association → Quit India phase → Non-Cooperation phase",
+        "Assam Association (1903) → Non-Cooperation phase → Civil Disobedience phase → Quit India phase"
+      ],
+      "answer": 3,
+      "explanation": "This sequence follows the broad chronology of early provincial political organisation and later mass movements.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-098",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Modern Assam",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "Which conclusion is best supported by the fact that Maniram Dewan, Kanaklata Barua and Bhogeswari Phukanani belong to different phases of the anti-colonial struggle?",
+      "options": [
+        "The 1857 uprising and Quit India Movement were the same event",
+        "Resistance in Assam took multiple forms across the nineteenth and twentieth centuries",
+        "Assam had no political resistance before the twentieth century",
+        "All anti-colonial activity in Assam began in 1942"
+      ],
+      "answer": 1,
+      "explanation": "These figures illustrate continuity and changing forms of anti-colonial resistance across different periods.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-099",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Assam Culture",
+      "difficulty": "very hard",
+      "questionType": "assertion_reason",
+      "question": "Assertion: Buranjis are valuable sources for reconstructing the political history of the Ahom state.\nReason: They are historical chronicles that record court events and political developments.",
+      "options": [
+        "The Assertion is true, but the Reason is false.",
+        "The Assertion and the Reason are both true, and the Reason correctly explains the Assertion.",
+        "The Assertion and the Reason are both true, but the Reason does not explain the Assertion.",
+        "The Assertion is false, but the Reason is true."
+      ],
+      "answer": 1,
+      "explanation": "Buranjis are chronicles and therefore preserve narratives of political and court events, though they still require critical source evaluation.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-100",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Assam Geography",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "A flood-management plan for the Brahmaputra valley must account for both sediment dynamics and channel migration. Which approach is most appropriate?",
+      "options": [
+        "Block all tributaries to prevent sediment entry",
+        "Rely only on embankment height and ignore upstream processes",
+        "Combine basin-scale sediment and floodplain studies with land-use planning and early warning",
+        "Treat every flood as caused solely by local rainfall"
+      ],
+      "answer": 2,
+      "explanation": "The Brahmaputra’s flood behaviour is shaped by basin processes, sediment, channel change and floodplain exposure; integrated planning is needed.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-101",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Assam Culture",
+      "difficulty": "very hard",
+      "questionType": "assertion_reason",
+      "question": "Assertion: Sattriya developed within Assam’s Neo-Vaishnavite tradition.\nReason: Satras served as important institutional centres for the development and performance of the form.",
+      "options": [
+        "The Assertion is true, but the Reason is false.",
+        "The Assertion and the Reason are both true, and the Reason correctly explains the Assertion.",
+        "The Assertion and the Reason are both true, but the Reason does not explain the Assertion.",
+        "The Assertion is false, but the Reason is true."
+      ],
+      "answer": 1,
+      "explanation": "The satra institutions nurtured the Neo-Vaishnavite performance tradition from which Sattriya developed.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-102",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Modern India",
+      "difficulty": "very hard",
+      "questionType": "chronology",
+      "question": "Consider the following events: 1. Lucknow Pact 2. Montagu Declaration 3. Rowlatt Act 4. Jallianwala Bagh massacre. Which is the correct chronological order?",
+      "options": [
+        "2–1–3–4",
+        "2–3–1–4",
+        "1–2–3–4",
+        "3–2–4–1"
+      ],
+      "answer": 2,
+      "explanation": "The Lucknow Pact came in 1916, the Montagu Declaration in 1917, the Rowlatt Act in March 1919 and the Jallianwala Bagh massacre in April 1919.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-103",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Modern India",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "Which option correctly explains the relationship between the Government of India Act, 1919 and the Government of India Act, 1935?",
+      "options": [
+        "Both Acts abolished provincial legislatures",
+        "Both Acts introduced universal adult franchise",
+        "The 1919 Act introduced dyarchy in provinces; the 1935 Act proposed provincial autonomy and a federation",
+        "The 1919 Act introduced provincial autonomy; the 1935 Act introduced dyarchy in provinces"
+      ],
+      "answer": 2,
+      "explanation": "The 1919 Act introduced dyarchy at the provincial level; the 1935 Act provided for provincial autonomy and proposed an all-India federation.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-104",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Ancient India",
+      "difficulty": "very hard",
+      "questionType": "matching",
+      "question": "Consider the following pairs: 1. Hathigumpha — Kharavela 2. Aihole — Pulakeshin II 3. Junagadh — Rudradaman. Which are correctly matched?",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": 3,
+      "explanation": "All three are correctly matched and represent distinct inscriptional traditions.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-105",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Ancient India",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "Which inference about inscriptions as historical sources is methodologically sound?",
+      "options": [
+        "They are always neutral and free from political bias",
+        "They provide complete social history without interpretation",
+        "They can never be compared with coins or literary sources",
+        "They provide valuable contemporary evidence but must be read with attention to royal praise, purpose and context"
+      ],
+      "answer": 3,
+      "explanation": "Inscriptions are crucial primary sources, but their purpose, patronage, language and political context must be critically assessed.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-106",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Medieval India",
+      "difficulty": "very hard",
+      "questionType": "multi_statement",
+      "question": "Consider the following statements about the Delhi Sultanate iqta system: 1. Iqtas were revenue assignments. 2. Muqtis were responsible for administration and revenue collection in their assignments. 3. Iqtas were necessarily hereditary private property. Which are correct?",
+      "options": [
+        "1, 2 and 3",
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only"
+      ],
+      "answer": 2,
+      "explanation": "Iqtas were administrative-revenue assignments, not necessarily hereditary private property.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-107",
+      "exam": "ADRE",
+      "subject": "Indian History",
+      "topic": "Modern India",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "Which pairing correctly distinguishes the objectives of the Home Rule Leagues and the Non-Cooperation Movement?",
+      "options": [
+        "Both began after the Quit India Movement",
+        "Home Rule demanded immediate partition; Non-Cooperation supported colonial recruitment",
+        "Both were armed revolutionary organisations",
+        "Home Rule sought self-government within the Empire; Non-Cooperation used mass withdrawal of cooperation from colonial institutions"
+      ],
+      "answer": 3,
+      "explanation": "The Home Rule Leagues campaigned for self-government; Non-Cooperation was a mass movement launched in 1920.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-108",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Constitution",
+      "difficulty": "very hard",
+      "questionType": "multi_statement",
+      "question": "Consider the following statements: 1. A Constitutional Amendment Bill may be introduced in either House of Parliament. 2. There is no provision for a joint sitting to resolve a deadlock on such a Bill. 3. Every constitutional amendment requires ratification by at least half the states. Which are correct?",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "answer": 2,
+      "explanation": "The first two are correct. State ratification is required only for amendments affecting specified federal provisions.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-109",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Federalism",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "Which of the following amendments requires ratification by at least half of the state legislatures?",
+      "options": [
+        "An amendment changing the name of a state by ordinary law",
+        "An amendment changing the distribution of legislative powers between the Union and states",
+        "An amendment changing the salary of a Supreme Court judge",
+        "An amendment to a parliamentary committee rule"
+      ],
+      "answer": 1,
+      "explanation": "Changes to specified federal provisions, including distribution of legislative powers, require state ratification under Article 368.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-110",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Constitutional Bodies",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "Which statement about the Election Commission of India is correct?",
+      "options": [
+        "It conducts elections to panchayats and municipalities in every state",
+        "It is a statutory body created by an ordinary law",
+        "It is subordinate to the Union Cabinet",
+        "It is a constitutional body under Article 324"
+      ],
+      "answer": 3,
+      "explanation": "Article 324 vests superintendence, direction and control of specified elections in the Election Commission of India.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-111",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Parliament",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "A Bill is certified as a Money Bill by the Speaker of the Lok Sabha. Which statement is correct?",
+      "options": [
+        "The Rajya Sabha has an equal power to veto it",
+        "A joint sitting must be called if the Houses disagree",
+        "The Rajya Sabha can recommend changes but cannot amend or reject it as an ordinary bill",
+        "The President may return it to the Lok Sabha for reconsideration"
+      ],
+      "answer": 2,
+      "explanation": "The Rajya Sabha has a recommendatory role and must return a Money Bill within 14 days.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-112",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Judiciary",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "Which distinction between Articles 32 and 226 is correct?",
+      "options": [
+        "Article 32 concerns Supreme Court enforcement of Fundamental Rights; Article 226 empowers High Courts to issue writs for Fundamental Rights and other purposes",
+        "Both articles confer identical jurisdiction on district courts",
+        "Article 226 can be used only during a national emergency",
+        "Article 32 applies only to High Courts; Article 226 only to the Supreme Court"
+      ],
+      "answer": 0,
+      "explanation": "Article 226 gives High Courts wider writ jurisdiction, extending beyond Fundamental Rights to other legal rights.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-113",
+      "exam": "ADRE",
+      "subject": "Indian Geography",
+      "topic": "Physical Geography",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "Why can a river with a high sediment load show rapid channel instability in a large alluvial valley?",
+      "options": [
+        "Sediment load prevents any lateral channel movement",
+        "High sediment load eliminates flood risk",
+        "Deposition and erosion can shift bars and channels across a low-gradient floodplain",
+        "Alluvial rivers have fixed bedrock channels"
+      ],
+      "answer": 2,
+      "explanation": "Sediment deposition and bank erosion can drive channel migration, braiding and instability in alluvial valleys.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-114",
+      "exam": "ADRE",
+      "subject": "Indian Geography",
+      "topic": "Indian Climate",
+      "difficulty": "very hard",
+      "questionType": "assertion_reason",
+      "question": "Assertion: Indian monsoon variability cannot be explained by local rainfall conditions alone.\nReason: It is influenced by land-sea thermal contrast, atmospheric circulation, ocean-atmosphere interactions and regional topography.",
+      "options": [
+        "The Assertion is true, but the Reason is false.",
+        "The Assertion and the Reason are both true, and the Reason correctly explains the Assertion.",
+        "The Assertion and the Reason are both true, but the Reason does not explain the Assertion.",
+        "The Assertion is false, but the Reason is true."
+      ],
+      "answer": 1,
+      "explanation": "The monsoon is a large-scale coupled circulation system, so regional rainfall reflects multiple interacting atmospheric, oceanic and geographic factors.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-115",
+      "exam": "ADRE",
+      "subject": "Environment",
+      "topic": "Biodiversity",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "Which statement correctly distinguishes in-situ from ex-situ conservation?",
+      "options": [
+        "In-situ means captive breeding; ex-situ means national parks",
+        "Ex-situ conservation always replaces habitat protection",
+        "Both terms refer only to seed storage",
+        "In-situ protects species in their natural habitats; ex-situ conserves them outside those habitats"
+      ],
+      "answer": 3,
+      "explanation": "National parks and sanctuaries are in-situ approaches; zoos, botanical gardens and gene banks are ex-situ approaches.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-116",
+      "exam": "ADRE",
+      "subject": "Environment",
+      "topic": "Climate Change",
+      "difficulty": "very hard",
+      "questionType": "assertion_reason",
+      "question": "Assertion: Wetland restoration can provide both climate adaptation and mitigation benefits.\nReason: Wetlands can reduce flood vulnerability and store carbon.",
+      "options": [
+        "The Assertion and the Reason are both true, and the Reason correctly explains the Assertion.",
+        "The Assertion is true, but the Reason is false.",
+        "The Assertion and the Reason are both true, but the Reason does not explain the Assertion.",
+        "The Assertion is false, but the Reason is true."
+      ],
+      "answer": 0,
+      "explanation": "Wetlands can help communities adapt to flood impacts while also storing carbon, so both benefits can occur together.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-117",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "Biology",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "A mutation changes a codon but does not change the amino acid encoded. This is best described as:",
+      "options": [
+        "A frameshift mutation",
+        "A nonsense mutation",
+        "A synonymous mutation",
+        "A chromosome deletion"
+      ],
+      "answer": 2,
+      "explanation": "A synonymous (silent) mutation changes a codon without changing the encoded amino acid because of genetic-code redundancy.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-118",
+      "exam": "ADRE",
+      "subject": "General Science",
+      "topic": "Physics",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "A body moves in a circular path at constant speed. Which statement is correct?",
+      "options": [
+        "Its velocity changes continuously because its direction changes",
+        "Its momentum remains a constant vector",
+        "No centripetal force is required",
+        "Its acceleration is zero because speed is constant"
+      ],
+      "answer": 0,
+      "explanation": "Velocity is a vector, so changing direction means changing velocity; centripetal acceleration is directed toward the centre.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-119",
+      "exam": "ADRE",
+      "subject": "Indian Economy",
+      "topic": "Macroeconomics",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "If nominal GDP rises by 8% while the GDP deflator rises by 5%, the approximate real GDP growth rate is:",
+      "options": [
+        "About 5%",
+        "About 3%",
+        "About 8%",
+        "About 13%"
+      ],
+      "answer": 1,
+      "explanation": "Real growth is approximately nominal growth minus inflation measured by the deflator: 8% − 5% ≈ 3%.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-120",
+      "exam": "ADRE",
+      "subject": "Computer",
+      "topic": "Cyber Security",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "A user receives a message that imitates a bank and asks them to enter credentials on a look-alike website. This is primarily an example of:",
+      "options": [
+        "Data compression",
+        "Defragmentation",
+        "Load balancing",
+        "Phishing"
+      ],
+      "answer": 3,
+      "explanation": "Phishing uses deceptive communications and counterfeit pages to steal credentials or other sensitive information.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-121",
+      "exam": "ADRE",
+      "subject": "Assam History",
+      "topic": "Colonial Assam",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "Which option best distinguishes the political significance of the Assam Association from that of the later provincial Congress organisation?",
+      "options": [
+        "Both were exclusively cultural organisations without political activity",
+        "The Association was formed after independence and replaced the provincial Congress",
+        "The Association was a military body created during the Burmese invasions",
+        "The Association was an early provincial political platform; later Congress organisation became part of a wider mass nationalist movement"
+      ],
+      "answer": 3,
+      "explanation": "The Assam Association (1903) represents an early phase of organised provincial politics; later Congress activity became linked to wider nationalist mobilisation.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    },
+    {
+      "id": "axp-122",
+      "exam": "ADRE",
+      "subject": "Indian Polity",
+      "topic": "Federalism",
+      "difficulty": "very hard",
+      "questionType": "single",
+      "question": "A constitutional amendment changes the representation of states in Parliament. Which procedural requirement is most likely to apply?",
+      "options": [
+        "A referendum in every district",
+        "Approval by the Rajya Sabha alone",
+        "Approval by a joint sitting only",
+        "Ratification by at least half of the state legislatures"
+      ],
+      "answer": 3,
+      "explanation": "Changes affecting representation of states in Parliament fall within federal provisions that require ratification by at least half of the state legislatures.",
+      "source": "Original AxomPrep question, independently written using the uploaded references for topic coverage and exam-style guidance."
+    }
+  ]
+}
