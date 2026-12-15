@@ -1,197 +1,42 @@
-/* AxomPrep practice engine — corrected for the repository's current root-level question bank. */
 'use strict';
-const BANK_URL='./adre-model-100-en.json'
-let bank = [], session = [], index = 0, answers = {}, timer = null;
-let seconds = 0, mode = 'untimed', setSize = 100, completed = false;
-const $ = (selector) => document.querySelector(selector);
-const $$ = (selector) => [...document.querySelectorAll(selector)];
-
-function toast(message) {
-  const node = $('#toast');
-  if (!node) return;
-  node.textContent = message;
-  node.classList.add('show');
-  window.clearTimeout(toast.timeout);
-  toast.timeout = window.setTimeout(() => node.classList.remove('show'), 3200);
+const BANK_FILES = ['./adre-model-100-en.json', './adre-advanced-120-en.json'];
+let bank = [], session = [], index = 0, answers = {}, flagged = new Set();
+let timer = null, seconds = 0, mode = 'practice', setSize = 30, completed = false;
+const $ = (s) => document.querySelector(s);
+const $$ = (s) => [...document.querySelectorAll(s)];
+const safe = (value) => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle = (array) => { const a=[...array]; for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
+const difficultyLabel = (d) => ({easy:'Easy',medium:'Medium',hard:'Hard','very hard':'Very Hard'}[d] || 'Easy');
+function toast(message){const el=$('#toast');if(!el)return;el.textContent=message;el.classList.add('show');clearTimeout(toast._timer);toast._timer=setTimeout(()=>el.classList.remove('show'),3000);}
+function normalizeQuestion(q, source, i){
+  if(!q || typeof q.question!=='string' || !Array.isArray(q.options) || q.options.length!==4) return null;
+  const answer=Number(q.answer);
+  if(!Number.isInteger(answer)||answer<0||answer>3) return null;
+  const difficulty=String(q.difficulty||'easy').toLowerCase().trim();
+  return {...q,id:`${source}-${q.id||i}`,subject:String(q.subject||'General Studies'),topic:String(q.topic||q.subject||'General Studies'),difficulty:['easy','medium','hard','very hard'].includes(difficulty)?difficulty:'easy',questionType:String(q.questionType||'single'),answer,options:q.options.map(String),explanation:String(q.explanation||'Review the related topic and verify the key concept.'),exam:String(q.exam||'ADRE')};
 }
-function shuffle(items) {
-  const copy = [...items];
-  for (let i = copy.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [copy[i], copy[j]] = [copy[j], copy[i]];
-  }
-  return copy;
+async function loadBank(){
+  const results=await Promise.allSettled(BANK_FILES.map(async(url,i)=>{const response=await fetch(url,{cache:'no-store'});if(!response.ok)throw new Error(`${url} returned ${response.status}`);const data=await response.json();if(!Array.isArray(data.questions))throw new Error(`${url} has no questions array`);return data.questions.map((q,n)=>normalizeQuestion(q,i===0?'starter':'advanced',n)).filter(Boolean);}));
+  const loaded=results.filter(x=>x.status==='fulfilled').flatMap(x=>x.value);
+  const seen=new Set();bank=loaded.filter(q=>{if(seen.has(q.id))return false;seen.add(q.id);return true;});
+  if(!bank.length)throw new Error('No valid questions were found in either question file.');
+  const failures=results.filter(x=>x.status==='rejected');
+  if(failures.length)console.warn('Some question files could not be loaded:',failures.map(x=>x.reason));
 }
-function safe(value) {
-  return String(value ?? '').replace(/[&<>"']/g, ch => ({
-    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
-  })[ch]);
-}
-function progress() {
-  try {
-    const value = JSON.parse(localStorage.getItem('axomprep_progress'));
-    return value && typeof value === 'object'
-      ? { sessions: Number(value.sessions) || 0, answered: Number(value.answered) || 0, best: Number(value.best) || 0 }
-      : { sessions: 0, answered: 0, best: 0 };
-  } catch { return { sessions: 0, answered: 0, best: 0 }; }
-}
-function renderProgress() {
-  const p = progress();
-  if ($('#attemptCount')) $('#attemptCount').textContent = p.sessions;
-  if ($('#answeredCount')) $('#answeredCount').textContent = p.answered;
-  if ($('#bestScore')) $('#bestScore').textContent = p.sessions ? `${p.best}%` : '—';
-}
-function saveProgress(score, total) {
-  const p = progress();
-  p.sessions += 1;
-  p.answered += total;
-  p.best = Math.max(p.best, Math.round(score / total * 100));
-  try { localStorage.setItem('axomprep_progress', JSON.stringify(p)); } catch (err) { console.warn('Progress could not be saved:', err); }
-  renderProgress();
-}
-function renderSubjects() {
-  const subjects = [...new Set(bank.map(q => q.subject))].sort();
-  const select = $('#subjectSelect');
-  select.innerHTML = '<option value="All">All subjects (mixed)</option>' +
-    subjects.map(s => `<option value="${safe(s)}">${safe(s)}</option>`).join('');
-  const icons = {
-    'Assam History': '🏛️', 'Assam Geography': '🗺️', 'Assam Culture': '🎭',
-    'Indian Polity': '⚖️', 'Indian History': '📜', 'Indian Geography': '🌏',
-    'General Science': '🔬', Mathematics: '➗', Reasoning: '🧠', English: '✍️'
-  };
-  $('#subjectGrid').innerHTML = subjects.map(subject => {
-    const count = bank.filter(q => q.subject === subject).length;
-    return `<button type="button" class="subject-card" data-subject="${safe(subject)}">
-      <span class="subject-icon">${icons[subject] || '📘'}</span>
-      <b>${safe(subject)}</b><span>${count} practice questions →</span></button>`;
-  }).join('');
-  $$('.subject-card').forEach(button => button.addEventListener('click', () => {
-    select.value = button.dataset.subject;
-    $('#practice').scrollIntoView({ behavior: 'smooth' });
-    toast(`${button.dataset.subject} selected. Choose a set size and start.`);
-  }));
-}
-function start() {
-  const subject = $('#subjectSelect').value;
-  const pool = bank.filter(q => subject === 'All' || q.subject === subject);
-  if (!pool.length) return toast('No questions are available for this subject yet.');
-  session = shuffle(pool).slice(0, Math.min(setSize, pool.length));
-  index = 0; answers = {}; completed = false;
-  mode = $('#modeSelect').value;
-  seconds = mode === 'timed' ? 3600 : 0;
-  $('#quizModal').classList.remove('hidden');
-  document.body.style.overflow = 'hidden';
-  window.clearInterval(timer);
-  if (mode === 'timed') {
-    timer = window.setInterval(() => {
-      seconds = Math.max(0, seconds - 1);
-      const clock = $('#timer');
-      if (clock) clock.textContent = fmt(seconds);
-      if (seconds === 0) { window.clearInterval(timer); finish(); toast('Time is up. Your answers have been submitted.'); }
-    }, 1000);
-  }
-  renderQuestion();
-}
-function fmt(value) {
-  return `${String(Math.floor(Math.max(0, value) / 60)).padStart(2, '0')}:${String(Math.max(0, value) % 60).padStart(2, '0')}`;
-}
-function renderQuestion() {
-  const q = session[index];
-  const answered = Object.prototype.hasOwnProperty.call(answers, index);
-  const examName = $('#examSelect').selectedOptions[0]?.textContent || 'ADRE';
-  $('#quizContent').innerHTML = `
-    <div class="quiz-head"><div><h2 id="quizTitle">${safe(examName)} · Practice</h2>
-      <p>${mode === 'untimed' ? 'Untimed practice' : 'Timed mock practice'} · ${session.length} questions</p></div>
-      <button type="button" class="quiz-close" id="closeQuiz" aria-label="Close practice">Close ×</button></div>
-    <div class="quiz-progress"><i style="width:${(index + 1) / session.length * 100}%"></i></div>
-    <div class="quiz-meta"><span>Question ${index + 1} of ${session.length} · ${safe(q.subject)}</span>
-      <span>${mode === 'timed' ? `<b class="quiz-timer" id="timer">${fmt(seconds)}</b>` : 'No timer'}</span></div>
-    <div class="quiz-q">${index + 1}. ${safe(q.question)}</div>
-    <div class="quiz-options">${q.options.map((option, i) => `<button type="button" class="quiz-option ${answers[index] === i ? 'selected' : ''}" data-answer="${i}" aria-pressed="${answers[index] === i}">${String.fromCharCode(65 + i)}. ${safe(option)}</button>`).join('')}</div>
-    ${answered ? `<div class="explanation"><b>${answers[index] === q.answer ? 'Correct.' : 'Not quite.'}</b> Correct answer: ${String.fromCharCode(65 + q.answer)}. ${safe(q.options[q.answer])}<br>${safe(q.explanation)}</div>` : ''}
-    <div class="quiz-nav"><button type="button" class="btn" id="prevBtn" ${index === 0 ? 'disabled' : ''} style="background:#edf2f5;color:#344a60">← Previous</button>
-      <span style="font-size:10px;color:#8290a0;align-self:center">${Object.keys(answers).length} answered</span>
-      ${index === session.length - 1 ? '<button type="button" class="btn btn-primary" id="submitBtn">Finish session</button>' : '<button type="button" class="btn btn-primary" id="nextBtn">Next question →</button>'}</div>`;
-  $('#closeQuiz').addEventListener('click', closeQuiz);
-  $$('[data-answer]').forEach(button => button.addEventListener('click', () => {
-    answers[index] = Number(button.dataset.answer);
-    renderQuestion();
-  }));
-  $('#prevBtn').addEventListener('click', () => { if (index > 0) { index--; renderQuestion(); } });
-  const next = $('#nextBtn');
-  if (next) next.addEventListener('click', () => { if (index < session.length - 1) { index++; renderQuestion(); } });
-  const submit = $('#submitBtn');
-  if (submit) submit.addEventListener('click', finish);
-}
-function closeQuiz() {
-  window.clearInterval(timer);
-  $('#quizModal').classList.add('hidden');
-  document.body.style.overflow = '';
-}
-function finish() {
-  if (completed || !session.length) return;
-  completed = true;
-  window.clearInterval(timer);
-  const score = session.reduce((sum, q, i) => sum + (answers[i] === q.answer ? 1 : 0), 0);
-  saveProgress(score, session.length);
-  const review = session.map((q, i) => `<div class="result-item"><b>${i + 1}. ${safe(q.question)}</b>
-    <div>Your answer: ${answers[i] === undefined ? 'Not attempted' : safe(q.options[answers[i]])}</div>
-    <div>Correct answer: <strong>${safe(q.options[q.answer])}</strong></div>
-    <div style="color:#718195">${safe(q.explanation)}</div></div>`).join('');
-  $('#quizContent').innerHTML = `<div class="quiz-head"><div><h2>Session complete</h2><p>Review every answer and explanation below.</p></div><button type="button" class="quiz-close" id="closeQuiz">Close ×</button></div>
-    <div class="result-score"><strong>${score} / ${session.length}</strong><span>${Math.round(score / session.length * 100)}% accuracy · ${Object.keys(answers).length} attempted</span></div>
-    <div class="result-list">${review}</div><div style="display:flex;gap:10px;margin-top:18px;flex-wrap:wrap"><button type="button" class="btn btn-primary" id="againBtn">New session</button><button type="button" class="btn" id="doneBtn" style="background:#edf2f5;color:#344a60">Done</button></div>`;
-  $('#closeQuiz').addEventListener('click', closeQuiz);
-  $('#doneBtn').addEventListener('click', closeQuiz);
-  $('#againBtn').addEventListener('click', () => { closeQuiz(); start(); });
-}
-function showLoadError(message) {
-  const area = $('#subjectGrid');
-  if (area) area.innerHTML = `<div role="alert" style="grid-column:1/-1;padding:18px;border:1px solid #f0c7c7;border-radius:12px;background:#fff7f7;color:#8c3030;line-height:1.6"><b>Practice questions could not be loaded.</b><br>${safe(message)}<br><small>Check that <code>adre-model-100-en.json</code> is in the same repository folder as <code>index.html</code>.</small></div>`;
-  const startButton = $('#startBtn');
-  if (startButton) startButton.disabled = true;
-}
-async function init() {
-  try {
-    const response = await fetch(BANK_URL, { cache: 'no-store' });
-    if (!response.ok) throw new Error(`Question bank request returned ${response.status}.`);
-    const data = await response.json();
-    if (!data || !Array.isArray(data.questions) || data.questions.length !== 100) throw new Error('The question file is incomplete or has an unexpected format.');
-    const valid = data.questions.every(q => q && typeof q.question === 'string' && Array.isArray(q.options) && q.options.length === 4 && Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 4 && typeof q.explanation === 'string' && q.subject);
-    if (!valid) throw new Error('One or more questions have invalid options, answers or explanations.');
-    bank = data.questions;
-    renderSubjects(); renderProgress();
-  } catch (error) {
-    console.error('AxomPrep initialisation failed:', error);
-    showLoadError(error.message || 'Please refresh and try again.');
-  }
-}
-
-$$('.size-btn').forEach(button => button.addEventListener('click', () => {
-  $$('.size-btn').forEach(item => item.classList.remove('active'));
-  button.classList.add('active');
-  setSize = Number(button.dataset.size);
-}));
-$('#startBtn')?.addEventListener('click', start);
-$('#resetProgress')?.addEventListener('click', () => {
-  if (window.confirm('Reset practice statistics saved on this device?')) {
-    localStorage.removeItem('axomprep_progress'); renderProgress(); toast('Local practice statistics reset.');
-  }
-});
-$('#menuToggle')?.addEventListener('click', () => {
-  const nav = document.querySelector('.topbar nav');
-  if (!nav) return;
-  const isOpen = nav.dataset.open === 'true';
-  nav.dataset.open = String(!isOpen);
-  nav.style.display = isOpen ? '' : 'flex';
-  nav.style.position = isOpen ? '' : 'absolute';
-  nav.style.top = isOpen ? '' : '68px';
-  nav.style.right = isOpen ? '' : '12px';
-  nav.style.background = isOpen ? '' : '#fff';
-  nav.style.padding = isOpen ? '' : '18px';
-  nav.style.border = isOpen ? '' : '1px solid #e4eaf0';
-  nav.style.borderRadius = isOpen ? '' : '10px';
-  nav.style.flexDirection = isOpen ? '' : 'column';
-});
-if ($('#year')) $('#year').textContent = new Date().getFullYear();
-init();
+function progress(){try{return JSON.parse(localStorage.getItem('axomprep_progress_v2'))||{sessions:0,answered:0,best:0};}catch{return{sessions:0,answered:0,best:0};}}
+function saveProgress(score,total,attempted){const p=progress();p.sessions++;p.answered+=attempted;p.best=Math.max(p.best,Math.round(score/total*100));try{localStorage.setItem('axomprep_progress_v2',JSON.stringify(p));}catch(e){console.warn('Progress could not be saved',e);}renderProgress();}
+function renderProgress(){const p=progress();$('#attemptCount').textContent=p.sessions;$('#answeredCount').textContent=p.answered;$('#bestScore').textContent=p.sessions?`${p.best}%`:'—';}
+function selectedPool(){const subject=$('#subjectSelect').value;const difficulty=$('#difficultySelect').value;return bank.filter(q=>(subject==='All'||q.subject===subject)&&(difficulty==='all'||q.difficulty===difficulty));}
+function updateAvailability(){if(!bank.length)return;const count=selectedPool().length;$('#availableCount').textContent=`${count} questions match your filters`;$('#sizeHint').textContent=`${setSize}-question set selected`;$$('.size-btn').forEach(b=>{const n=Number(b.dataset.size);b.disabled=n>count;b.classList.toggle('active',n===setSize);});if(setSize>count){const available=[100,50,30].find(n=>n<=count);if(available){setSize=available;$$('.size-btn').forEach(b=>b.classList.toggle('active',Number(b.dataset.size)===setSize));$('#sizeHint').textContent=`${setSize}-question set selected`;}}
+  $('#startBtn').disabled=count<30;$('#startBtn').innerHTML=count<30?'Not enough questions for a 30-question set <span>—</span>':'Start practice session <span>→</span>';}
+function renderSubjects(){const subjects=[...new Set(bank.map(q=>q.subject))].sort();const icons={'Assam History':'🏛️','Assam Geography':'🗺️','Assam Culture':'🎭','Indian Polity':'⚖️','Indian History':'📜','Indian Geography':'🌏','Environment':'🌿','General Science':'🔬','Indian Economy':'📈','Computer':'💻'};$('#subjectSelect').innerHTML='<option value="All">All subjects (mixed)</option>'+subjects.map(s=>`<option value="${safe(s)}">${safe(s)}</option>`).join('');$('#subjectGrid').innerHTML=subjects.map(s=>`<button class="subject-card" data-subject="${safe(s)}"><span class="subject-icon">${icons[s]||'📘'}</span><b>${safe(s)}</b><span>${bank.filter(q=>q.subject===s).length} questions · Select subject →</span></button>`).join('');$$('.subject-card').forEach(b=>b.addEventListener('click',()=>{$('#subjectSelect').value=b.dataset.subject;updateAvailability();$('#practice').scrollIntoView({behavior:'smooth'});toast(`${b.dataset.subject} selected. Choose a set size and start.`);}));$('#bankCount').textContent=bank.length+'+';}
+function fmt(s){return `${String(Math.floor(Math.max(0,s)/60)).padStart(2,'0')}:${String(Math.max(0,s)%60).padStart(2,'0')}`;}
+function start(){const pool=selectedPool();if(pool.length<30){toast('This filter has fewer than 30 questions. Choose another level or subject.');return;}if(pool.length<setSize){toast(`Only ${pool.length} questions match this filter. Choose a smaller set.`);return;}session=shuffle(pool).slice(0,setSize);index=0;answers={};flagged=new Set();completed=false;mode=$('#modeSelect').value;seconds=mode==='mock'?setSize*60:0;$('#quizModal').classList.remove('hidden');document.body.style.overflow='hidden';clearInterval(timer);if(mode==='mock'){timer=setInterval(()=>{seconds--;const el=$('#timer');if(el)el.textContent=fmt(seconds);if(seconds<=0){finish(true);toast('Practice timer ended. Your answers have been submitted.');}},1000);}renderQuestion();}
+function navGrid(){return `<div class="quiz-side"><h4>QUESTION NAVIGATION</h4><div class="nav-grid">${session.map((q,i)=>`<button class="nav-dot ${answers[i]!==undefined?'answered':''} ${flagged.has(i)?'flagged':''} ${i===index?'current':''}" data-jump="${i}" aria-label="Question ${i+1}">${i+1}</button>`).join('')}</div><div class="legend"><span>Answered</span><span>Review</span></div><div class="quiz-tools"><button class="small-btn" id="flagBtn">${flagged.has(index)?'Remove flag':'Mark for review'}</button><button class="small-btn" id="clearBtn">Clear answer</button></div></div>`;}
+function renderQuestion(){if(!session.length)return;const q=session[index],answered=answers[index]!==undefined;const showFeedback=mode==='practice'&&answered;const optionHtml=q.options.map((o,i)=>{let cls='quiz-option';if(answered&&answers[index]===i)cls+=' selected';if(showFeedback&&i===q.answer)cls+=' correct';if(showFeedback&&answers[index]===i&&i!==q.answer)cls+=' wrong';return `<button class="${cls}" data-answer="${i}">${String.fromCharCode(65+i)}. ${safe(o)}</button>`;}).join('');
+  $('#quizContent').innerHTML=`<div class="quiz-head"><div><h2 id="quizTitle">${safe($('#examSelect').selectedOptions[0].textContent)} · ${mode==='mock'?'Mock Test':'Practice'}</h2><p>${mode==='mock'?'Answers and explanations appear after submission':'Instant answer feedback is enabled'} · ${session.length} questions</p></div><button class="quiz-close" id="closeQuiz">Close ×</button></div><div class="quiz-progress"><i style="width:${(index+1)/session.length*100}%"></i></div><div class="quiz-meta"><span>Question ${index+1} of ${session.length} · ${safe(q.subject)}</span><span>${mode==='mock'?`<b class="quiz-timer" id="timer">${fmt(seconds)}</b>`:'Untimed'}</span></div><div class="quiz-main"><div class="quiz-q-card"><div class="q-tags"><span class="q-tag">${safe(q.topic)}</span><span class="q-tag difficulty">${difficultyLabel(q.difficulty)}</span><span class="q-tag">${safe(q.questionType.replaceAll('_',' '))}</span></div><div class="quiz-q">${index+1}. ${safe(q.question)}</div><div class="quiz-options">${optionHtml}</div>${showFeedback?`<div class="explanation"><b>${answers[index]===q.answer?'Correct answer.':'Review this one.'}</b> Correct option: ${String.fromCharCode(65+q.answer)}. ${safe(q.options[q.answer])}<br>${safe(q.explanation)}</div>`:''}<div class="quiz-nav"><button class="btn" id="prevBtn" ${index===0?'disabled':''} style="background:#e9eef2;color:#344a60">← Previous</button><span style="font-size:10px;color:#8290a0">${Object.keys(answers).length} / ${session.length} answered</span>${index===session.length-1?'<button class="btn btn-primary" id="submitBtn">Submit session</button>':'<button class="btn btn-primary" id="nextBtn">Next question →</button>'}</div></div>${navGrid()}</div>`;
+  $('#closeQuiz').onclick=()=>closeQuiz(true);$$('[data-answer]').forEach(b=>b.onclick=()=>{answers[index]=Number(b.dataset.answer);renderQuestion();});$$('[data-jump]').forEach(b=>b.onclick=()=>{index=Number(b.dataset.jump);renderQuestion();});$('#prevBtn').onclick=()=>{if(index>0){index--;renderQuestion();}};const next=$('#nextBtn');if(next)next.onclick=()=>{index++;renderQuestion();};const submit=$('#submitBtn');if(submit)submit.onclick=()=>finish(false);$('#flagBtn').onclick=()=>{if(flagged.has(index))flagged.delete(index);else flagged.add(index);renderQuestion();};$('#clearBtn').onclick=()=>{delete answers[index];renderQuestion();};}
+function closeQuiz(confirmExit=false){if(confirmExit&&!completed&&session.length&&!confirm('Exit this session? Your unfinished answers will not be added to progress.'))return;clearInterval(timer);$('#quizModal').classList.add('hidden');document.body.style.overflow='';}
+function finish(auto=false){if(completed)return;const unanswered=session.length-Object.keys(answers).length;if(!auto&&unanswered>0&&!confirm(`You have ${unanswered} unanswered question(s). Submit anyway?`))return;completed=true;clearInterval(timer);const score=session.reduce((n,q,i)=>n+(answers[i]===q.answer?1:0),0);const attempted=Object.keys(answers).length;saveProgress(score,session.length,attempted);const review=session.map((q,i)=>{const correct=answers[i]===q.answer;return `<article class="result-item"><b>${i+1}. ${safe(q.question)}</b><div class="${correct?'review-good':'review-bad'}">${correct?'Correct':'Incorrect / not attempted'}</div><div>Your answer: ${answers[i]===undefined?'Not attempted':safe(q.options[answers[i]])}</div><div><strong>Correct answer: ${safe(q.options[q.answer])}</strong></div><div style="color:#718195;margin-top:5px">${safe(q.explanation)}</div></article>`;}).join('');$('#quizContent').innerHTML=`<div class="quiz-head"><div><h2>Session complete</h2><p>${mode==='mock'?'Mock test submitted.':'Practice session completed.'} Review each answer and explanation.</p></div><button class="quiz-close" id="closeResults">Close ×</button></div><div class="result-score"><strong>${score} / ${session.length}</strong><span>${Math.round(score/session.length*100)}% accuracy · ${attempted} attempted · ${session.length-attempted} unanswered</span></div><div class="result-list">${review}</div><div class="quiz-tools"><button class="btn btn-primary" id="againBtn">New session</button><button class="btn" id="doneBtn" style="background:#e9eef2;color:#344a60">Done</button></div>`;$('#closeResults').onclick=()=>closeQuiz();$('#doneBtn').onclick=()=>closeQuiz();$('#againBtn').onclick=()=>{closeQuiz();start();};}
+async function init(){try{await loadBank();renderSubjects();renderProgress();updateAvailability();$('#startBtn').disabled=false;}catch(e){console.error(e);$('#availableCount').textContent='Question bank could not be loaded';$('#startBtn').disabled=true;$('#startBtn').textContent='Question bank unavailable';toast('Question bank failed to load. Check that both JSON files are uploaded beside app.js.');}}
+$$('.size-btn').forEach(b=>b.addEventListener('click',()=>{if(b.disabled)return;setSize=Number(b.dataset.size);updateAvailability();}));$('#difficultySelect').addEventListener('change',updateAvailability);$('#subjectSelect').addEventListener('change',updateAvailability);$('#startBtn').addEventListener('click',start);$('#resetProgress').addEventListener('click',()=>{if(confirm('Reset practice statistics saved on this device?')){localStorage.removeItem('axomprep_progress_v2');renderProgress();toast('Practice statistics reset.');}});$('#menuToggle').addEventListener('click',()=>{const n=$('#mainNav');n.style.display=n.style.display==='flex'?'none':'flex';});$('#year').textContent=new Date().getFullYear();init();
