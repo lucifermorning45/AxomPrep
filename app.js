@@ -1,6 +1,6 @@
 /* AxomPrep practice engine — corrected for the repository's current root-level question bank. */
 'use strict';
-const BANK_URL = './adre-model-100-en.json';
+const BANK_URL='./adre-model-100-en.json'
 let bank = [], session = [], index = 0, answers = {}, timer = null;
 let seconds = 0, mode = 'untimed', setSize = 100, completed = false;
 const $ = (selector) => document.querySelector(selector);
