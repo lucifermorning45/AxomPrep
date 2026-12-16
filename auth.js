@@ -36,6 +36,7 @@
       '<label>Email address<input name="email" type="email" autocomplete="email" required maxlength="254"></label>' +
       '<label>Password <span class="axom-optional">(minimum 8 characters)</span><input name="password" type="password" autocomplete="new-password" required minlength="8"></label>' +
       '<button class="axom-auth-submit" type="submit">Create my account</button><p class="axom-auth-legal">Your phone number is optional.</p></form>' +
+      '<form id="axomResetForm" class="axom-auth-form" hidden><label>New password<input name="password" type="password" autocomplete="new-password" required minlength="8"></label><button class="axom-auth-submit" type="submit">Update password</button></form>' +
       '<div id="axomProfilePanel" hidden><div class="axom-profile-avatar" id="axomProfileAvatar">A</div><h3 id="axomProfileName"></h3><p id="axomProfileEmail" class="axom-profile-email"></p>' +
       '<form id="axomProfileForm" class="axom-auth-form"><label>Full name<input name="full_name" required maxlength="80"></label>' +
       '<label>Preferred examination<select name="preferred_exam" required>' + options(exams) + '</select></label>' +
@@ -50,13 +51,14 @@
     const status = document.getElementById('axomAuthStatus');
     const login = document.getElementById('axomLoginForm');
     const signup = document.getElementById('axomSignupForm');
+    const resetForm = document.getElementById('axomResetForm');
     const profilePanel = document.getElementById('axomProfilePanel');
     const setup = document.getElementById('axomAuthSetup');
     const tabs = Array.from(root.querySelectorAll('[data-auth-tab]'));
     let currentUser = null;
     function say(text, error) { status.textContent = text; status.classList.toggle('is-error', Boolean(error)); }
     function tab(name) {
-      login.hidden = name !== 'login'; signup.hidden = name !== 'signup'; profilePanel.hidden = true;
+      login.hidden = name !== 'login'; signup.hidden = name !== 'signup'; resetForm.hidden = true; profilePanel.hidden = true;
       tabs.forEach(t => t.classList.toggle('active', t.dataset.authTab === name));
       document.getElementById('axomAuthTitle').textContent = name === 'login' ? 'Welcome back' : 'Create your student account';
       document.querySelector('.axom-auth-subtitle').textContent = name === 'login' ? 'Sign in to continue your preparation.' : 'Set up your personal learning profile.';
@@ -122,6 +124,14 @@
       signup.reset(); tab('login');
       say('Account created. Check your email to verify your address, then sign in.');
     });
+    resetForm.addEventListener('submit', async e => {
+      e.preventDefault();
+      if (!ready) return say('Supabase project settings have not been added yet.', true);
+      const password = new FormData(resetForm).get('password');
+      const result = await client.auth.updateUser({password});
+      if (result.error) return say(result.error.message, true);
+      resetForm.reset(); tab('login'); say('Password updated. You can now sign in.');
+    });
     document.getElementById('axomForgotPassword').addEventListener('click', async () => {
       if (!ready) return say('Supabase project settings have not been added yet.', true);
       const email = login.elements.email.value.trim();
@@ -146,6 +156,15 @@
     if (!ready) { setup.hidden = false; return; }
     client.auth.onAuthStateChange((event,session) => {
       currentUser = session && session.user ? session.user : null;
+      if (event === 'PASSWORD_RECOVERY') {
+        backdrop.hidden = false; document.body.classList.add('axom-auth-open');
+        login.hidden = true; signup.hidden = true; profilePanel.hidden = true; resetForm.hidden = false;
+        tabs.forEach(t => t.classList.remove('active'));
+        document.getElementById('axomAuthTitle').textContent = 'Choose a new password';
+        document.querySelector('.axom-auth-subtitle').textContent = 'Use at least 8 characters for your new password.';
+        setup.hidden = true; say('Enter your new password below.');
+        return;
+      }
       button.textContent = currentUser ? (currentUser.user_metadata.full_name || currentUser.email.split('@')[0] || 'My account') : 'Sign in';
       if (currentUser && !backdrop.hidden) loadProfile(currentUser);
       if (!currentUser && event === 'SIGNED_OUT' && !backdrop.hidden) tab('login');
