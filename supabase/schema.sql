@@ -36,3 +36,19 @@ $$;
 drop trigger if exists on_auth_user_created_axomprep on auth.users;
 create trigger on_auth_user_created_axomprep after insert on auth.users for each row execute procedure public.create_axomprep_profile();
 grant select, insert, update on public.profiles to authenticated;
+
+-- A student's username is the permanent login identifier and cannot be edited from the client.
+create or replace function public.prevent_axomprep_username_change()
+returns trigger language plpgsql set search_path = ''
+as $$
+begin
+  if new.username is distinct from old.username then
+    raise exception 'Username cannot be changed.';
+  end if;
+  return new;
+end;
+$$;
+drop trigger if exists prevent_axomprep_username_change on public.profiles;
+create trigger prevent_axomprep_username_change
+before update on public.profiles
+for each row execute procedure public.prevent_axomprep_username_change();
