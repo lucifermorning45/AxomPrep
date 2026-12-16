@@ -1,5 +1,5 @@
 -- AxomPrep student authentication/profile migration for Supabase.
--- Run this entire file in Supabase Dashboard -> SQL Editor.
+-- Safe to re-run: creates/updates tables, columns, policies and signup trigger.
 create extension if not exists pgcrypto;
 
 create table if not exists public.profiles (
@@ -12,6 +12,7 @@ alter table public.profiles add column if not exists full_name text;
 alter table public.profiles add column if not exists username text;
 alter table public.profiles add column if not exists target_exam text;
 alter table public.profiles add column if not exists phone text;
+alter table public.profiles add column if not exists contact_email text;
 create unique index if not exists profiles_username_lower_unique on public.profiles (lower(username)) where username is not null;
 
 create table if not exists public.exams (id uuid primary key default gen_random_uuid(), slug text unique not null, title text not null, description text, is_published boolean not null default false, created_at timestamptz not null default now());
@@ -20,26 +21,27 @@ create table if not exists public.test_sets (id uuid primary key default gen_ran
 create table if not exists public.test_set_questions (test_set_id uuid references public.test_sets(id) on delete cascade, question_id uuid references public.questions(id) on delete cascade, position integer not null, primary key(test_set_id,question_id), unique(test_set_id,position));
 create table if not exists public.attempts (id uuid primary key default gen_random_uuid(), user_id uuid not null references auth.users(id) on delete cascade, test_set_id uuid references public.test_sets(id) on delete set null, answers jsonb not null default '{}'::jsonb, score numeric, total integer, completed_at timestamptz, created_at timestamptz not null default now());
 
--- Create/update the profile automatically from signup metadata; no client-side insert policy is needed.
 create or replace function public.handle_new_axomprep_user()
 returns trigger language plpgsql security definer set search_path = ''
 as $$
 begin
-  insert into public.profiles (id, display_name, full_name, username, target_exam, phone)
+  insert into public.profiles (id, display_name, full_name, username, target_exam, phone, contact_email)
   values (
     new.id,
     nullif(trim(new.raw_user_meta_data ->> 'full_name'), ''),
     nullif(trim(new.raw_user_meta_data ->> 'full_name'), ''),
     lower(nullif(trim(new.raw_user_meta_data ->> 'username'), '')),
     nullif(trim(new.raw_user_meta_data ->> 'target_exam'), ''),
-    nullif(trim(new.raw_user_meta_data ->> 'phone'), '')
+    nullif(trim(new.raw_user_meta_data ->> 'phone'), ''),
+    nullif(trim(new.raw_user_meta_data ->> 'contact_email'), '')
   )
   on conflict (id) do update set
     display_name = excluded.display_name,
     full_name = excluded.full_name,
     username = excluded.username,
     target_exam = excluded.target_exam,
-    phone = excluded.phone;
+    phone = excluded.phone,
+    contact_email = excluded.contact_email;
   return new;
 end;
 $$;
@@ -75,5 +77,4 @@ create policy "attempts insert own" on public.attempts for insert to authenticat
 create index if not exists questions_exam_subject_idx on public.questions(exam_id,subject,status);
 create index if not exists attempts_user_created_idx on public.attempts(user_id,created_at desc);
 
--- Never expose a Supabase service_role/secret key in this public GitHub Pages project.
--- The browser may use only the project's public anon/publishable key, protected by RLS.
+-- Public browser code must only use the anon/publishable key. Never expose service_role/secret keys.

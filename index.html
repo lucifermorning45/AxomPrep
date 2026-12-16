@@ -122,7 +122,7 @@
     <form id="signupForm" class="auth-form">
       <label>Full name<input name="full_name" autocomplete="name" maxlength="80" required></label>
       <label>Username<input name="username" autocomplete="username" minlength="3" maxlength="24" pattern="[A-Za-z0-9_]+" required><small>3–24 characters: letters, numbers or underscore.</small></label>
-      <label>Email address<input name="email" type="email" autocomplete="email" required></label>
+      <label>Email address <span>(optional)</span><input name="email" type="email" autocomplete="email"></label>
       <label>Phone number <span>(optional)</span><input name="phone" type="tel" autocomplete="tel" maxlength="20"></label>
       <label>Target exam<select name="target_exam" required><option value="">Choose your exam</option><option>ADRE Grade III</option><option>ADRE Grade IV</option><option>APSC</option><option>Assam Police</option><option>Other</option></select></label>
       <label>Password<input name="password" type="password" autocomplete="new-password" minlength="8" required><small>At least 8 characters.</small></label>
@@ -130,12 +130,12 @@
       <button class="btn btn-primary btn-wide" type="submit">Create student account →</button>
     </form>
     <form id="loginForm" class="auth-form" hidden>
-      <label>Email address<input name="email" type="email" autocomplete="email" required></label>
+      <label>Username<input name="username" autocomplete="username" minlength="3" maxlength="24" required></label>
       <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
       <button class="btn btn-primary btn-wide" type="submit">Log in →</button>
     </form>
     <p id="authMessage" class="auth-message" role="status" aria-live="polite"></p>
-    <p class="auth-footnote">Email is required for secure account verification and recovery. Phone number is optional. Never share your password.</p>
+    <p class="auth-footnote">Email and phone are optional. Accounts use username and password. Students who do not provide an email cannot receive email-based password recovery. Never share your password.</p>
   </section>
 </div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
