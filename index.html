@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10243b">
+  <meta property="og:title" content="AxomPrep — ADRE Practice & Mock Tests">
+  <meta property="og:description" content="Build accuracy with Assam-focused practice questions, four difficulty levels and mock tests.">
+  <meta property="og:type" content="website">
   <meta name="description" content="Free Assam competitive exam practice with original ADRE model questions, four difficulty levels and mock tests.">
   <title>AxomPrep — ADRE Practice & Mock Tests</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -10,13 +13,14 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip-link" href="#mainContent">Skip to content</a>
 <header class="topbar">
   <a class="brand" href="#home"><span class="brand-mark">A</span><span>Axom<span class="brand-accent">Prep</span><small>ASSAM EXAM PRACTICE</small></span></a>
-  <nav id="mainNav"><a href="#practice">Practice</a><a href="#subjects">Subjects</a><a href="#method">How it works</a></nav>
+  <nav id="mainNav" aria-label="Main navigation"><a href="#practice">Practice</a><a href="#subjects">Subjects</a><a href="#method">How it works</a></nav>
   <div class="top-actions"><span class="free-pill">Free practice</span><a class="btn btn-primary" href="#practice">Start practising</a></div>
-  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <button class="menu-toggle" id="menuToggle" type="button" aria-controls="mainNav" aria-expanded="false" aria-label="Open navigation">☰</button>
 </header>
-<main id="home">
+<main id="mainContent">
   <section class="hero">
     <div class="hero-copy">
       <div class="eyebrow"><i></i> BUILT FOR ASSAM ASPIRANTS</div>
@@ -25,7 +29,7 @@
       <div class="hero-actions"><a class="btn btn-gold" href="#practice">Build your practice set <b>→</b></a><a class="btn btn-glass" href="#subjects">Explore subjects</a></div>
       <div class="hero-trust"><span>✓ 30 / 50 / 100 questions</span><span>✓ Easy to Very Hard</span><span>✓ Practice and mock modes</span></div>
     </div>
-    <div class="hero-visual"><div class="orbit"></div><div class="hero-sheet"><div class="sheet-head"><span class="sheet-logo">A</span><span>AXOMPREP / ADRE SERIES</span><b>FREE</b></div><small>ASSAM + INDIA GENERAL STUDIES</small><h3>Build accuracy.<br>Master the details.</h3><div class="difficulty-pills"><span>Easy</span><span>Medium</span><span>Hard</span><span>Very Hard</span></div><div class="sheet-question"><b>01</b><p>Which source is especially important for reconstructing Varman-era land grants in Kamarupa?</p><div class="sheet-option active">Copper-plate grants <strong>✓</strong></div><div class="sheet-option">Colonial census only</div></div><div class="sheet-foot">LEARN · PRACTISE · IMPROVE</div></div><div class="float-chip chip-one">✦ <b>220+</b> question pool*</div><div class="float-chip chip-two">◷ <b>Untimed</b> practice</div></div>
+    <div class="hero-visual"><div class="orbit"></div><div class="hero-sheet"><div class="sheet-head"><span class="sheet-logo">A</span><span>AXOMPREP / ADRE SERIES</span><b>FREE</b></div><small>ASSAM + INDIA GENERAL STUDIES</small><h3>Build accuracy.<br>Master the details.</h3><div class="difficulty-pills"><span>Easy</span><span>Medium</span><span>Hard</span><span>Very Hard</span></div><div class="sheet-question"><b>01</b><p>Which source is especially important for reconstructing Varman-era land grants in Kamarupa?</p><div class="sheet-option active">Copper-plate grants <strong>✓</strong></div><div class="sheet-option">Colonial census only</div></div><div class="sheet-foot">LEARN · PRACTISE · IMPROVE</div></div><div class="float-chip chip-one">✦ <b id="heroBankCount">—</b> questions loaded</div><div class="float-chip chip-two">◷ <b>Untimed</b> practice</div></div>
   </section>
   <section class="metrics"><div><strong id="bankCount">—</strong><span>Available questions</span></div><div><strong>4 levels</strong><span>Easy to Very Hard</span></div><div><strong>30 / 50 / 100</strong><span>Choose your set size</span></div><div><strong>Free</strong><span>Practice without limits</span></div></section>
   <section class="section practice-section" id="practice">
