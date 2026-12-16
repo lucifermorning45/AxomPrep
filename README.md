@@ -27,11 +27,11 @@ The supplied SLRC-2024 Paper III sample shows a 150-question, 150-mark, three-ho
 The 100 questions in `question-bank/adre-model-100-en.json` are newly written model practice questions. Uploaded commercial textbooks and previous-year papers were used only as broad topic/format references; their question wording and answer selections have not been copied. Please fact-check the bank and have a subject expert review it before presenting it as an authoritative paid product.
 
 ## Student accounts (Supabase setup required)
-This branch adds an isolated email/password account interface, email verification and password recovery, profile editing, and a student profile table protected by row-level security. The existing quiz engine remains separate, and visitors can still practise without signing in.
+This branch adds username/password registration and sign-in, profile editing and a student profile table protected by row-level security. Students do not enter an email address. Supabase Auth still requires an internal identifier, which is generated server-side and never shown as a student email address. Phone is optional.
 
-Before accounts can work, create a Supabase project, run `supabase/schema.sql`, copy `supabase-config.example.js` to `supabase-config.js`, add your project URL and anon/publishable key, and configure the GitHub Pages redirect URL and email provider. Follow `supabase/SETUP.md` and complete its tests before deploying.
+Deploy the `register-username` Edge Function, run `supabase/schema.sql`, configure the browser's public anon/publishable key and follow `supabase/SETUP.md`. A no-email account cannot use email verification or email password recovery; configure an alternative recovery method before public launch.
 
-Never place a Supabase service-role key in a public repository or browser code. The browser may use only the public anon/publishable key. Quiz statistics remain local to the device in this first account release; cross-device progress sync is a separate follow-up.
+Never put the Supabase service-role key in browser code. The existing quiz engine remains separate, anonymous practice is preserved, and quiz statistics remain device-local in this first account release.
 
 ## Supported exam direction
 The starter question bank is ADRE-oriented and includes Assam history, geography and culture, Indian polity/history/geography, general science, mathematics, reasoning and English. DHS, SSC, RRB NTPC and Assam Police SI are shown as future target profiles only; the current 100-question bank is not a complete syllabus-specific bank for those exams yet.
