@@ -1,12 +1,16 @@
 'use strict';
 const BANK_FILES = ['./adre-model-100-en.json', './adre-advanced-120-en.json'];
+const STORAGE_PROGRESS = 'axomprep_progress_v2';
+const STORAGE_SAVED = 'axomprep_saved_ids_v1';
+const STORAGE_SUBJECT_STATS = 'axomprep_subject_stats_v1';
+
 let bank = [], session = [], index = 0, answers = {}, flagged = new Set();
-let timer = null, seconds = 0, mode = 'practice', setSize = 30, completed = false;
-let heroPreviewTimer = null, heroPreviewIdx = 0;
+let timer = null, seconds = 0, mode = 'practice', setSize = 20, completed = false;
+let heroSamples = [], heroSampleIdx = 0, heroAnswered = null;
 
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
-const safe = (value) => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe = (value) => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const shuffle = (array) => {
   const a = [...array];
   for (let i = a.length - 1; i > 0; i--) {
@@ -26,6 +30,59 @@ function toast(message) {
   toast._timer = setTimeout(() => el.classList.remove('show'), 3200);
 }
 
+/* Saved / Bookmarked Questions */
+function getSavedIds() {
+  try {
+    return new Set(JSON.parse(localStorage.getItem(STORAGE_SAVED)) || []);
+  } catch {
+    return new Set();
+  }
+}
+function toggleSavedId(id) {
+  const saved = getSavedIds();
+  if (saved.has(id)) {
+    saved.delete(id);
+    toast('Removed from saved revision deck.');
+  } else {
+    saved.add(id);
+    toast('★ Saved to your revision deck.');
+  }
+  try {
+    localStorage.setItem(STORAGE_SAVED, JSON.stringify([...saved]));
+  } catch {}
+  updateSavedUI();
+}
+function updateSavedUI() {
+  const count = bank.length ? bank.filter(q => getSavedIds().has(q.id)).length : getSavedIds().size;
+  const statEl = $('#savedStatCount');
+  const btnEl = $('#startSavedBtn');
+  const btnCountEl = $('#savedBtnCount');
+  if (statEl) statEl.textContent = `${count} saved`;
+  if (btnCountEl) btnCountEl.textContent = count;
+  if (btnEl) btnEl.hidden = count === 0;
+}
+
+/* Subject Mastery Tracking */
+function getSubjectStats() {
+  try {
+    return JSON.parse(localStorage.getItem(STORAGE_SUBJECT_STATS)) || {};
+  } catch {
+    return {};
+  }
+}
+function recordSubjectStats(sessionQuestions, sessionAnswers) {
+  const stats = getSubjectStats();
+  sessionQuestions.forEach((q, i) => {
+    if (sessionAnswers[i] === undefined) return;
+    if (!stats[q.subject]) stats[q.subject] = { attempted: 0, correct: 0 };
+    stats[q.subject].attempted += 1;
+    if (sessionAnswers[i] === q.answer) stats[q.subject].correct += 1;
+  });
+  try {
+    localStorage.setItem(STORAGE_SUBJECT_STATS, JSON.stringify(stats));
+  } catch {}
+}
+
 function normalizeQuestion(q, source, i) {
   if (!q || typeof q.question !== 'string' || !Array.isArray(q.options) || q.options.length !== 4) return null;
   const answer = Number(q.answer);
@@ -34,11 +91,7 @@ function normalizeQuestion(q, source, i) {
   const difficulty = String(q.difficulty || 'easy').toLowerCase().trim();
   const topic = String(q.topic || q.subject || 'General Studies').trim();
   let subject = String(q.subject || 'General Studies').trim();
-
-  // Fix subject classification consistency across model and advanced files
-  if (topic.toLowerCase() === 'assam geography') {
-    subject = 'Assam Geography';
-  }
+  if (topic.toLowerCase() === 'assam geography') subject = 'Assam Geography';
 
   return {
     ...q,
@@ -78,48 +131,62 @@ async function loadBank() {
   });
 
   if (!bank.length) throw new Error('No valid questions were found in either question file.');
-
-  const failures = results.filter(x => x.status === 'rejected');
-  if (failures.length) console.warn('Some question files could not be loaded:', failures.map(x => x.reason));
 }
 
-function startHeroPreview() {
-  const samples = bank.filter(q => q.subject.startsWith('Assam') && q.difficulty === 'easy').slice(0, 4);
-  if (!samples.length) return;
-
-  const renderSample = (idx) => {
-    const item = samples[idx];
-    const indexEl = $('#heroSampleIndex');
-    const promptEl = $('#heroSamplePrompt');
-    const optsEl = $('#heroSampleOptions');
-    if (!indexEl || !promptEl || !optsEl) return;
-
-    indexEl.textContent = `0${idx + 1} / 0${samples.length}`;
-    promptEl.textContent = item.question;
-    const wrongIdx = item.options.findIndex((_, i) => i !== item.answer);
-    optsEl.innerHTML = `
-      <div class="sample-answer"><span class="answer-check">✓</span> ${safe(item.options[item.answer])}</div>
-      <div class="sample-option">${safe(item.options[wrongIdx >= 0 ? wrongIdx : 0])}</div>
-    `;
-  };
-
-  renderSample(0);
-  clearInterval(heroPreviewTimer);
-  heroPreviewTimer = setInterval(() => {
-    heroPreviewIdx = (heroPreviewIdx + 1) % samples.length;
-    renderSample(heroPreviewIdx);
-  }, 5500);
+/* Interactive Hero Mini-Quiz */
+function initHeroMiniQuiz() {
+  heroSamples = shuffle(bank.filter(q => q.subject.startsWith('Assam') && q.difficulty === 'easy')).slice(0, 4);
+  if (!heroSamples.length) heroSamples = bank.slice(0, 4);
+  heroSampleIdx = 0;
+  heroAnswered = null;
+  renderHeroSample();
 }
 
+function renderHeroSample() {
+  if (!heroSamples.length) return;
+  const item = heroSamples[heroSampleIdx];
+  $('#heroSampleSubject').textContent = item.subject.toUpperCase();
+  $('#heroSampleIndex').textContent = `0${heroSampleIdx + 1} / 0${heroSamples.length}`;
+  $('#heroSamplePrompt').textContent = item.question;
+
+  const optsEl = $('#heroSampleOptions');
+  optsEl.innerHTML = item.options.map((opt, idx) => {
+    let cls = 'hero-opt-btn';
+    if (heroAnswered !== null) {
+      if (idx === item.answer) cls += ' is-correct';
+      else if (idx === heroAnswered) cls += ' is-wrong';
+    }
+    return `<button type="button" class="${cls}" data-hero-opt="${idx}">${String.fromCharCode(65 + idx)}. ${safe(opt)}</button>`;
+  }).join('');
+
+  const fbEl = $('#heroSampleFeedback');
+  if (heroAnswered !== null) {
+    fbEl.hidden = false;
+    const right = heroAnswered === item.answer;
+    fbEl.innerHTML = `<strong>${right ? '✓ Correct!' : '✗ Not quite.'}</strong> ${safe(item.explanation)}`;
+  } else {
+    fbEl.hidden = true;
+    fbEl.textContent = '';
+  }
+
+  $$('[data-hero-opt]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      heroAnswered = Number(btn.dataset.heroOpt);
+      renderHeroSample();
+    });
+  });
+}
+
+/* Progress & Cloud Sync */
 function progress() {
   try {
-    return JSON.parse(localStorage.getItem('axomprep_progress_v2')) || { sessions: 0, answered: 0, best: 0 };
+    return JSON.parse(localStorage.getItem(STORAGE_PROGRESS)) || { sessions: 0, answered: 0, best: 0 };
   } catch {
     return { sessions: 0, answered: 0, best: 0 };
   }
 }
 
-async function syncAttemptToCloud(score, total, attempted) {
+async function syncAttemptToCloud(score, total) {
   try {
     const client = window.axomAuth?.getClient?.();
     const user = await window.axomAuth?.getUser?.();
@@ -147,12 +214,12 @@ function saveProgress(score, total, attempted) {
   p.answered += attempted;
   p.best = Math.max(p.best, Math.round((score / total) * 100));
   try {
-    localStorage.setItem('axomprep_progress_v2', JSON.stringify(p));
-  } catch (e) {
-    console.warn('Progress could not be saved', e);
-  }
+    localStorage.setItem(STORAGE_PROGRESS, JSON.stringify(p));
+  } catch {}
+  recordSubjectStats(session, answers);
+  renderSubjects();
   renderProgress();
-  syncAttemptToCloud(score, total, attempted);
+  syncAttemptToCloud(score, total);
 }
 
 async function renderProgress() {
@@ -198,9 +265,7 @@ async function renderProgress() {
   $('#bestScore').textContent = display.sessions ? `${display.best}%` : '—';
 }
 
-window.addEventListener('axomprep:authchange', () => {
-  renderProgress();
-});
+window.addEventListener('axomprep:authchange', () => renderProgress());
 
 function selectedPool() {
   const subject = $('#subjectSelect').value;
@@ -233,11 +298,12 @@ function updateAvailability() {
   $('#startBtn').disabled = count === 0;
   $('#startBtn').innerHTML = count === 0
     ? 'No questions match these filters <span>—</span>'
-    : `Start practice session (${actualSize} questions) <span>→</span>`;
+    : `Start ${mode === 'mock' ? 'Mock Test' : 'Practice'} (${actualSize} Qs) <span>→</span>`;
 }
 
 function renderSubjects() {
   const subjects = [...new Set(bank.map(q => q.subject))].sort();
+  const stats = getSubjectStats();
   const icons = {
     'Assam History': '🏛️',
     'Assam Geography': '🗺️',
@@ -254,47 +320,60 @@ function renderSubjects() {
     'English': '📖'
   };
 
+  const currentSelect = $('#subjectSelect').value || 'All';
   $('#subjectSelect').innerHTML = '<option value="All">All subjects (mixed)</option>' +
     subjects.map(s => `<option value="${safe(s)}">${safe(s)}</option>`).join('');
+  $('#subjectSelect').value = currentSelect;
 
-  $('#subjectGrid').innerHTML = subjects.map(s => `
-    <button class="subject-card" type="button" data-subject="${safe(s)}">
-      <span class="subject-icon">${icons[s] || '📘'}</span>
-      <b>${safe(s)}</b>
-      <span>${bank.filter(q => q.subject === s).length} questions · Select subject →</span>
-    </button>
-  `).join('');
+  $('#subjectGrid').innerHTML = subjects.map(s => {
+    const totalQ = bank.filter(q => q.subject === s).length;
+    const st = stats[s];
+    const pct = st && st.attempted > 0 ? Math.round((st.correct / st.attempted) * 100) : null;
+    return `
+      <button class="subject-card" type="button" data-subject="${safe(s)}">
+        <div class="subject-card-top">
+          <span class="subject-icon">${icons[s] || '📘'}</span>
+          <span class="subject-pill">${pct !== null ? `${pct}% mastery` : `${totalQ} Qs`}</span>
+        </div>
+        <b>${safe(s)}</b>
+        <div class="subject-meter"><i style="width:${pct !== null ? pct : 0}%"></i></div>
+        <span class="subject-cta-text">Start 15-question drill →</span>
+      </button>
+    `;
+  }).join('');
 
   $$('.subject-card').forEach(b => b.addEventListener('click', () => {
-    $('#subjectSelect').value = b.dataset.subject;
+    const subj = b.dataset.subject;
+    $('#subjectSelect').value = subj;
+    setSize = 20;
+    mode = 'practice';
+    syncModePills();
     updateAvailability();
-    $('#practice').scrollIntoView({ behavior: 'smooth' });
-    toast(`${b.dataset.subject} selected. Choose a set size and start.`);
+    const pool = bank.filter(q => q.subject === subj);
+    launchSession(shuffle(pool).slice(0, Math.min(15, pool.length)), `${subj} · Quick Drill`, 'practice');
   }));
 
   $('#bankCount').textContent = bank.length;
-  const heroCount = $('#heroBankCount');
-  if (heroCount) heroCount.textContent = bank.length;
-  const heroLabel = $('#heroQuestionLabel');
-  if (heroLabel) heroLabel.textContent = bank.length === 1 ? 'practice question' : 'practice questions';
+  const heroInline = $('#heroInlineCount');
+  if (heroInline) heroInline.textContent = bank.length;
 }
 
 function fmt(s) {
   return `${String(Math.floor(Math.max(0, s) / 60)).padStart(2, '0')}:${String(Math.max(0, s) % 60).padStart(2, '0')}`;
 }
 
-function start() {
-  const pool = selectedPool();
-  if (!pool.length) {
-    toast('No questions match these filters. Choose another subject or difficulty.');
+function launchSession(questionList, titleText, sessionMode) {
+  if (!questionList.length) {
+    toast('No questions available for this selection.');
     return;
   }
-  session = shuffle(pool).slice(0, Math.min(setSize, pool.length));
+  session = questionList;
+  session._customTitle = titleText;
   index = 0;
   answers = {};
   flagged = new Set();
   completed = false;
-  mode = $('#modeSelect').value;
+  mode = sessionMode;
   seconds = mode === 'mock' ? session.length * 60 : 0;
 
   $('#quizModal').classList.remove('hidden');
@@ -315,10 +394,20 @@ function start() {
   renderQuestion();
 }
 
+function start() {
+  const pool = selectedPool();
+  if (!pool.length) {
+    toast('No questions match these filters. Choose another subject or difficulty.');
+    return;
+  }
+  const chosen = shuffle(pool).slice(0, Math.min(setSize, pool.length));
+  launchSession(chosen, `${$('#examSelect').selectedOptions[0].textContent} · ${mode === 'mock' ? 'Mock Test' : 'Practice'}`, mode);
+}
+
 function navGrid() {
   return `
     <div class="quiz-side">
-      <h4>QUESTION NAVIGATION</h4>
+      <h4>QUESTION NAVIGATOR</h4>
       <div class="nav-grid">
         ${session.map((q, i) => `
           <button type="button" class="nav-dot ${answers[i] !== undefined ? 'answered' : ''} ${flagged.has(i) ? 'flagged' : ''} ${i === index ? 'current' : ''}" data-jump="${i}" aria-label="Question ${i + 1}">${i + 1}</button>
@@ -326,8 +415,8 @@ function navGrid() {
       </div>
       <div class="legend"><span>Answered</span><span>Review</span></div>
       <div class="quiz-tools">
-        <button type="button" class="small-btn" id="flagBtn">${flagged.has(index) ? 'Remove flag' : 'Mark for review'}</button>
-        <button type="button" class="small-btn" id="clearBtn">Clear answer</button>
+        <button type="button" class="small-btn" id="flagBtn">${flagged.has(index) ? '⚑ Unflag' : '⚐ Flag'}</button>
+        <button type="button" class="small-btn" id="clearBtn">Clear</button>
       </div>
     </div>
   `;
@@ -338,44 +427,49 @@ function renderQuestion() {
   const q = session[index];
   const answered = answers[index] !== undefined;
   const showFeedback = mode === 'practice' && answered;
+  const isSaved = getSavedIds().has(q.id);
 
   const optionHtml = q.options.map((o, i) => {
     let cls = 'quiz-option';
     if (answered && answers[index] === i) cls += ' selected';
     if (showFeedback && i === q.answer) cls += ' correct';
     if (showFeedback && answers[index] === i && i !== q.answer) cls += ' wrong';
-    return `<button type="button" class="${cls}" data-answer="${i}">${String.fromCharCode(65 + i)}. ${safe(o)}</button>`;
+    return `<button type="button" class="${cls}" data-answer="${i}"><span class="opt-key">${String.fromCharCode(65 + i)}</span><span>${safe(o)}</span></button>`;
   }).join('');
 
   $('#quizContent').innerHTML = `
     <div class="quiz-head">
       <div>
-        <h2 id="quizTitle">${safe($('#examSelect').selectedOptions[0].textContent)} · ${mode === 'mock' ? 'Mock Test' : 'Practice'}</h2>
-        <p>${mode === 'mock' ? 'Answers and explanations appear after submission' : 'Instant answer feedback is enabled'} · ${session.length} questions</p>
+        <h2 id="quizTitle">${safe(session._customTitle || 'Practice Session')}</h2>
+        <p>${mode === 'mock' ? 'Answers & explanations unlock after submission' : 'Instant answer feedback enabled'} · ${session.length} questions</p>
       </div>
       <button type="button" class="quiz-close" id="closeQuiz">Close ×</button>
     </div>
     <div class="quiz-progress"><i style="width:${(index + 1) / session.length * 100}%"></i></div>
     <div class="quiz-meta">
-      <span>Question ${index + 1} of ${session.length} · ${safe(q.subject)}</span>
+      <span>Question <b>${index + 1}</b> of ${session.length} · ${safe(q.subject)}</span>
       <span>${mode === 'mock' ? `<b class="quiz-timer" id="timer">${fmt(seconds)}</b>` : 'Untimed'}</span>
     </div>
     <div class="quiz-main">
       <div class="quiz-q-card">
-        <div class="q-tags">
-          <span class="q-tag">${safe(q.topic)}</span>
-          <span class="q-tag difficulty">${difficultyLabel(q.difficulty)}</span>
-          <span class="q-tag">${safe(q.questionType.replaceAll('_', ' '))}</span>
+        <div class="q-card-header">
+          <div class="q-tags">
+            <span class="q-tag">${safe(q.topic)}</span>
+            <span class="q-tag difficulty">${difficultyLabel(q.difficulty)}</span>
+          </div>
+          <button type="button" class="bookmark-btn ${isSaved ? 'is-saved' : ''}" id="bookmarkBtn">
+            ${isSaved ? '★ Saved' : '☆ Save'}
+          </button>
         </div>
         <div class="quiz-q">${index + 1}. ${safe(q.question)}</div>
         <div class="quiz-options">${optionHtml}</div>
-        ${showFeedback ? `<div class="explanation"><b>${answers[index] === q.answer ? 'Correct answer.' : 'Review this one.'}</b> Correct option: ${String.fromCharCode(65 + q.answer)}. ${safe(q.options[q.answer])}<br>${safe(q.explanation)}</div>` : ''}
+        ${showFeedback ? `<div class="explanation"><b>${answers[index] === q.answer ? '✓ Correct!' : '✗ Incorrect.'}</b> Answer: <b>${String.fromCharCode(65 + q.answer)}. ${safe(q.options[q.answer])}</b><br>${safe(q.explanation)}</div>` : ''}
         <div class="quiz-nav">
-          <button type="button" class="btn" id="prevBtn" ${index === 0 ? 'disabled' : ''} style="background:#e9eef2;color:#344a60">← Previous</button>
-          <span style="font-size:10px;color:#8290a0">${Object.keys(answers).length} / ${session.length} answered</span>
+          <button type="button" class="btn" id="prevBtn" ${index === 0 ? 'disabled' : ''} style="background:#e9eef2;color:#344a60">← Prev</button>
+          <span style="font-size:12px;color:#657687;font-weight:700">${Object.keys(answers).length} / ${session.length} answered</span>
           ${index === session.length - 1
-            ? '<button type="button" class="btn btn-primary" id="submitBtn">Submit session</button>'
-            : '<button type="button" class="btn btn-primary" id="nextBtn">Next question →</button>'}
+            ? '<button type="button" class="btn btn-primary" id="submitBtn">Submit session ✓</button>'
+            : '<button type="button" class="btn btn-primary" id="nextBtn">Next →</button>'}
         </div>
       </div>
       ${navGrid()}
@@ -383,6 +477,7 @@ function renderQuestion() {
   `;
 
   $('#closeQuiz').onclick = () => closeQuiz(true);
+  $('#bookmarkBtn').onclick = () => { toggleSavedId(q.id); renderQuestion(); };
   $$('[data-answer]').forEach(b => b.onclick = () => { answers[index] = Number(b.dataset.answer); renderQuestion(); });
   $$('[data-jump]').forEach(b => b.onclick = () => { index = Number(b.dataset.jump); renderQuestion(); });
   $('#prevBtn').onclick = () => { if (index > 0) { index--; renderQuestion(); } };
@@ -395,7 +490,7 @@ function renderQuestion() {
 }
 
 function closeQuiz(confirmExit = false) {
-  if (confirmExit && !completed && session.length && !confirm('Exit this session? Your unfinished answers will not be added to progress.')) return;
+  if (confirmExit && !completed && session.length && !confirm('Exit this session? Your unfinished answers will not be saved.')) return;
   clearInterval(timer);
   $('#quizModal').classList.add('hidden');
   document.body.style.overflow = '';
@@ -414,40 +509,64 @@ function finish(auto = false) {
 
   const review = session.map((q, i) => {
     const correct = answers[i] === q.answer;
+    const saved = getSavedIds().has(q.id);
     return `
       <article class="result-item">
-        <b>${i + 1}. ${safe(q.question)}</b>
-        <div class="${correct ? 'review-good' : 'review-bad'}">${correct ? 'Correct' : 'Incorrect / not attempted'}</div>
+        <div class="result-item-top">
+          <b>${i + 1}. ${safe(q.question)}</b>
+          <button type="button" class="bookmark-btn ${saved ? 'is-saved' : ''}" data-review-save="${safe(q.id)}">${saved ? '★ Saved' : '☆ Save'}</button>
+        </div>
+        <div class="${correct ? 'review-good' : 'review-bad'}">${correct ? '✓ Correct' : '✗ Incorrect / not attempted'}</div>
         <div>Your answer: ${answers[i] === undefined ? 'Not attempted' : safe(q.options[answers[i]])}</div>
         <div><strong>Correct answer: ${safe(q.options[q.answer])}</strong></div>
-        <div style="color:#718195;margin-top:5px">${safe(q.explanation)}</div>
+        <div style="color:#5c6d7f;margin-top:6px">${safe(q.explanation)}</div>
       </article>
     `;
   }).join('');
 
   $('#quizContent').innerHTML = `
     <div class="quiz-head">
-      <div><h2>Session complete</h2><p>${mode === 'mock' ? 'Mock test submitted.' : 'Practice session completed.'} Review each answer and explanation.</p></div>
+      <div><h2>Session complete</h2><p>${mode === 'mock' ? 'Mock test submitted.' : 'Practice session completed.'} Review each answer below.</p></div>
       <button type="button" class="quiz-close" id="closeResults">Close ×</button>
     </div>
-    <div class="result-score"><strong>${score} / ${session.length}</strong><span>${Math.round(score / session.length * 100)}% accuracy · ${attempted} attempted · ${session.length - attempted} unanswered</span></div>
+    <div class="result-score">
+      <strong>${score} / ${session.length}</strong>
+      <span>${Math.round(score / session.length * 100)}% accuracy · ${attempted} attempted · ${session.length - attempted} unanswered</span>
+    </div>
     <div class="result-list">${review}</div>
-    <div class="quiz-tools">
-      <button type="button" class="btn btn-primary" id="againBtn">New session</button>
+    <div class="quiz-tools" style="margin-top:18px">
+      <button type="button" class="btn btn-primary" id="againBtn">New session →</button>
       <button type="button" class="btn" id="doneBtn" style="background:#e9eef2;color:#344a60">Done</button>
     </div>
   `;
+
+  $$('[data-review-save]').forEach(btn => {
+    btn.onclick = () => {
+      const id = btn.dataset.reviewSave;
+      toggleSavedId(id);
+      const nowSaved = getSavedIds().has(id);
+      btn.classList.toggle('is-saved', nowSaved);
+      btn.textContent = nowSaved ? '★ Saved' : '☆ Save';
+    };
+  });
 
   $('#closeResults').onclick = () => closeQuiz();
   $('#doneBtn').onclick = () => closeQuiz();
   $('#againBtn').onclick = () => { closeQuiz(); start(); };
 }
 
+function syncModePills() {
+  $$('#modePills .seg-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.mode === mode);
+  });
+}
+
 async function init() {
   try {
     await loadBank();
     renderSubjects();
-    startHeroPreview();
+    initHeroMiniQuiz();
+    updateSavedUI();
     await renderProgress();
     updateAvailability();
   } catch (e) {
@@ -455,30 +574,68 @@ async function init() {
     $('#availableCount').textContent = 'Question bank could not be loaded';
     $('#startBtn').disabled = true;
     $('#startBtn').textContent = 'Question bank unavailable';
-    const status = $('#bankStatus');
-    if (status) status.textContent = 'Question bank temporarily unavailable';
     toast('Question bank failed to load. Please refresh and try again.');
   }
 }
+
+/* Controls & Listeners */
+$$('#modePills .seg-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    mode = btn.dataset.mode;
+    syncModePills();
+    updateAvailability();
+  });
+});
 
 $$('.size-btn').forEach(b => b.addEventListener('click', () => {
   if (b.disabled) return;
   setSize = Number(b.dataset.size);
   updateAvailability();
 }));
+
 $('#examSelect').addEventListener('change', updateAvailability);
 $('#difficultySelect').addEventListener('change', updateAvailability);
 $('#subjectSelect').addEventListener('change', updateAvailability);
 $('#startBtn').addEventListener('click', start);
 
+$('#quickSprintBtn')?.addEventListener('click', () => {
+  if (!bank.length) return;
+  launchSession(shuffle(bank).slice(0, Math.min(10, bank.length)), 'Quick 10-Question Sprint', 'practice');
+});
+
+$('#footerSprintBtn')?.addEventListener('click', () => {
+  if (!bank.length) return;
+  launchSession(shuffle(bank).slice(0, Math.min(10, bank.length)), 'Quick 10-Question Sprint', 'practice');
+});
+
+$('#heroNextSampleBtn')?.addEventListener('click', () => {
+  if (!heroSamples.length) return;
+  heroSampleIdx = (heroSampleIdx + 1) % heroSamples.length;
+  heroAnswered = null;
+  renderHeroSample();
+});
+
+$('#startSavedBtn')?.addEventListener('click', () => {
+  const saved = getSavedIds();
+  const pool = bank.filter(q => saved.has(q.id));
+  if (!pool.length) {
+    toast('No saved questions yet. Tap "☆ Save" during any quiz!');
+    return;
+  }
+  launchSession(shuffle(pool), 'Saved Revision Deck', 'practice');
+});
+
 $('#resetProgress').addEventListener('click', () => {
   if (confirm('Reset practice statistics saved on this device?')) {
-    localStorage.removeItem('axomprep_progress_v2');
+    localStorage.removeItem(STORAGE_PROGRESS);
+    localStorage.removeItem(STORAGE_SUBJECT_STATS);
+    renderSubjects();
     renderProgress();
     toast('Practice statistics reset.');
   }
 });
 
+/* Mobile Menu & Keyboard Shortcuts */
 const menuToggle = $('#menuToggle'), mainNav = $('#mainNav');
 function closeMenu() {
   mainNav.classList.remove('is-open');
@@ -493,27 +650,37 @@ menuToggle.addEventListener('click', () => {
 mainNav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
 
 document.addEventListener('keydown', e => {
+  const quizModal = $('#quizModal');
+  const isQuizOpen = quizModal && !quizModal.classList.contains('hidden');
+
   if (e.key === 'Escape') {
     closeMenu();
-    const quizModal = $('#quizModal');
-    if (quizModal && !quizModal.classList.contains('hidden')) {
-      closeQuiz(true);
-    }
+    if (isQuizOpen) closeQuiz(true);
+    return;
   }
-});
 
-const revealObserver = typeof IntersectionObserver !== 'undefined'
-  ? new IntersectionObserver(entries => entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        revealObserver.unobserve(entry.target);
-      }
-    }), { threshold: 0.12 })
-  : null;
+  if (!isQuizOpen || completed || e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
 
-document.querySelectorAll('[data-reveal]').forEach(el => {
-  if (revealObserver) revealObserver.observe(el);
-  else el.classList.add('is-visible');
+  const key = e.key.toUpperCase();
+  const map = { '1': 0, 'A': 0, '2': 1, 'B': 1, '3': 2, 'C': 2, '4': 3, 'D': 3 };
+  if (key in map) {
+    answers[index] = map[key];
+    renderQuestion();
+  } else if (e.key === 'Enter' || e.key === 'ArrowRight') {
+    if (index < session.length - 1) {
+      index++;
+      renderQuestion();
+    }
+  } else if (e.key === 'ArrowLeft') {
+    if (index > 0) {
+      index--;
+      renderQuestion();
+    }
+  } else if (key === 'F') {
+    if (flagged.has(index)) flagged.delete(index);
+    else flagged.add(index);
+    renderQuestion();
+  }
 });
 
 $('#year').textContent = new Date().getFullYear();
