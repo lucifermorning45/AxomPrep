@@ -31,6 +31,7 @@ footer{padding:29px max(7vw,30px);background:#0b1728;color:#d7e0e7;display:flex;
 /* Responsive refinement for wide screens, tablets and touch-first phones */
 img,svg,video{max-width:100%;height:auto}
 body{overflow-x:hidden}
+.size-options{grid-template-columns:repeat(4,minmax(0,1fr))}
 .topbar,main,footer{min-width:0}
 @media(min-width:1400px){
  .topbar{padding-inline:max(calc((100vw - 1320px)/2),40px)}
@@ -64,6 +65,7 @@ body{overflow-x:hidden}
  .practice-layout{grid-template-columns:1fr}
  .practice-preview{min-height:320px}
  .quiz-main{grid-template-columns:1fr}
+ .quiz-side{order:0}
 }
 @media(max-width:480px){
  .announcement{height:auto;min-height:30px;padding:7px 10px;text-align:center;font-size:7px;line-height:1.4;letter-spacing:.55px}
