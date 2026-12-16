@@ -65,7 +65,7 @@
       say('');
     }
     function showProfile(user, data) {
-      currentUser = user; login.hidden = true; signup.hidden = true; profilePanel.hidden = false;
+      currentUser = user; login.hidden = true; signup.hidden = true; resetForm.hidden = true; profilePanel.hidden = false;
       tabs.forEach(t => t.classList.remove('active'));
       document.getElementById('axomAuthTitle').textContent = 'Your student profile';
       document.querySelector('.axom-auth-subtitle').textContent = 'Update your details whenever you need.';
