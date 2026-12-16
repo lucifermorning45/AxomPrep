@@ -41,5 +41,7 @@ The starter question bank is ADRE-oriented and includes Assam history, geography
 - `style.css` — responsive design
 - `app.js` — practice and scoring logic
 - `question-bank/adre-model-100-en.json` — original 100-question English bank
-- `supabase/schema.sql` — optional future database schema
-- `supabase/.env.example` — safe placeholder template
+- `supabase/schema.sql` — student profile schema and row-level security
+- `supabase/functions/register-username/index.ts` — server-side username registration
+- `supabase/SETUP.md` — account setup and testing guide
+- `supabase-config.example.js` — public browser configuration template
