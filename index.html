@@ -11,16 +11,22 @@
   <title>AxomPrep — ADRE Practice & Mock Tests</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261216-fix3">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261216-pro1">
 </head>
 <body>
 <a class="skip-link" href="#mainContent">Skip to content</a>
-<div class="announcement"><span class="announcement-dot"></span> YOUR NEXT STEP STARTS HERE <span class="announcement-separator">/</span> Free practice for Assam aspirants</div>
+<div class="announcement"><span class="announcement-dot"></span> FREE ADRE & ASSAM GK PRACTICE <span class="announcement-separator">·</span> INSTANT EXPLANATIONS & MOCK TESTS</div>
+
 <header class="topbar">
-  <a class="brand" href="#home" aria-label="AxomPrep home"><span class="brand-mark">A<span></span></span><span class="brand-name">Axom<span>Prep</span><small>ASSAM EXAM PREPARATION</small></span></a>
+  <a class="brand" href="#home" aria-label="AxomPrep home">
+    <span class="brand-mark">A<span></span></span>
+    <span class="brand-name">Axom<span>Prep</span><small>ASSAM EXAM PREPARATION</small></span>
+  </a>
   <nav id="mainNav" aria-label="Main navigation">
-    <a href="#practice">Practice</a><a href="#subjects">Subjects</a><a href="#method">How it works</a>
+    <a href="#practice">Practice Studio</a>
+    <a href="#subjects">Subjects</a>
+    <a href="#method">Study System</a>
   </nav>
   <div class="top-actions">
     <span class="free-pill"><i></i> Always free</span>
@@ -30,111 +36,184 @@
   </div>
   <button class="menu-toggle" id="menuToggle" type="button" aria-controls="mainNav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
 </header>
+
 <main id="mainContent">
   <section class="hero" id="home">
-    <div class="hero-glow hero-glow-one"></div><div class="hero-glow hero-glow-two"></div>
+    <div class="hero-glow hero-glow-one"></div>
+    <div class="hero-glow hero-glow-two"></div>
     <div class="hero-inner">
       <div class="hero-copy" data-reveal>
-        <div class="eyebrow"><span class="eyebrow-line"></span> MADE FOR THE NEXT GENERATION OF ASSAM ASPIRANTS</div>
+        <div class="eyebrow"><span class="eyebrow-line"></span> BUILT FOR ASSAM ASPIRANTS</div>
         <h1>Your ambition.<br><em>Your preparation.</em><br>Your moment.</h1>
-        <p class="hero-lead">Turn preparation into progress with focused ADRE practice, clear explanations and mock sessions that help you build confidence one question at a time.</p>
-        <div class="hero-actions"><a class="btn btn-gold" href="#practice">Start your preparation <span>→</span></a><a class="btn btn-outline-light" href="#subjects"><span class="play-icon">▸</span> Explore subjects</a></div>
-        <div class="hero-proof"><div class="proof-avatars"><span>A</span><span>অসম</span><span>✓</span></div><div><strong>Built for focused practice</strong><small>Assam GK · General Studies · ADRE</small></div></div>
-      </div>
-      <div class="hero-art" data-reveal>
-        <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
-        <div class="floating-note note-top"><span class="note-icon">✦</span><span><b id="heroBankCount">—</b><small id="heroQuestionLabel">questions in the bank</small></span></div>
-        <div class="study-card">
-          <div class="study-card-top"><div class="mini-brand"><span>A</span> AXOMPREP</div><span class="live-pill"><i></i> PRACTICE MODE</span></div>
-          <div class="study-card-kicker">TODAY'S MINDSET</div>
-          <h2>Small steps.<br><em>Big progress.</em></h2>
-          <div class="sample-question" id="heroSampleBox">
-            <div class="sample-meta"><span>QUICK PREVIEW</span><span id="heroSampleIndex">01 / 04</span></div>
-            <p id="heroSamplePrompt">Which inscription is an important source for the Varman dynasty of ancient Assam?</p>
-            <div id="heroSampleOptions">
-              <div class="sample-answer"><span class="answer-check">✓</span> Nidhanpur copper-plate inscription</div>
-              <div class="sample-option">Allahabad Pillar inscription</div>
-            </div>
-          </div>
-          <div class="study-card-foot"><span>LEARN</span><i></i><span>PRACTISE</span><i></i><span>IMPROVE</span></div>
+        <p class="hero-lead">Master Assam GK, Polity, History, Reasoning &amp; Quant with interactive practice sets, instant explanations, and timed mock sessions.</p>
+        <div class="hero-actions">
+          <button class="btn btn-gold" id="quickSprintBtn" type="button">⚡ Quick 10-Question Sprint</button>
+          <a class="btn btn-outline-light" href="#practice">Custom session <span>→</span></a>
         </div>
-        <div class="floating-note note-bottom"><span class="streak-icon">↗</span><span><b>One question at a time</b><small>Build a stronger habit</small></span></div>
+        <div class="hero-proof">
+          <div class="proof-avatars"><span>A</span><span>অসম</span><span>✓</span></div>
+          <div>
+            <strong><span id="heroInlineCount">214</span> curated ADRE questions</strong>
+            <small>Instant feedback · Timed mocks · Bookmark weak topics</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-art" data-reveal>
+        <div class="art-ring ring-one"></div>
+        <div class="art-ring ring-two"></div>
+        <div class="study-card">
+          <div class="study-card-top">
+            <div class="mini-brand"><span>A</span> TRY A LIVE QUESTION</div>
+            <span class="live-pill"><i></i> INTERACTIVE</span>
+          </div>
+          <div class="sample-question" id="heroSampleBox">
+            <div class="sample-meta">
+              <span id="heroSampleSubject">ASSAM HISTORY</span>
+              <span id="heroSampleIndex">01 / 04</span>
+            </div>
+            <p id="heroSamplePrompt">Which inscription is an important source for the Varman dynasty of ancient Assam?</p>
+            <div id="heroSampleOptions" class="sample-options-list"></div>
+            <div id="heroSampleFeedback" class="sample-feedback" hidden></div>
+          </div>
+          <div class="study-card-actions">
+            <button type="button" class="sample-next-btn" id="heroNextSampleBtn">Next sample question →</button>
+          </div>
+        </div>
       </div>
     </div>
-    <div class="hero-bottom"><span>PREPARE WITH PURPOSE</span><span class="hero-bottom-line"></span><span>LEARN · PRACTISE · IMPROVE</span></div>
+    <div class="hero-bottom">
+      <span>PRACTISE SMARTER</span>
+      <span class="hero-bottom-line"></span>
+      <span>LEARN · TEST · TRACK PROGRESS</span>
+    </div>
   </section>
 
   <section class="quick-stats" aria-label="AxomPrep highlights">
     <div class="stat-item"><span class="stat-icon">✧</span><div><strong id="bankCount">—</strong><small>Practice questions</small></div></div>
     <div class="stat-item"><span class="stat-icon">◈</span><div><strong>4 levels</strong><small>Easy to very hard</small></div></div>
-    <div class="stat-item"><span class="stat-icon">◎</span><div><strong>20 / 30 / 50 / 100</strong><small>Flexible set sizes</small></div></div>
-    <div class="stat-item"><span class="stat-icon">↗</span><div><strong>100% free</strong><small>No account required</small></div></div>
+    <div class="stat-item"><span class="stat-icon">★</span><div><strong id="savedStatCount">0 saved</strong><small>Bookmarked for revision</small></div></div>
+    <div class="stat-item"><span class="stat-icon">↗</span><div><strong>100% free</strong><small>Instant access</small></div></div>
   </section>
 
   <section class="section practice-section" id="practice">
-    <div class="section-heading" data-reveal><div><span class="section-kicker">01 — YOUR STUDY SESSION</span><h2>Make every question count.</h2><p>Build a session that matches your goals. Pick a level, choose your mode and get started.</p></div><div class="section-side-note"><span class="pulse-dot"></span> READY WHEN YOU ARE</div></div>
+    <div class="section-heading" data-reveal>
+      <div>
+        <span class="section-kicker">01 — PRACTICE STUDIO</span>
+        <h2>Configure your session.</h2>
+        <p>Choose your mode, difficulty, and subject—or review your bookmarked questions.</p>
+      </div>
+      <div class="section-side-note"><span class="pulse-dot"></span> READY TO LAUNCH</div>
+    </div>
+
     <div class="practice-layout">
       <div class="practice-controls panel" data-reveal>
-        <div class="panel-heading"><div class="panel-number">01</div><div><h3>Build your practice set</h3><p>Your session, your pace.</p></div></div>
+        <div class="panel-heading">
+          <div class="panel-number">01</div>
+          <div>
+            <h3>Build your practice set</h3>
+            <p>Tailored to your target exam and pace.</p>
+          </div>
+        </div>
+
+        <div class="control-block">
+          <span class="control-label">Study mode</span>
+          <div class="segmented-group" id="modePills">
+            <button type="button" class="seg-btn active" data-mode="practice">⚡ Practice <small>Instant answers</small></button>
+            <button type="button" class="seg-btn" data-mode="mock">⏱ Mock Test <small>Timed exam mode</small></button>
+          </div>
+        </div>
+
+        <div class="control-block">
+          <span class="control-label">Question set size</span>
+          <div class="size-options">
+            <button class="size-btn" data-size="10" type="button">10 <small>Sprint</small></button>
+            <button class="size-btn active" data-size="20" type="button">20 <small>Standard</small></button>
+            <button class="size-btn" data-size="50" type="button">50 <small>Deep</small></button>
+            <button class="size-btn" data-size="100" type="button">100 <small>Full</small></button>
+          </div>
+        </div>
+
         <div class="form-grid">
-          <label>Target exam
-            <select id="examSelect">
-              <option value="ADRE">ADRE — Assam Direct Recruitment (Grade III & IV)</option>
-              <option value="ALL">Mixed General Studies (APSC / Assam Police / All)</option>
+          <label>Subject filter
+            <select id="subjectSelect">
+              <option value="All">All subjects (mixed)</option>
             </select>
           </label>
           <label>Difficulty level
             <select id="difficultySelect">
-              <option value="all">All levels — mixed difficulty</option>
+              <option value="all">All levels — mixed</option>
               <option value="easy">Easy</option>
               <option value="medium">Medium</option>
               <option value="hard">Hard</option>
               <option value="very hard">Very Hard</option>
             </select>
           </label>
-          <label class="full-field">Question set size
-            <div class="size-options">
-              <button class="size-btn" data-size="20" type="button">20 <small>Questions</small></button>
-              <button class="size-btn active" data-size="30" type="button">30 <small>Questions</small></button>
-              <button class="size-btn" data-size="50" type="button">50 <small>Questions</small></button>
-              <button class="size-btn" data-size="100" type="button">100 <small>Questions</small></button>
-            </div>
-          </label>
-          <label>Study mode
-            <select id="modeSelect">
-              <option value="practice">Practice — instant feedback</option>
-              <option value="mock">Mock test — answers after submission</option>
-            </select>
-          </label>
-          <label>Subject filter
-            <select id="subjectSelect">
-              <option value="All">All subjects (mixed)</option>
+          <label class="full-field">Target exam
+            <select id="examSelect">
+              <option value="ADRE">ADRE — Assam Direct Recruitment (Grade III &amp; IV)</option>
+              <option value="ALL">Mixed General Studies (APSC / Assam Police / All)</option>
             </select>
           </label>
         </div>
-        <div class="availability"><span id="availableCount">Loading question bank…</span><span id="sizeHint">30-question set selected</span></div>
-        <button id="startBtn" class="btn btn-primary btn-wide" disabled>Loading question bank… <span>→</span></button>
-        <p class="tiny-note">Mock mode includes a practice timer. The timer is for training and may not match the official recruitment exam duration.</p>
+
+        <div class="availability">
+          <span id="availableCount">Loading question bank…</span>
+          <span id="sizeHint">20-question set selected</span>
+        </div>
+
+        <div class="launch-row">
+          <button id="startBtn" class="btn btn-primary btn-wide" disabled>Loading question bank… <span>→</span></button>
+          <button id="startSavedBtn" class="btn btn-saved" type="button" hidden>★ Practise Saved (<span id="savedBtnCount">0</span>)</button>
+        </div>
+        <p class="tiny-note">Tip: During a quiz, use keys <b>A–D</b> (or <b>1–4</b>) to answer and <b>Enter</b> to advance.</p>
       </div>
+
       <aside class="practice-preview" data-reveal>
-        <div class="preview-top"><span class="preview-label">YOUR PROGRESS SNAPSHOT</span><span class="preview-device" id="progressScopeLabel">THIS DEVICE</span></div>
-        <div class="preview-welcome"><span>Keep showing up.</span><h3>Progress starts<br>with practice.</h3></div>
-        <div class="progress-number"><strong id="attemptCount">0</strong><span>sessions completed</span></div>
-        <div class="preview-stats"><div><b id="answeredCount">0</b><span>Questions attempted</span></div><div><b id="bestScore">—</b><span>Best accuracy</span></div></div>
-        <div class="preview-tip"><span>✦</span><p><b>A little consistency goes a long way.</b><br>Review explanations and revisit the topics you find difficult.</p></div>
+        <div class="preview-top">
+          <span class="preview-label">PERFORMANCE DASHBOARD</span>
+          <span class="preview-device" id="progressScopeLabel">THIS DEVICE</span>
+        </div>
+        <div class="preview-welcome">
+          <span>Keep showing up.</span>
+          <h3>Your live study<br>momentum.</h3>
+        </div>
+        <div class="progress-number">
+          <strong id="attemptCount">0</strong>
+          <span>sessions completed</span>
+        </div>
+        <div class="preview-stats">
+          <div><b id="answeredCount">0</b><span>Questions attempted</span></div>
+          <div><b id="bestScore">—</b><span>Best accuracy</span></div>
+        </div>
+        <div class="preview-tip">
+          <span>★</span>
+          <p><b>Bookmark tricky questions.</b><br>Tap "Save for revision" on any question to build your personal revision deck.</p>
+        </div>
         <button id="resetProgress" class="text-button" type="button">Reset this device's progress ↗</button>
       </aside>
     </div>
   </section>
 
   <section class="section subjects-section" id="subjects">
-    <div class="section-heading" data-reveal><div><span class="section-kicker">02 — COVER THE ESSENTIALS</span><h2>Strong in every subject.</h2><p>Build a balanced foundation with focused practice across key areas.</p></div><span class="section-side-note">CHOOSE A SUBJECT TO BEGIN ↘</span></div>
+    <div class="section-heading" data-reveal>
+      <div>
+        <span class="section-kicker">02 — SUBJECT MASTERY</span>
+        <h2>Tap any subject to start.</h2>
+        <p>Each card tracks your accuracy as you practise. Click a subject to launch a focused 15-question drill.</p>
+      </div>
+      <span class="section-side-note">INSTANT SUBJECT DRILLS ↘</span>
+    </div>
     <div id="subjectGrid" class="subject-grid"><div class="loading-card">Loading subjects…</div></div>
   </section>
 
   <section class="method-section" id="method">
     <div class="method-inner">
-      <div class="method-heading" data-reveal><span class="section-kicker light-kicker">03 — A SIMPLE SYSTEM THAT WORKS</span><h2>Study with intent.<br><em>Grow with every attempt.</em></h2><p>Good preparation isn't about rushing through questions. It's about understanding, practising and learning from every attempt.</p></div>
+      <div class="method-heading" data-reveal>
+        <span class="section-kicker light-kicker">03 — A SIMPLE SYSTEM THAT WORKS</span>
+        <h2>Study with intent.<br><em>Grow with every attempt.</em></h2>
+        <p>Good preparation isn't about rushing through questions. It's about understanding, practising and learning from every attempt.</p>
+      </div>
       <div class="method-grid">
         <article data-reveal><span class="method-index">01</span><div class="method-icon">⌁</div><h3>Build your base</h3><p>Start with Easy questions. Refresh important facts, key terms and the foundations of each topic.</p></article>
         <article data-reveal><span class="method-index">02</span><div class="method-icon">◈</div><h3>Sharpen your concepts</h3><p>Move into Medium questions and practise connecting ideas, facts and concepts.</p></article>
@@ -143,18 +222,43 @@
     </div>
   </section>
 
-  <section class="closing-cta" data-reveal><div><span class="section-kicker">YOUR JOURNEY STARTS NOW</span><h2>Ready to make progress?</h2><p>Choose your first practice set and take the next step towards your goal.</p></div><a class="btn btn-gold" href="#practice">Let's get started <span>→</span></a></section>
-  <section class="disclaimer-wrap"><p class="disclaimer">AxomPrep is an independent educational practice resource. Its model questions are not official ADRE questions. Always check the latest official recruitment notification for the applicable syllabus and exam pattern.</p></section>
+  <section class="closing-cta" data-reveal>
+    <div>
+      <span class="section-kicker">READY WHEN YOU ARE</span>
+      <h2>Test yourself right now.</h2>
+      <p>Jump into a quick 10-question mixed set with instant explanations.</p>
+    </div>
+    <button class="btn btn-gold" id="footerSprintBtn" type="button">⚡ Start 10-Question Sprint →</button>
+  </section>
+
+  <section class="disclaimer-wrap">
+    <p class="disclaimer">AxomPrep is an independent educational practice resource. Its model questions are not official ADRE questions. Always check the latest official recruitment notification for the applicable syllabus and exam pattern.</p>
+  </section>
 </main>
-<footer><a class="brand footer-brand" href="#home"><span class="brand-mark">A<span></span></span><span class="brand-name">Axom<span>Prep</span><small>ASSAM EXAM PREPARATION</small></span></a><p>Learn. Practise. Improve.</p><small>© <span id="year"></span> AxomPrep. Independent educational practice resource.</small></footer>
-<div id="quizModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="quizTitle"><section class="quiz-modal"><div id="quizContent"></div></section></div>
+
+<footer>
+  <a class="brand footer-brand" href="#home">
+    <span class="brand-mark">A<span></span></span>
+    <span class="brand-name">Axom<span>Prep</span><small>ASSAM EXAM PREPARATION</small></span>
+  </a>
+  <p>Learn. Practise. Improve.</p>
+  <small>© <span id="year"></span> AxomPrep. Independent educational practice resource.</small>
+</footer>
+
+<div id="quizModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="quizTitle">
+  <section class="quiz-modal"><div id="quizContent"></div></section>
+</div>
+
 <div id="authModal" class="auth-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="authTitle">
   <section class="auth-card">
     <button id="authCloseBtn" class="auth-close" type="button" aria-label="Close">×</button>
     <div class="auth-brand">AXOM<span>PREP</span></div>
     <h2 id="authTitle">Your preparation, your progress.</h2>
     <p class="auth-intro">Create a student account to save your profile and sync your quiz attempts.</p>
-    <div class="auth-tabs"><button type="button" class="auth-tab active" data-auth-tab="signup">Create account</button><button type="button" class="auth-tab" data-auth-tab="login">Log in</button></div>
+    <div class="auth-tabs">
+      <button type="button" class="auth-tab active" data-auth-tab="signup">Create account</button>
+      <button type="button" class="auth-tab" data-auth-tab="login">Log in</button>
+    </div>
     <form id="signupForm" class="auth-form">
       <label>Full name<input name="full_name" autocomplete="name" maxlength="80" required></label>
       <label>Username<input name="username" autocomplete="username" minlength="3" maxlength="24" pattern="[A-Za-z0-9_]+" required><small>3–24 characters: letters, numbers or underscore.</small></label>
@@ -174,8 +278,9 @@
     <p class="auth-footnote">Email and phone are optional. Accounts use username and password. Students who do not provide an email cannot receive email-based password recovery. Never share your password.</p>
   </section>
 </div>
+
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=20261216-fix3" defer></script>
+<script src="app.js?v=20261216-pro1" defer></script>
 <script type="module" src="auth.js?v=20261216-auth3"></script>
 </body>
 </html>
