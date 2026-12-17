@@ -4,7 +4,8 @@ const BANK_FILES = [
   { url: './adre-advanced-120-en.json', prefix: 'advanced' },
   { url: './assam-pyq-pack-en.json', prefix: 'pyq' },
   { url: './assam-history-pack-en.json', prefix: 'history' },
-  { url: './assam-geography-env-pack-en.json', prefix: 'geo' }
+  { url: './assam-geography-env-pack-en.json', prefix: 'geo' },
+  { url: './assam-culture-lit-econ-pack-en.json', prefix: 'culture' }
 ];
 const STORAGE_PROGRESS = 'axomprep_progress_v2';
 const STORAGE_SAVED = 'axomprep_saved_ids_v1';
