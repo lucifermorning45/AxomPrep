@@ -504,4 +504,29 @@ footer > small { font-size: 12px; color: #9cabb8; }
   .brand-name small { display: none; }
   .student-badge { max-width: 85px; font-size: 11px; }
   .subject-grid { grid-template-columns: 1fr; }
+/* PYQ & High-Yield question badges */
+.q-tag.pyq-tag {
+  background: #fff3cd;
+  color: #7a5200;
+  border: 1px solid #f0d27a;
+}
+.q-tag.high-tag {
+  background: #ffe8e6;
+  color: #9e2a2b;
+  border: 1px solid #f5b8b4;
+}
+
+/* Mobile header polish: prevent Log out wrapping */
+@media (max-width: 768px) {
+  .auth-logout {
+    white-space: nowrap;
+    font-size: 11px;
+    padding: 7px 9px;
+  }
+  .student-badge {
+    max-width: 92px;
+    font-size: 11px;
+    padding: 6px 8px;
+  }
+
 }
