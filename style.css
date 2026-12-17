@@ -499,11 +499,12 @@ footer > small { font-size: 12px; color: #9cabb8; }
   .quiz-nav .btn { flex: 1; min-height: 46px; }
   .result-score { flex-direction: column; align-items: flex-start; gap: 4px; }
 }
-
 @media (max-width: 420px) {
   .brand-name small { display: none; }
   .student-badge { max-width: 85px; font-size: 11px; }
   .subject-grid { grid-template-columns: 1fr; }
+}
+
 /* PYQ & High-Yield question badges */
 .q-tag.pyq-tag {
   background: #fff3cd;
@@ -528,5 +529,4 @@ footer > small { font-size: 12px; color: #9cabb8; }
     font-size: 11px;
     padding: 6px 8px;
   }
-
 }
