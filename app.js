@@ -1,5 +1,11 @@
 'use strict';
-const BANK_FILES = ['./adre-model-100-en.json', './adre-advanced-120-en.json','./assam-pyq-pack-en.json'];
+const BANK_FILES = [
+  { url: './adre-model-100-en.json', prefix: 'starter' },
+  { url: './adre-advanced-120-en.json', prefix: 'advanced' },
+  { url: './assam-pyq-pack-en.json', prefix: 'pyq' },
+  { url: './assam-history-pack-en.json', prefix: 'history' },
+  { url: './assam-geography-env-pack-en.json', prefix: 'geo' }
+];
 const STORAGE_PROGRESS = 'axomprep_progress_v2';
 const STORAGE_SAVED = 'axomprep_saved_ids_v1';
 const STORAGE_SUBJECT_STATS = 'axomprep_subject_stats_v1';
@@ -100,6 +106,8 @@ function normalizeQuestion(q, source, i) {
     topic,
     difficulty: ['easy', 'medium', 'hard', 'very hard'].includes(difficulty) ? difficulty : 'easy',
     questionType: String(q.questionType || 'single'),
+    priority: q.priority || 'standard',
+    examTag: q.examTag || '',
     answer,
     options: q.options.map(String),
     explanation: String(q.explanation || 'Review the related topic and verify the key concept.'),
@@ -109,12 +117,12 @@ function normalizeQuestion(q, source, i) {
 
 async function loadBank() {
   const results = await Promise.allSettled(
-    BANK_FILES.map(async (url, i) => {
-      const response = await fetch(url, { cache: 'no-store' });
-      if (!response.ok) throw new Error(`${url} returned ${response.status}`);
+    BANK_FILES.map(async (entry) => {
+      const response = await fetch(entry.url, { cache: 'no-store' });
+      if (!response.ok) throw new Error(`${entry.url} returned ${response.status}`);
       const data = await response.json();
-      if (!Array.isArray(data.questions)) throw new Error(`${url} has no questions array`);
-      return data.questions.map((q, n) => normalizeQuestion(q, i === 0 ? 'starter' : 'advanced', n)).filter(Boolean);
+      if (!Array.isArray(data.questions)) throw new Error(`${entry.url} has no questions array`);
+      return data.questions.map((q, n) => normalizeQuestion(q, entry.prefix, n)).filter(Boolean);
     })
   );
 
@@ -130,7 +138,10 @@ async function loadBank() {
     return true;
   });
 
-  if (!bank.length) throw new Error('No valid questions were found in either question file.');
+  if (!bank.length) throw new Error('No valid questions were found in the question files.');
+
+  const failures = results.filter(x => x.status === 'rejected');
+  if (failures.length) console.warn('Some question files could not be loaded:', failures.map(x => x.reason));
 }
 
 /* Interactive Hero Mini-Quiz */
@@ -429,6 +440,12 @@ function renderQuestion() {
   const showFeedback = mode === 'practice' && answered;
   const isSaved = getSavedIds().has(q.id);
 
+  const priorityBadge = q.priority === 'pyq'
+    ? `<span class="q-tag pyq-tag">🏆 PYQ · ${safe(q.examTag || 'Previous Year')}</span>`
+    : q.priority === 'high'
+      ? `<span class="q-tag high-tag">🔥 High-Yield</span>`
+      : '';
+
   const optionHtml = q.options.map((o, i) => {
     let cls = 'quiz-option';
     if (answered && answers[index] === i) cls += ' selected';
@@ -456,6 +473,7 @@ function renderQuestion() {
           <div class="q-tags">
             <span class="q-tag">${safe(q.topic)}</span>
             <span class="q-tag difficulty">${difficultyLabel(q.difficulty)}</span>
+            ${priorityBadge}
           </div>
           <button type="button" class="bookmark-btn ${isSaved ? 'is-saved' : ''}" id="bookmarkBtn">
             ${isSaved ? '★ Saved' : '☆ Save'}
