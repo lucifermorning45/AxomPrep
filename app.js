@@ -1,5 +1,5 @@
 'use strict';
-const BANK_FILES = ['./adre-model-100-en.json', './adre-advanced-120-en.json'];
+const BANK_FILES = ['./adre-model-100-en.json', './adre-advanced-120-en.json','./assam-pyq-pack-en.json'];
 const STORAGE_PROGRESS = 'axomprep_progress_v2';
 const STORAGE_SAVED = 'axomprep_saved_ids_v1';
 const STORAGE_SUBJECT_STATS = 'axomprep_subject_stats_v1';
