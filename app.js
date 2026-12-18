@@ -6,7 +6,8 @@ const BANK_FILES = [
   { url: './assam-history-pack-en.json', prefix: 'history' },
   { url: './assam-geography-env-pack-en.json', prefix: 'geo' },
   { url: './assam-culture-lit-econ-pack-en.json', prefix: 'culture' },
-  { url: './indian-history-polity-pack-en.json', prefix: 'ihp' }
+  { url: './indian-history-polity-pack-en.json', prefix: 'ihp' },
+  { url: './indian-geography-science-pack-en.json', prefix: 'igsc' }
 ];
 const STORAGE_PROGRESS = 'axomprep_progress_v2';
 const STORAGE_SAVED = 'axomprep_saved_ids_v1';
