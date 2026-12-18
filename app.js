@@ -14,6 +14,7 @@ const BANK_FILES = [
 const STORAGE_PROGRESS = 'axomprep_progress_v2';
 const STORAGE_SAVED = 'axomprep_saved_ids_v1';
 const STORAGE_SUBJECT_STATS = 'axomprep_subject_stats_v1';
+const STORAGE_ATTEMPTED = 'axomprep_attempted_ids_v1';
 
 let bank = [], session = [], index = 0, answers = {}, flagged = new Set();
 let timer = null, seconds = 0, mode = 'practice', setSize = 20, completed = false;
