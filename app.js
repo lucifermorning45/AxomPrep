@@ -95,6 +95,48 @@ function recordSubjectStats(sessionQuestions, sessionAnswers) {
   } catch {}
 }
 
+/* Track Attempted Questions (No-Repeat Sessions) */
+function getAttemptedIds() {
+  try {
+    return new Set(JSON.parse(localStorage.getItem(STORAGE_ATTEMPTED)) || []);
+  } catch {
+    return new Set();
+  }
+}
+
+function recordAttemptedIds(sessionQuestions, sessionAnswers) {
+  const attempted = getAttemptedIds();
+  sessionQuestions.forEach((q, i) => {
+    if (sessionAnswers[i] !== undefined) attempted.add(q.id);
+  });
+  try {
+    localStorage.setItem(STORAGE_ATTEMPTED, JSON.stringify([...attempted]));
+  } catch {}
+}
+
+function pickFreshQuestions(pool, count, label = 'this selection') {
+  const attempted = getAttemptedIds();
+  const unseen = pool.filter(q => !attempted.has(q.id));
+
+  if (unseen.length >= count) {
+    return shuffle(unseen).slice(0, count);
+  }
+
+  if (unseen.length > 0 && unseen.length < count) {
+    const seen = pool.filter(q => attempted.has(q.id));
+    toast(`Showing the last ${unseen.length} new question(s) + ${count - unseen.length} revision question(s).`);
+    return [...shuffle(unseen), ...shuffle(seen).slice(0, Math.min(count - unseen.length, seen.length))];
+  }
+
+  // Every question in this pool has been completed — reset only this pool for a fresh cycle
+  pool.forEach(q => attempted.delete(q.id));
+  try {
+    localStorage.setItem(STORAGE_ATTEMPTED, JSON.stringify([...attempted]));
+  } catch {}
+  toast(`🎉 You've completed all questions in ${label}! Starting a fresh revision cycle.`);
+  return shuffle(pool).slice(0, Math.min(count, pool.length));
+}
+
 function normalizeQuestion(q, source, i) {
   if (!q || typeof q.question !== 'string' || !Array.isArray(q.options) || q.options.length !== 4) return null;
   const answer = Number(q.answer);
@@ -234,8 +276,10 @@ function saveProgress(score, total, attempted) {
     localStorage.setItem(STORAGE_PROGRESS, JSON.stringify(p));
   } catch {}
   recordSubjectStats(session, answers);
+  recordAttemptedIds(session, answers);
   renderSubjects();
   renderProgress();
+  updateAvailability();
   syncAttemptToCloud(score, total);
 }
 
@@ -297,9 +341,11 @@ function selectedPool() {
 
 function updateAvailability() {
   if (!bank.length) return;
-  const count = selectedPool().length;
+  const pool = selectedPool();
+  const count = pool.length;
+  const freshCount = pool.filter(q => !getAttemptedIds().has(q.id)).length;
   const actualSize = Math.min(setSize, count);
-  $('#availableCount').textContent = `${count} questions match your filters`;
+  $('#availableCount').textContent = `${count} questions match your filters · ${freshCount} new`;
   $('#sizeHint').textContent = count === 0
     ? 'No questions available'
     : actualSize < setSize
@@ -367,7 +413,7 @@ function renderSubjects() {
     syncModePills();
     updateAvailability();
     const pool = bank.filter(q => q.subject === subj);
-    launchSession(shuffle(pool).slice(0, Math.min(15, pool.length)), `${subj} · Quick Drill`, 'practice');
+    launchSession(pickFreshQuestions(pool, Math.min(15, pool.length), subj), `${subj} · Quick Drill`, 'practice');
   }));
 
   $('#bankCount').textContent = bank.length;
@@ -417,7 +463,7 @@ function start() {
     toast('No questions match these filters. Choose another subject or difficulty.');
     return;
   }
-  const chosen = shuffle(pool).slice(0, Math.min(setSize, pool.length));
+  const chosen = pickFreshQuestions(pool, Math.min(setSize, pool.length), 'these filters');
   launchSession(chosen, `${$('#examSelect').selectedOptions[0].textContent} · ${mode === 'mock' ? 'Mock Test' : 'Practice'}`, mode);
 }
 
@@ -624,12 +670,12 @@ $('#startBtn').addEventListener('click', start);
 
 $('#quickSprintBtn')?.addEventListener('click', () => {
   if (!bank.length) return;
-  launchSession(shuffle(bank).slice(0, Math.min(10, bank.length)), 'Quick 10-Question Sprint', 'practice');
+  launchSession(pickFreshQuestions(bank, Math.min(10, bank.length), 'the question bank'), 'Quick 10-Question Sprint', 'practice');
 });
 
 $('#footerSprintBtn')?.addEventListener('click', () => {
   if (!bank.length) return;
-  launchSession(shuffle(bank).slice(0, Math.min(10, bank.length)), 'Quick 10-Question Sprint', 'practice');
+  launchSession(pickFreshQuestions(bank, Math.min(10, bank.length), 'the question bank'), 'Quick 10-Question Sprint', 'practice');
 });
 
 $('#heroNextSampleBtn')?.addEventListener('click', () => {
@@ -653,8 +699,10 @@ $('#resetProgress').addEventListener('click', () => {
   if (confirm('Reset practice statistics saved on this device?')) {
     localStorage.removeItem(STORAGE_PROGRESS);
     localStorage.removeItem(STORAGE_SUBJECT_STATS);
+    localStorage.removeItem(STORAGE_ATTEMPTED);
     renderSubjects();
     renderProgress();
+    updateAvailability();
     toast('Practice statistics reset.');
   }
 });
