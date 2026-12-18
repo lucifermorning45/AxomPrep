@@ -8,7 +8,8 @@ const BANK_FILES = [
   { url: './assam-culture-lit-econ-pack-en.json', prefix: 'culture' },
   { url: './indian-history-polity-pack-en.json', prefix: 'ihp' },
   { url: './indian-geography-science-pack-en.json', prefix: 'igsc' },
-  { url: './assam-history-deep-dive-pack-en.json', prefix: 'ahd' }
+  { url: './assam-history-deep-dive-pack-en.json', prefix: 'ahd' },
+  { url: './modern-assam-polity-pack-en.json', prefix: 'map' }
 ];
 const STORAGE_PROGRESS = 'axomprep_progress_v2';
 const STORAGE_SAVED = 'axomprep_saved_ids_v1';
