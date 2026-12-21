@@ -9,7 +9,8 @@ const BANK_FILES = [
   { url: './indian-history-polity-pack-en.json', prefix: 'ihp' },
   { url: './indian-geography-science-pack-en.json', prefix: 'igsc' },
   { url: './assam-history-deep-dive-pack-en.json', prefix: 'ahd' },
-  { url: './modern-assam-polity-pack-en.json', prefix: 'map' }
+  { url: './modern-assam-polity-pack-en.json', prefix: 'map' },
+  { url: './indian-history-deep-dive-pack-en.json', prefix: 'ihd' }
 ];
 const STORAGE_PROGRESS = 'axomprep_progress_v2';
 const STORAGE_SAVED = 'axomprep_saved_ids_v1';
