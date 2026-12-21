@@ -23,11 +23,13 @@ const STORAGE_SAVED = 'axomprep_saved_ids_v1';
 const STORAGE_SUBJECT_STATS = 'axomprep_subject_stats_v1';
 const STORAGE_ATTEMPTED = 'axomprep_attempted_ids_v1';
 const STORAGE_MISTAKES = 'axomprep_mistake_ids_v1';
+const STORAGE_THEME = 'axomprep_theme_v1';
 
 let bank = [], session = [], index = 0, answers = {}, flagged = new Set();
 let timer = null, seconds = 0, mode = 'practice', setSize = 20, completed = false;
 let heroSamples = [], heroSampleIdx = 0, heroAnswered = null;
 let activeSubjectCat = 'all';
+let focusMode = false;
 
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
@@ -41,6 +43,12 @@ const shuffle = (array) => {
   return a;
 };
 const difficultyLabel = (d) => ({ easy: 'Easy', medium: 'Medium', hard: 'Hard', 'very hard': 'Very Hard' }[d] || 'Easy');
+
+function applyTheme(isDark) {
+  document.body.classList.toggle('dark-mode', isDark);
+  const btn = $('#themeToggle');
+  if (btn) btn.textContent = isDark ? '☀️' : '🌙';
+}
 
 function toast(message) {
   const el = $('#toast');
@@ -584,7 +592,7 @@ function renderQuestion() {
       <span>Question <b>${index + 1}</b> of ${session.length} · ${safe(q.subject)}</span>
       <span>${mode === 'mock' ? `<b class="quiz-timer" id="timer">${fmt(seconds)}</b>` : 'Untimed'}</span>
     </div>
-    <div class="quiz-main">
+    <div class="quiz-main ${focusMode ? 'focus-mode' : ''}">
       <div class="quiz-q-card">
         <div class="q-card-header">
           <div class="q-tags">
@@ -592,9 +600,12 @@ function renderQuestion() {
             <span class="q-tag difficulty">${difficultyLabel(q.difficulty)}</span>
             ${priorityBadge}
           </div>
-          <button type="button" class="bookmark-btn ${isSaved ? 'is-saved' : ''}" id="bookmarkBtn">
-            ${isSaved ? '★ Saved' : '☆ Save'}
-          </button>
+          <div style="display:flex;gap:8px;align-items:center;">
+            <button type="button" class="focus-btn ${focusMode ? 'active' : ''}" id="focusBtn">${focusMode ? 'Show Nav' : 'Focus'}</button>
+            <button type="button" class="bookmark-btn ${isSaved ? 'is-saved' : ''}" id="bookmarkBtn">
+              ${isSaved ? '★ Saved' : '☆ Save'}
+            </button>
+          </div>
         </div>
         <div class="quiz-q">${index + 1}. ${safe(q.question)}</div>
         <div class="quiz-options">${optionHtml}</div>
@@ -612,6 +623,7 @@ function renderQuestion() {
   `;
 
   $('#closeQuiz').onclick = () => closeQuiz(true);
+  $('#focusBtn').onclick = () => { focusMode = !focusMode; renderQuestion(); };
   $('#bookmarkBtn').onclick = () => { toggleSavedId(q.id); renderQuestion(); };
   $$('[data-answer]').forEach(b => b.onclick = () => { answers[index] = Number(b.dataset.answer); renderQuestion(); });
   $$('[data-jump]').forEach(b => b.onclick = () => { index = Number(b.dataset.jump); renderQuestion(); });
@@ -855,4 +867,12 @@ document.addEventListener('keydown', e => {
 });
 
 $('#year').textContent = new Date().getFullYear();
+
+applyTheme(localStorage.getItem(STORAGE_THEME) === 'dark');
+$('#themeToggle')?.addEventListener('click', () => {
+  const nextDark = !document.body.classList.contains('dark-mode');
+  applyTheme(nextDark);
+  try { localStorage.setItem(STORAGE_THEME, nextDark ? 'dark' : 'light'); } catch {}
+});
+
 init();
