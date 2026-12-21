@@ -165,6 +165,7 @@
         <div class="launch-row">
           <button id="startBtn" class="btn btn-primary btn-wide" disabled>Loading question bank… <span>→</span></button>
           <button id="startSavedBtn" class="btn btn-saved" type="button" hidden>★ Practise Saved (<span id="savedBtnCount">0</span>)</button>
+          <button id="startMistakesBtn" class="btn btn-mistakes" type="button" hidden>⚠ Fix Mistakes (<span id="mistakesBtnCount">0</span>)</button>
         </div>
         <p class="tiny-note">Tip: During a quiz, use keys <b>A–D</b> (or <b>1–4</b>) to answer and <b>Enter</b> to advance.</p>
       </div>
@@ -203,6 +204,12 @@
         <p>Each card tracks your accuracy as you practise. Click a subject to launch a focused 15-question drill.</p>
       </div>
       <span class="section-side-note">INSTANT SUBJECT DRILLS ↘</span>
+    </div>
+    <div class="subject-tabs" id="subjectTabs" role="tablist" aria-label="Filter subjects">
+      <button type="button" class="tab-btn active" data-cat="all">All</button>
+      <button type="button" class="tab-btn" data-cat="assam">Assam Special</button>
+      <button type="button" class="tab-btn" data-cat="gs">Core GS</button>
+      <button type="button" class="tab-btn" data-cat="aptitude">Aptitude &amp; English</button>
     </div>
     <div id="subjectGrid" class="subject-grid"><div class="loading-card">Loading subjects…</div></div>
   </section>
@@ -280,7 +287,7 @@
 </div>
 
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=20261221-pyq14" defer></script>
+<script src="app.js?v=20261221-ui1" defer></script>
 <script type="module" src="auth.js?v=20261216-auth3"></script>
 </body>
 </html>
