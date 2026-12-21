@@ -15,7 +15,8 @@ const BANK_FILES = [
   { url: './reasoning-english-quant-pack-en.json', prefix: 'b10' },
   { url: './assam-polity-history-high-yield-pack-en.json', prefix: 'b11' },
   { url: './assam-ne-gs-high-yield-pack-en.json', prefix: 'b12' },
-  { url: './assam-adre-final-mix-pack-en.json', prefix: 'b13' }
+  { url: './assam-adre-final-mix-pack-en.json', prefix: 'b13' },
+  { url: './national-gs-english-power-pack-en.json', prefix: 'b14' }
 ];
 const STORAGE_PROGRESS = 'axomprep_progress_v2';
 const STORAGE_SAVED = 'axomprep_saved_ids_v1';
