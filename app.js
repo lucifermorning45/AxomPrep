@@ -377,6 +377,8 @@ function renderSubjects() {
     'Assam History': '🏛️',
     'Assam Geography': '🗺️',
     'Assam Culture': '🎭',
+    'Assam Current Affairs': '📰',
+    'India Current Affairs': '🗞️',
     'Indian Polity': '⚖️',
     'Indian History': '📜',
     'Indian Geography': '🌏',
