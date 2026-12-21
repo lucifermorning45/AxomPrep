@@ -22,10 +22,12 @@ const STORAGE_PROGRESS = 'axomprep_progress_v2';
 const STORAGE_SAVED = 'axomprep_saved_ids_v1';
 const STORAGE_SUBJECT_STATS = 'axomprep_subject_stats_v1';
 const STORAGE_ATTEMPTED = 'axomprep_attempted_ids_v1';
+const STORAGE_MISTAKES = 'axomprep_mistake_ids_v1';
 
 let bank = [], session = [], index = 0, answers = {}, flagged = new Set();
 let timer = null, seconds = 0, mode = 'practice', setSize = 20, completed = false;
 let heroSamples = [], heroSampleIdx = 0, heroAnswered = null;
+let activeSubjectCat = 'all';
 
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
@@ -78,6 +80,37 @@ function updateSavedUI() {
   const btnCountEl = $('#savedBtnCount');
   if (statEl) statEl.textContent = `${count} saved`;
   if (btnCountEl) btnCountEl.textContent = count;
+  if (btnEl) btnEl.hidden = count === 0;
+}
+
+/* Mistake Notebook */
+function getMistakeIds() {
+  try {
+    return new Set(JSON.parse(localStorage.getItem(STORAGE_MISTAKES)) || []);
+  } catch {
+    return new Set();
+  }
+}
+function recordMistakes(sessionQuestions, sessionAnswers) {
+  const mistakes = getMistakeIds();
+  sessionQuestions.forEach((q, i) => {
+    if (sessionAnswers[i] === undefined) return;
+    if (sessionAnswers[i] !== q.answer) {
+      mistakes.add(q.id);
+    } else if (mistakes.has(q.id)) {
+      mistakes.delete(q.id);
+    }
+  });
+  try {
+    localStorage.setItem(STORAGE_MISTAKES, JSON.stringify([...mistakes]));
+  } catch {}
+  updateMistakesUI();
+}
+function updateMistakesUI() {
+  const count = bank.length ? bank.filter(q => getMistakeIds().has(q.id)).length : getMistakeIds().size;
+  const btnEl = $('#startMistakesBtn');
+  const countEl = $('#mistakesBtnCount');
+  if (countEl) countEl.textContent = count;
   if (btnEl) btnEl.hidden = count === 0;
 }
 
@@ -135,7 +168,6 @@ function pickFreshQuestions(pool, count, label = 'this selection') {
     return [...shuffle(unseen), ...shuffle(seen).slice(0, Math.min(count - unseen.length, seen.length))];
   }
 
-  // Every question in this pool has been completed — reset only this pool for a fresh cycle
   pool.forEach(q => attempted.delete(q.id));
   try {
     localStorage.setItem(STORAGE_ATTEMPTED, JSON.stringify([...attempted]));
@@ -284,6 +316,7 @@ function saveProgress(score, total, attempted) {
   } catch {}
   recordSubjectStats(session, answers);
   recordAttemptedIds(session, answers);
+  recordMistakes(session, answers);
   renderSubjects();
   renderProgress();
   updateAvailability();
@@ -392,12 +425,21 @@ function renderSubjects() {
     'English': '📖'
   };
 
+  const CAT_MAP = {
+    assam: ['Assam History', 'Assam Geography', 'Assam Culture', 'Assam Current Affairs'],
+    gs: ['Indian History', 'Indian Polity', 'Indian Geography', 'Indian Economy', 'Environment', 'General Science', 'India Current Affairs'],
+    aptitude: ['Computer', 'Mathematics', 'Reasoning', 'English']
+  };
+  const visibleSubjects = activeSubjectCat === 'all'
+    ? subjects
+    : subjects.filter(s => (CAT_MAP[activeSubjectCat] || []).includes(s));
+
   const currentSelect = $('#subjectSelect').value || 'All';
   $('#subjectSelect').innerHTML = '<option value="All">All subjects (mixed)</option>' +
     subjects.map(s => `<option value="${safe(s)}">${safe(s)}</option>`).join('');
   $('#subjectSelect').value = currentSelect;
 
-  $('#subjectGrid').innerHTML = subjects.map(s => {
+  $('#subjectGrid').innerHTML = visibleSubjects.map(s => {
     const subjQuestions = bank.filter(q => q.subject === s);
     const totalQ = subjQuestions.length;
     const attemptedIds = getAttemptedIds();
@@ -629,6 +671,7 @@ function finish(auto = false) {
     <div class="result-list">${review}</div>
     <div class="quiz-tools" style="margin-top:18px">
       <button type="button" class="btn btn-primary" id="againBtn">New session →</button>
+      <button type="button" class="btn btn-share" id="shareScoreBtn">↗ Share Score</button>
       <button type="button" class="btn" id="doneBtn" style="background:#e9eef2;color:#344a60">Done</button>
     </div>
   `;
@@ -646,6 +689,18 @@ function finish(auto = false) {
   $('#closeResults').onclick = () => closeQuiz();
   $('#doneBtn').onclick = () => closeQuiz();
   $('#againBtn').onclick = () => { closeQuiz(); start(); };
+  $('#shareScoreBtn').onclick = () => {
+    const pct = Math.round((score / session.length) * 100);
+    const title = session._customTitle || 'AxomPrep Quiz';
+    const text = `I scored ${score}/${session.length} (${pct}%) on ${title} on AxomPrep! Can you beat my score?\nhttps://lucifermorning45.github.io/AxomPrep/`;
+    if (navigator.share) {
+      navigator.share({ title: 'AxomPrep Score', text }).catch(() => {});
+    } else if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(text).then(() => toast('Score copied! Paste it in WhatsApp or Telegram.'));
+    } else {
+      toast('Copy failed — take a screenshot to share!');
+    }
+  };
 }
 
 function syncModePills() {
@@ -660,6 +715,7 @@ async function init() {
     renderSubjects();
     initHeroMiniQuiz();
     updateSavedUI();
+    updateMistakesUI();
     await renderProgress();
     updateAvailability();
   } catch (e) {
@@ -685,6 +741,14 @@ $$('.size-btn').forEach(b => b.addEventListener('click', () => {
   setSize = Number(b.dataset.size);
   updateAvailability();
 }));
+
+$$('#subjectTabs .tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    activeSubjectCat = btn.dataset.cat;
+    $$('#subjectTabs .tab-btn').forEach(b => b.classList.toggle('active', b === btn));
+    renderSubjects();
+  });
+});
 
 $('#examSelect').addEventListener('change', updateAvailability);
 $('#difficultySelect').addEventListener('change', updateAvailability);
@@ -718,12 +782,24 @@ $('#startSavedBtn')?.addEventListener('click', () => {
   launchSession(shuffle(pool), 'Saved Revision Deck', 'practice');
 });
 
+$('#startMistakesBtn')?.addEventListener('click', () => {
+  const mistakes = getMistakeIds();
+  const pool = bank.filter(q => mistakes.has(q.id));
+  if (!pool.length) {
+    toast('No mistakes to review right now. Great job!');
+    return;
+  }
+  launchSession(shuffle(pool), 'Mistake Notebook · Review', 'practice');
+});
+
 $('#resetProgress').addEventListener('click', () => {
   if (confirm('Reset practice statistics saved on this device?')) {
     localStorage.removeItem(STORAGE_PROGRESS);
     localStorage.removeItem(STORAGE_SUBJECT_STATS);
     localStorage.removeItem(STORAGE_ATTEMPTED);
+    localStorage.removeItem(STORAGE_MISTAKES);
     renderSubjects();
+    updateMistakesUI();
     renderProgress();
     updateAvailability();
     toast('Practice statistics reset.');
