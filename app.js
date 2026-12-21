@@ -390,18 +390,32 @@ function renderSubjects() {
   $('#subjectSelect').value = currentSelect;
 
   $('#subjectGrid').innerHTML = subjects.map(s => {
-    const totalQ = bank.filter(q => q.subject === s).length;
+    const subjQuestions = bank.filter(q => q.subject === s);
+    const totalQ = subjQuestions.length;
+    const attemptedIds = getAttemptedIds();
+    const doneQ = subjQuestions.filter(q => attemptedIds.has(q.id)).length;
+    const leftQ = totalQ - doneQ;
     const st = stats[s];
-    const pct = st && st.attempted > 0 ? Math.round((st.correct / st.attempted) * 100) : null;
+    const acc = st && st.attempted > 0 ? Math.round((st.correct / st.attempted) * 100) : null;
+    const isComplete = totalQ > 0 && doneQ >= totalQ;
+    const pillText = isComplete
+      ? `✓ Completed${acc !== null ? ` · ${acc}%` : ''}`
+      : doneQ > 0
+        ? `${doneQ}/${totalQ} done · ${acc}%`
+        : `${totalQ} Qs`;
+    const ctaText = isComplete
+      ? 'Revise completed subject →'
+      : `Start ${Math.min(15, leftQ)}-question drill →`;
+
     return `
       <button class="subject-card" type="button" data-subject="${safe(s)}">
         <div class="subject-card-top">
           <span class="subject-icon">${icons[s] || '📘'}</span>
-          <span class="subject-pill">${pct !== null ? `${pct}% mastery` : `${totalQ} Qs`}</span>
+          <span class="subject-pill">${pillText}</span>
         </div>
         <b>${safe(s)}</b>
-        <div class="subject-meter"><i style="width:${pct !== null ? pct : 0}%"></i></div>
-        <span class="subject-cta-text">Start 15-question drill →</span>
+        <div class="subject-meter"><i style="width:${totalQ > 0 ? Math.round((doneQ / totalQ) * 100) : 0}%"></i></div>
+        <span class="subject-cta-text">${ctaText}</span>
       </button>
     `;
   }).join('');
