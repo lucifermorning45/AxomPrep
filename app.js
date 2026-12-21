@@ -12,7 +12,8 @@ const BANK_FILES = [
   { url: './modern-assam-polity-pack-en.json', prefix: 'map' },
   { url: './indian-history-deep-dive-pack-en.json', prefix: 'ihd' },
   { url: './assam-mega-pack-en.json', prefix: 'mb9' },
-  { url: './reasoning-english-quant-pack-en.json', prefix: 'b10' }
+  { url: './reasoning-english-quant-pack-en.json', prefix: 'b10' },
+  { url: './assam-polity-history-high-yield-pack-en.json', prefix: 'b11' }
 ];
 const STORAGE_PROGRESS = 'axomprep_progress_v2';
 const STORAGE_SAVED = 'axomprep_saved_ids_v1';
