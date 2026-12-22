@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d31">
+  <title>Privacy Policy — AxomPrep</title>
+  <link rel="stylesheet" href="style.css?v=20261221-dark1">
+  <style>
+    .info-hero { background: linear-gradient(120deg, #101d31 0%, #17304d 100%); color: #fff; padding: 50px max(6vw, 24px) 40px; }
+    .info-hero-inner, .info-wrap { max-width: 920px; margin: 0 auto; }
+    .info-hero h1 { font: 800 clamp(28px, 4vw, 42px)/1.15 Manrope, sans-serif; margin: 10px 0 12px; }
+    .info-wrap { padding: 36px max(6vw, 24px) 72px; display: grid; gap: 18px; }
+    .info-card { background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 24px 26px; }
+    .info-card h2 { font: 800 18px Manrope, sans-serif; color: var(--navy); margin: 0 0 8px; }
+    .info-card p { color: var(--ink); font-size: 15px; line-height: 1.7; margin: 0; }
+    body.dark-mode .info-card { background: #132033; border-color: #24354d; }
+    body.dark-mode .info-card h2 { color: #f8fafc; }
+    body.dark-mode .info-card p { color: #cbd5e1; }
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">A<span></span></span><span class="brand-name">Axom<span>Prep</span><small>ASSAM EXAM PREPARATION</small></span></a>
+  <nav id="mainNav" aria-label="Main navigation">
+    <a href="index.html#practice">Practice Studio</a>
+    <a href="notes.html">Revision Notes</a>
+    <a href="pyq.html">PYQs</a>
+  </nav>
+  <div class="top-actions">
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">🌙</button>
+    <a class="btn btn-nav" href="index.html#practice">Start Practice →</a>
+  </div>
+</header>
+<section class="info-hero"><div class="info-hero-inner"><h1>Privacy Policy</h1></div></section>
+<main class="info-wrap">
+  <article class="info-card"><h2>Local Browser Storage</h2><p>AxomPrep stores your theme choice, bookmarked questions, Mistake Notebook, attempted question IDs, and basic practice statistics in your browser's <code>localStorage</code>. You can clear them anytime using "Reset this device's progress" on the home page.</p></article>
+  <article class="info-card"><h2>Optional Student Accounts</h2><p>If you choose to create an account, your profile details (name, username, target exam, and any optional contact fields you enter) and quiz attempt summaries are stored via Supabase authentication and database services to support login and progress syncing.</p></article>
+</main>
+<footer>
+  <a class="brand footer-brand" href="index.html"><span class="brand-mark">A<span></span></span><span class="brand-name">Axom<span>Prep</span><small>ASSAM EXAM PREPARATION</small></span></a>
+  <p><a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="terms.html">Terms</a></p>
+  <small>© <span id="year"></span> AxomPrep.</small>
+</footer>
+<script>
+  const k = 'axomprep_theme_v1';
+  const setT = (d) => { document.body.classList.toggle('dark-mode', d); const b = document.getElementById('themeToggle'); if (b) b.textContent = d ? '☀️' : '🌙'; };
+  setT(localStorage.getItem(k) === 'dark');
+  document.getElementById('themeToggle')?.addEventListener('click', () => { const n = !document.body.classList.contains('dark-mode'); setT(n); try { localStorage.setItem(k, n ? 'dark' : 'light'); } catch {} });
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
