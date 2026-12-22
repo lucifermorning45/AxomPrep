@@ -24,6 +24,10 @@ const STORAGE_SUBJECT_STATS = 'axomprep_subject_stats_v1';
 const STORAGE_ATTEMPTED = 'axomprep_attempted_ids_v1';
 const STORAGE_MISTAKES = 'axomprep_mistake_ids_v1';
 const STORAGE_THEME = 'axomprep_theme_v1';
+const STORAGE_STREAK = 'axomprep_streak_v1';
+const STORAGE_HISTORY = 'axomprep_history_v1';
+const STORAGE_DAILY = 'axomprep_daily_v1';
+let isDailySession = false;
 
 let bank = [], session = [], index = 0, answers = {}, flagged = new Set();
 let timer = null, seconds = 0, mode = 'practice', setSize = 20, completed = false;
