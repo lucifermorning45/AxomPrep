@@ -47,7 +47,7 @@
       "difficulty": "easy",
       "question": "Who led the Ahom forces at the Battle of Saraighat?",
       "options": [
-        "Piyali Phukan",
+        "Purnananda Burhagohain",
         "Lachit Borphukan",
         "Chilarai",
         "Momai Tamuli Borbarua"
@@ -64,9 +64,9 @@
       "difficulty": "easy",
       "question": "The Treaty of Yandabo was signed in:",
       "options": [
-        "1816",
+        "1823",
         "1826",
-        "1833",
+        "1824",
         "1857"
       ],
       "answer": 1,
@@ -83,8 +83,8 @@
       "options": [
         "1885",
         "1903",
-        "1919",
-        "1926"
+        "1901",
+        "1889"
       ],
       "answer": 1,
       "explanation": "The Assam Association was established in 1903 as an important early political organisation.",
@@ -132,10 +132,10 @@
       "difficulty": "hard",
       "question": "The Moamoria rebellion began during the reign of which Ahom ruler?",
       "options": [
-        "Rudra Singha",
+        "Gaurinath Singha",
         "Lakshmi Singha",
-        "Siva Singha",
-        "Gadadhar Singha"
+        "Kamaleswar Singha",
+        "Rajeswar Singha "
       ],
       "answer": 1,
       "explanation": "The rebellion began in 1769 during the reign of Lakshmi Singha.",
@@ -167,7 +167,7 @@
       "question": "The capital of the Ahom kingdom was shifted to Rangpur by:",
       "options": [
         "Rudra Singha",
-        "Sukaphaa",
+        "Shiva Singha",
         "Pratap Singha",
         "Chakradhwaj Singha"
       ],
@@ -185,8 +185,8 @@
       "options": [
         "Barak",
         "Brahmaputra",
-        "Teesta",
-        "Subarnarekha"
+        "Subansiri",
+        "Kopili"
       ],
       "answer": 1,
       "explanation": "The Brahmaputra is the principal river system of the valley and shapes much of Assam.",
@@ -269,9 +269,9 @@
       "question": "Which of these is a tributary of the Brahmaputra in Assam?",
       "options": [
         "Subansiri",
-        "Godavari",
-        "Mahanadi",
-        "Pennar"
+        "Kopili",
+        "Burhi- Dihing",
+        "Manas River"
       ],
       "answer": 0,
       "explanation": "The Subansiri is a major northern tributary of the Brahmaputra.",
@@ -303,9 +303,9 @@
       "question": "Deepor Beel, a Ramsar wetland, is near:",
       "options": [
         "Guwahati",
-        "Jorhat",
-        "Silchar",
-        "Dibrugarh"
+        "Nalbari",
+        "Morigaon",
+        "Goalpara"
       ],
       "answer": 0,
       "explanation": "Deepor Beel is a freshwater wetland on the outskirts of Guwahati.",
@@ -371,9 +371,9 @@
       "question": "Sattriya is a classical dance form associated with:",
       "options": [
         "Srimanta Sankardeva",
-        "Jyoti Prasad Agarwala",
-        "Lakshminath Bezbaroa",
-        "Bhupen Hazarika"
+        "Rukmini Devi Arundale",
+        "Kalamandalam Kalyanikutty Amma",
+        "Birju Maharaj"
       ],
       "answer": 0,
       "explanation": "Sattriya developed in the Vaishnavite monasteries (satras) established in the Sankardeva tradition.",
