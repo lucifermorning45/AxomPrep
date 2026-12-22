@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261222-final">
+  <link rel="stylesheet" href="style.css?v=20261222-stepa">
 </head>
 <body>
 <a class="skip-link" href="#mainContent">Skip to content</a>
@@ -104,7 +104,7 @@
       <div>
         <span class="section-kicker">01 — PRACTICE STUDIO</span>
         <h2>Configure your session.</h2>
-        <p>Choose your mode, difficulty, and subject—or review your bookmarked questions.</p>
+        <p>Choose your mode, difficulty, negative marking, and subject—or review your bookmarked questions.</p>
       </div>
       <div class="section-side-note"><span class="pulse-dot"></span> READY TO LAUNCH</div>
     </div>
@@ -157,6 +157,21 @@
               <option value="ADRE">ADRE — Assam Direct Recruitment (Grade III &amp; IV)</option>
               <option value="ALL">Mixed General Studies (APSC / Assam Police / All)</option>
             </select>
+          </label>
+          <label class="full-field">Keyword / topic search
+            <input id="bankSearchInput" type="search" placeholder="Search e.g. Saraighat, Article 32, Yandabo…">
+          </label>
+          <label>Negative marking (Mock)
+            <select id="negSelect">
+              <option value="0">None (0)</option>
+              <option value="0.25" selected>-0.25 (ADRE / APSC)</option>
+              <option value="0.5">-0.50 (Strict)</option>
+            </select>
+          </label>
+          <label style="display:flex;align-items:flex-end;padding-bottom:6px;">
+            <span style="display:inline-flex;align-items:center;gap:8px;min-height:46px;">
+              <input id="pyqOnlyToggle" type="checkbox"> PYQ-only pool
+            </span>
           </label>
         </div>
 
@@ -301,7 +316,7 @@
 </div>
 
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=20261221-dark1" defer></script>
+<script src="app.js?v=20261222-stepa" defer></script>
 <script type="module" src="auth.js?v=20261216-auth3"></script>
 </body>
 </html>
