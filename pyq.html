@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d31">
+  <meta name="description" content="Explore and practise previous-year questions (PYQs) for ADRE, APSC, Assam Police, and SSC exams on AxomPrep.">
+  <title>PYQ Explorer — AxomPrep</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261221-dark1">
+  <style>
+    body { font-family: 'DM Sans', 'Noto Sans Bengali', -apple-system, sans-serif; }
+    .pyq-hero {
+      background: linear-gradient(120deg, #101d31 0%, #17304d 100%);
+      color: #fff;
+      padding: 50px max(6vw, 24px) 40px;
+    }
+    .pyq-hero-inner { max-width: 1180px; margin: 0 auto; }
+    .pyq-hero h1 { font: 800 clamp(30px, 4vw, 44px)/1.15 Manrope, sans-serif; margin: 10px 0 12px; letter-spacing: -1px; }
+    .pyq-hero p { color: #cbd5e1; max-width: 640px; margin: 0; font-size: 15px; line-height: 1.7; }
+    .pyq-wrap { max-width: 1180px; margin: 0 auto; padding: 36px max(6vw, 24px) 72px; }
+    .pyq-bar {
+      display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+      background: var(--white); border: 1px solid var(--line); border-radius: 16px;
+      padding: 18px 20px; margin-bottom: 24px;
+    }
+    .pyq-filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .pyq-filters select, .pyq-filters input {
+      min-height: 42px; padding: 8px 12px; border: 1.5px solid var(--line);
+      border-radius: 10px; background: var(--white); color: var(--ink); font-size: 14px;
+    }
+    .pyq-summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 24px; }
+    .pyq-stat {
+      background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px;
+    }
+    .pyq-stat strong { display: block; font: 800 26px Manrope, sans-serif; color: var(--navy); }
+    .pyq-stat span { font-size: 13px; color: var(--muted); }
+    .pyq-list { display: grid; gap: 14px; }
+    .pyq-card {
+      background: var(--white); border: 1px solid var(--line); border-radius: 15px; padding: 20px 22px;
+    }
+    .pyq-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+    .pyq-q { font: 700 16px/1.55 Manrope, sans-serif; color: var(--navy); margin: 0 0 12px; }
+    .pyq-opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 12px; }
+    .pyq-opt {
+      padding: 9px 12px; border-radius: 9px; border: 1px solid var(--line); font-size: 13px; color: var(--ink);
+      background: var(--paper);
+    }
+    .pyq-opt.is-ans { background: #edf8f3; border-color: #6ab69d; color: #135c46; font-weight: 700; }
+    .pyq-exp { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 10px; }
+    .pyq-actions-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    body.dark-mode .pyq-bar, body.dark-mode .pyq-stat, body.dark-mode .pyq-card { background: #132033; border-color: #24354d; }
+    body.dark-mode .pyq-filters select, body.dark-mode .pyq-filters input { background: #0f1a2b; border-color: #263954; color: #e2e8f0; }
+    body.dark-mode .pyq-stat strong, body.dark-mode .pyq-q { color: #f8fafc; }
+    body.dark-mode .pyq-opt { background: #0f1a2b; border-color: #24354d; color: #e2e8f0; }
+    body.dark-mode .pyq-opt.is-ans { background: #102a24; border-color: #2d8a6c; color: #a7f3d0; }
+    @media (max-width: 768px) {
+      .pyq-summary { grid-template-columns: 1fr; }
+      .pyq-opts { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<div class="announcement"><span class="announcement-dot"></span> AXOMPREP PYQ HUB <span class="announcement-separator">·</span> FILTER &amp; REVISE PREVIOUS-YEAR QUESTIONS</div>
+
+<header class="topbar">
+  <a class="brand" href="index.html" aria-label="AxomPrep home">
+    <span class="brand-mark">A<span></span></span>
+    <span class="brand-name">Axom<span>Prep</span><small>ASSAM EXAM PREPARATION</small></span>
+  </a>
+  <nav id="mainNav" aria-label="Main navigation">
+    <a href="index.html#practice">Practice Studio</a>
+    <a href="index.html#subjects">Subjects</a>
+    <a href="notes.html">Revision Notes</a>
+    <a href="pyq.html" style="color:var(--gold-dark);">PYQs</a>
+  </nav>
+  <div class="top-actions">
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+    <a class="btn btn-nav" href="index.html#practice">Mock Test →</a>
+  </div>
+  <button class="menu-toggle" id="menuToggle" type="button" aria-controls="mainNav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
+</header>
+
+<section class="pyq-hero">
+  <div class="pyq-hero-inner">
+    <span class="section-kicker light-kicker">PREVIOUS YEAR QUESTION EXPLORER</span>
+    <h1>Drill verified exam patterns.</h1>
+    <p>Browse PYQ-tagged questions across your loaded AxomPrep batches, filter by subject or keyword, and reveal explanations on demand.</p>
+  </div>
+</section>
+
+<main class="pyq-wrap">
+  <section class="pyq-summary" aria-label="PYQ counts">
+    <div class="pyq-stat"><strong id="pyqTotalCount">—</strong><span>Total PYQ-tagged questions</span></div>
+    <div class="pyq-stat"><strong id="pyqFilteredCount">—</strong><span>Matching current filters</span></div>
+    <div class="pyq-stat"><strong id="pyqSubjectCount">—</strong><span>Subjects covered</span></div>
+  </section>
+
+  <section class="pyq-bar" aria-label="PYQ filters">
+    <div class="pyq-filters">
+      <select id="pyqSubjectSelect" aria-label="Filter by subject">
+        <option value="All">All subjects</option>
+      </select>
+      <input id="pyqSearchInput" type="search" placeholder="Search topic, tag, or keyword…" aria-label="Search PYQs">
+    </div>
+    <div class="pyq-actions-row" style="margin-top:0;">
+      <button type="button" class="small-btn" id="toggleAllAnswersBtn">Reveal all answers</button>
+      <a class="btn btn-gold" href="index.html#practice">Open Practice Studio →</a>
+    </div>
+  </section>
+
+  <section id="pyqList" class="pyq-list">
+    <div class="loading-card">Loading PYQ archive…</div>
+  </section>
+</main>
+
+<footer>
+  <a class="brand footer-brand" href="index.html">
+    <span class="brand-mark">A<span></span></span>
+    <span class="brand-name">Axom<span>Prep</span><small>ASSAM EXAM PREPARATION</small></span>
+  </a>
+  <p><a href="notes.html">Revision Notes</a> · <a href="index.html#practice">Practice Studio</a></p>
+  <small>© <span id="year"></span> AxomPrep. Independent educational practice resource.</small>
+</footer>
+
+<script>
+  const BANK_FILES = [
+    './adre-model-100-en.json',
+    './adre-advanced-120-en.json',
+    './assam-pyq-pack-en.json',
+    './assam-history-pack-en.json',
+    './assam-geography-env-pack-en.json',
+    './assam-culture-lit-econ-pack-en.json',
+    './indian-history-polity-pack-en.json',
+    './indian-geography-science-pack-en.json',
+    './assam-history-deep-dive-pack-en.json',
+    './modern-assam-polity-pack-en.json',
+    './indian-history-deep-dive-pack-en.json',
+    './assam-mega-pack-en.json',
+    './reasoning-english-quant-pack-en.json',
+    './assam-polity-history-high-yield-pack-en.json',
+    './assam-ne-gs-high-yield-pack-en.json',
+    './assam-adre-final-mix-pack-en.json',
+    './national-gs-english-power-pack-en.json'
+  ];
+
+  let allPyqs = [];
+  let revealAll = false;
+  const revealedIds = new Set();
+
+  const esc = (v) => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  function applyTheme(dark) {
+    document.body.classList.toggle('dark-mode', dark);
+    const btn = document.getElementById('themeToggle');
+    if (btn) btn.textContent = dark ? '☀️' : '🌙';
+  }
+  applyTheme(localStorage.getItem('ax
