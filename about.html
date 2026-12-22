@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d31">
+  <meta name="description" content="About AxomPrep — an independent, free educational practice platform built for Assam competitive exam aspirants.">
+  <title>About — AxomPrep</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261221-dark1">
+  <style>
+    .info-hero { background: linear-gradient(120deg, #101d31 0%, #17304d 100%); color: #fff; padding: 50px max(6vw, 24px) 40px; }
+    .info-hero-inner, .info-wrap { max-width: 920px; margin: 0 auto; }
+    .info-hero h1 { font: 800 clamp(28px, 4vw, 42px)/1.15 Manrope, sans-serif; margin: 10px 0 12px; letter-spacing: -1px; }
+    .info-hero p { color: #cbd5e1; margin: 0; font-size: 15px; line-height: 1.7; }
+    .info-wrap { padding: 36px max(6vw, 24px) 72px; display: grid; gap: 18px; }
+    .info-card { background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 24px 26px; }
+    .info-card h2 { font: 800 19px Manrope, sans-serif; color: var(--navy); margin: 0 0 8px; }
+    .info-card p { color: var(--ink); font-size: 15px; line-height: 1.7; margin: 0; }
+    body.dark-mode .info-card { background: #132033; border-color: #24354d; }
+    body.dark-mode .info-card h2 { color: #f8fafc; }
+    body.dark-mode .info-card p { color: #cbd5e1; }
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">A<span></span></span><span class="brand-name">Axom<span>Prep</span><small>ASSAM EXAM PREPARATION</small></span></a>
+  <nav id="mainNav" aria-label="Main navigation">
+    <a href="index.html#practice">Practice Studio</a>
+    <a href="notes.html">Revision Notes</a>
+    <a href="pyq.html">PYQs</a>
+    <a href="about.html" style="color:var(--gold-dark);">About</a>
+  </nav>
+  <div class="top-actions">
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">🌙</button>
+    <a class="btn btn-nav" href="index.html#practice">Start Practice →</a>
+  </div>
+  <button class="menu-toggle" id="menuToggle" type="button" aria-controls="mainNav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
+</header>
+
+<section class="info-hero">
+  <div class="info-hero-inner">
+    <span class="section-kicker light-kicker">ABOUT AXOMPREP</span>
+    <h1>Built for focused Assam exam preparation.</h1>
+    <p>A fast, clutter-free, free practice hub designed for ADRE, APSC, Assam Police, and related state competitive exams.</p>
+  </div>
+</section>
+
+<main class="info-wrap">
+  <article class="info-card">
+    <h2>Our Goal</h2>
+    <p>Preparing for Assam competitive exams shouldn't require wading through noisy ads, broken PDFs, or recycled trivia. AxomPrep organizes high-yield questions, crisp explanations, and quick revision tables into one clean workspace that works smoothly on phones and desktops.</p>
+  </article>
+  <article class="info-card">
+    <h2>Independent Resource Notice</h2>
+    <p>AxomPrep is an independent educational practice platform. It is not affiliated with, endorsed by, or officially connected to SLRC Assam, APSC, Assam Police, or any government body. Always verify the latest syllabus, dates, and exam pattern from official recruitment notifications.</p>
+  </article>
+</main>
+
+<footer>
+  <a class="brand footer-brand" href="index.html"><span class="brand-mark">A<span></span></span><span class="brand-name">Axom<span>Prep</span><small>ASSAM EXAM PREPARATION</small></span></a>
+  <p><a href="how-it-works.html">How It Works</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+  <small>© <span id="year"></span> AxomPrep.</small>
+</footer>
+
+<script>
+  const k = 'axomprep_theme_v1';
+  const setT = (d) => { document.body.classList.toggle('dark-mode', d); const b = document.getElementById('themeToggle'); if (b) b.textContent = d ? '☀️' : '🌙'; };
+  setT(localStorage.getItem(k) === 'dark');
+  document.getElementById('themeToggle')?.addEventListener('click', () => { const n = !document.body.classList.contains('dark-mode'); setT(n); try { localStorage.setItem(k, n ? 'dark' : 'light'); } catch {} });
+  document.getElementById('menuToggle')?.addEventListener('click', (e) => { const o = document.getElementById('mainNav').classList.toggle('is-open'); e.currentTarget.setAttribute('aria-expanded', String(o)); });
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
