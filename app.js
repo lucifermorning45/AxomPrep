@@ -335,6 +335,116 @@ function saveProgress(score, total, attempted) {
   syncAttemptToCloud(score, total);
 }
 
+function todayKey() {
+  const now = new Date();
+  const y = now.getFullYear();
+  const m = String(now.getMonth() + 1).padStart(2, '0');
+  const d = String(now.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+function seededShuffle(array, seedStr) {
+  let seed = 0;
+  for (let i = 0; i < seedStr.length; i++) {
+    seed = (seed * 31 + seedStr.charCodeAt(i)) >>> 0;
+  }
+  const a = [...array];
+  for (let i = a.length - 1; i > 0; i--) {
+    seed = (seed * 1664525 + 1013904223) >>> 0;
+    const j = seed % (i + 1);
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function getStreak() {
+  try {
+    return JSON.parse(localStorage.getItem(STORAGE_STREAK)) || { count: 0, lastDate: '' };
+  } catch {
+    return { count: 0, lastDate: '' };
+  }
+}
+
+function updateStreakOnSession() {
+  const today = todayKey();
+  const cur = getStreak();
+  if (cur.lastDate === today) return;
+
+  const yesterday = new Date();
+  yesterday.setDate(yesterday.getDate() - 1);
+  const yKey = `${yesterday.getFullYear()}-${String(yesterday.getMonth() + 1).padStart(2, '0')}-${String(yesterday.getDate()).padStart(2, '0')}`;
+
+  const nextCount = cur.lastDate === yKey ? cur.count + 1 : 1;
+  const next = { count: nextCount, lastDate: today };
+  try { localStorage.setItem(STORAGE_STREAK, JSON.stringify(next)); } catch {}
+  renderStreakAndDaily();
+}
+
+function getHistory() {
+  try {
+    return JSON.parse(localStorage.getItem(STORAGE_HISTORY)) || [];
+  } catch {
+    return [];
+  }
+}
+
+function recordSessionHistory(title, score, total, pct) {
+  const list = getHistory();
+  list.unshift({
+    title: title || 'ADRE Practice',
+    score,
+    total,
+    pct,
+    date: todayKey()
+  });
+  try { localStorage.setItem(STORAGE_HISTORY, JSON.stringify(list.slice(0, 5))); } catch {}
+  renderHistory();
+}
+
+function isDailyCompleted() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_DAILY) || '{}');
+    return saved.date === todayKey() && Boolean(saved.done);
+  } catch {
+    return false;
+  }
+}
+
+function markDailyCompleted() {
+  try {
+    localStorage.setItem(STORAGE_DAILY, JSON.stringify({ date: todayKey(), done: true }));
+  } catch {}
+  renderStreakAndDaily();
+}
+
+function renderStreakAndDaily() {
+  const streak = getStreak();
+  const badge = $('#streakBadge');
+  if (badge) badge.textContent = `${streak.count}d streak`;
+
+  const done = isDailyCompleted();
+  const status = $('#dailyChallengeStatus');
+  const btn = $('#dailyChallengeBtn');
+  if (status) status.textContent = done ? 'Completed for today' : '10 mixed questions · same set today';
+  if (btn) btn.textContent = done ? 'Replay' : 'Start Daily';
+}
+
+function renderHistory() {
+  const box = $('#recentHistoryList');
+  if (!box) return;
+  const list = getHistory();
+  if (!list.length) {
+    box.innerHTML = '<span style="color:#9eb2c4">No sessions recorded yet.</span>';
+    return;
+  }
+  box.innerHTML = list.map(item => `
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 10px;border-radius:8px;background:rgba(255,255,255,0.07)">
+      <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${safe(item.title)}</span>
+      <strong style="color:#f4cb6b;flex-shrink:0">${item.score}/${item.total} (${item.pct}%)</strong>
+    </div>
+  `).join('');
+}
+
 async function renderProgress() {
   const local = progress();
   let display = { ...local };
