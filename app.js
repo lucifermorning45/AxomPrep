@@ -213,7 +213,7 @@ function normalizeQuestion(q, source, i) {
 async function loadBank() {
   const results = await Promise.allSettled(
     BANK_FILES.map(async (entry) => {
-      const response = await fetch(entry.url, { cache: 'no-store' });
+      const response = await fetch(entry.url);
       if (!response.ok) throw new Error(`${entry.url} returned ${response.status}`);
       const data = await response.json();
       if (!Array.isArray(data.questions)) throw new Error(`${entry.url} has no questions array`);
@@ -380,11 +380,20 @@ function selectedPool() {
   const subject = $('#subjectSelect').value;
   const difficulty = $('#difficultySelect').value;
   const exam = $('#examSelect').value;
-  return bank.filter(q =>
-    (exam === 'ALL' || q.exam.toLowerCase() === 'adre') &&
-    (subject === 'All' || q.subject === subject) &&
-    (difficulty === 'all' || q.difficulty === difficulty)
-  );
+  const pyqOnly = Boolean($('#pyqOnlyToggle')?.checked);
+  const term = ($('#bankSearchInput')?.value || '').trim().toLowerCase();
+
+  return bank.filter(q => {
+    if (exam !== 'ALL' && q.exam.toLowerCase() !== 'adre') return false;
+    if (subject !== 'All' && q.subject !== subject) return false;
+    if (difficulty !== 'all' && q.difficulty !== difficulty) return false;
+    if (pyqOnly && q.priority !== 'pyq') return false;
+    if (term) {
+      const hay = `${q.question} ${q.topic} ${q.subject} ${q.examTag}`.toLowerCase();
+      if (!hay.includes(term)) return false;
+    }
+    return true;
+  });
 }
 
 function updateAvailability() {
@@ -537,7 +546,7 @@ function start() {
     return;
   }
   const chosen = pickFreshQuestions(pool, Math.min(setSize, pool.length), 'these filters');
-  launchSession(chosen, `${$('#examSelect').selectedOptions[0].textContent} · ${mode === 'mock' ? 'Mock Test' : 'Practice'}`, mode);
+  launchSession(chosen, 'ADRE Practice', mode);
 }
 
 function navGrid() {
@@ -582,7 +591,7 @@ function renderQuestion() {
   $('#quizContent').innerHTML = `
     <div class="quiz-head">
       <div>
-        <h2 id="quizTitle">${safe(session._customTitle || 'Practice Session')}</h2>
+        <h2 id="quizTitle">${safe(session._customTitle || 'ADRE Practice')}</h2>
         <p>${mode === 'mock' ? 'Answers & explanations unlock after submission' : 'Instant answer feedback enabled'} · ${session.length} questions</p>
       </div>
       <button type="button" class="quiz-close" id="closeQuiz">Close ×</button>
@@ -611,11 +620,11 @@ function renderQuestion() {
         <div class="quiz-options">${optionHtml}</div>
         ${showFeedback ? `<div class="explanation"><b>${answers[index] === q.answer ? '✓ Correct!' : '✗ Incorrect.'}</b> Answer: <b>${String.fromCharCode(65 + q.answer)}. ${safe(q.options[q.answer])}</b><br>${safe(q.explanation)}</div>` : ''}
         <div class="quiz-nav">
-          <button type="button" class="btn" id="prevBtn" ${index === 0 ? 'disabled' : ''} style="background:#e9eef2;color:#344a60">← Prev</button>
+          <button type="button" class="btn" id="prevBtn" ${index === 0 ? 'disabled' : ''} style="background:transparent;color:#344a60;border:1.5px solid #cfd9e3">← Prev</button>
           <span style="font-size:12px;color:#657687;font-weight:700">${Object.keys(answers).length} / ${session.length} answered</span>
           ${index === session.length - 1
-            ? '<button type="button" class="btn btn-primary" id="submitBtn">Submit session ✓</button>'
-            : '<button type="button" class="btn btn-primary" id="nextBtn">Next →</button>'}
+            ? '<button type="button" class="btn btn-gold" id="submitBtn">Submit session ✓</button>'
+            : '<button type="button" class="btn btn-gold" id="nextBtn">Next →</button>'}
         </div>
       </div>
       ${navGrid()}
@@ -650,9 +659,31 @@ function finish(auto = false) {
 
   completed = true;
   clearInterval(timer);
-  const score = session.reduce((n, q, i) => n + (answers[i] === q.answer ? 1 : 0), 0);
+  const correctCount = session.reduce((n, q, i) => n + (answers[i] === q.answer ? 1 : 0), 0);
   const attempted = Object.keys(answers).length;
-  saveProgress(score, session.length, attempted);
+  const wrongCount = Math.max(0, attempted - correctCount);
+  const penaltyRate = mode === 'mock' ? Number($('#negSelect')?.value || 0) : 0;
+  const penalty = +(wrongCount * penaltyRate).toFixed(2);
+  const netScore = Math.max(0, +(correctCount - penalty).toFixed(2));
+  const pct = Math.round((correctCount / session.length) * 100);
+  const wrongQuestions = session.filter((q, i) => answers[i] !== q.answer);
+
+  saveProgress(correctCount, session.length, attempted);
+
+  const subjMap = {};
+  session.forEach((q, i) => {
+    if (!subjMap[q.subject]) subjMap[q.subject] = { total: 0, right: 0 };
+    subjMap[q.subject].total += 1;
+    if (answers[i] === q.answer) subjMap[q.subject].right += 1;
+  });
+  const subjBreakdownHtml = Object.entries(subjMap).map(([subj, st]) => {
+    const sPct = Math.round((st.right / st.total) * 100);
+    return `<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 12px;border-radius:9px;border:1px solid var(--line);background:var(--white);font-size:13px"><b>${safe(subj)}</b><span>${st.right}/${st.total} (${sPct}%)</span></div>`;
+  }).join('');
+
+  const radius = 34;
+  const circ = +(2 * Math.PI * radius).toFixed(2);
+  const offset = +(circ * (1 - pct / 100)).toFixed(2);
 
   const review = session.map((q, i) => {
     const correct = answers[i] === q.answer;
@@ -677,14 +708,23 @@ function finish(auto = false) {
       <button type="button" class="quiz-close" id="closeResults">Close ×</button>
     </div>
     <div class="result-score">
-      <strong>${score} / ${session.length}</strong>
-      <span>${Math.round(score / session.length * 100)}% accuracy · ${attempted} attempted · ${session.length - attempted} unanswered</span>
+      <svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true" style="flex-shrink:0">
+        <circle cx="42" cy="42" r="${radius}" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="7"></circle>
+        <circle cx="42" cy="42" r="${radius}" fill="none" stroke="#f4c451" stroke-width="7" stroke-linecap="round" stroke-dasharray="${circ}" stroke-dashoffset="${offset}" transform="rotate(-90 42 42)"></circle>
+        <text x="42" y="47" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">${pct}%</text>
+      </svg>
+      <div>
+        <strong>${mode === 'mock' && penaltyRate > 0 ? `${netScore} / ${session.length}` : `${correctCount} / ${session.length}`}</strong>
+        <span>${pct}% accuracy · ${correctCount} right · ${wrongCount} wrong · ${unanswered} blank${mode === 'mock' && penaltyRate > 0 ? ` · -${penalty} penalty` : ''}</span>
+      </div>
     </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-bottom:16px">${subjBreakdownHtml}</div>
     <div class="result-list">${review}</div>
     <div class="quiz-tools" style="margin-top:18px">
-      <button type="button" class="btn btn-primary" id="againBtn">New session →</button>
+      ${wrongQuestions.length ? `<button type="button" class="btn btn-mistakes" id="retryWrongBtn">↺ Retry wrong (${wrongQuestions.length})</button>` : ''}
+      <button type="button" class="btn btn-gold" id="againBtn">New session →</button>
       <button type="button" class="btn btn-share" id="shareScoreBtn">↗ Share Score</button>
-      <button type="button" class="btn" id="doneBtn" style="background:#e9eef2;color:#344a60">Done</button>
+      <button type="button" class="btn" id="doneBtn" style="background:transparent;color:#344a60;border:1.5px solid #cfd9e3">Done</button>
     </div>
   `;
 
@@ -698,13 +738,18 @@ function finish(auto = false) {
     };
   });
 
+  $('#retryWrongBtn')?.addEventListener('click', () => {
+    launchSession(shuffle(wrongQuestions), 'Retry Wrong Answers', 'practice');
+  });
   $('#closeResults').onclick = () => closeQuiz();
   $('#doneBtn').onclick = () => closeQuiz();
   $('#againBtn').onclick = () => { closeQuiz(); start(); };
   $('#shareScoreBtn').onclick = () => {
-    const pct = Math.round((score / session.length) * 100);
     const title = session._customTitle || 'AxomPrep Quiz';
-    const text = `I scored ${score}/${session.length} (${pct}%) on ${title} on AxomPrep! Can you beat my score?\nhttps://lucifermorning45.github.io/AxomPrep/`;
+    const scoreLine = mode === 'mock' && penaltyRate > 0
+      ? `Net ${netScore}/${session.length} (${correctCount} right, -${penalty} penalty)`
+      : `${correctCount}/${session.length} (${pct}%)`;
+    const text = `I scored ${scoreLine} on ${title} on AxomPrep!\nhttps://lucifermorning45.github.io/AxomPrep/`;
     if (navigator.share) {
       navigator.share({ title: 'AxomPrep Score', text }).catch(() => {});
     } else if (navigator.clipboard?.writeText) {
@@ -765,6 +810,11 @@ $$('#subjectTabs .tab-btn').forEach(btn => {
 $('#examSelect').addEventListener('change', updateAvailability);
 $('#difficultySelect').addEventListener('change', updateAvailability);
 $('#subjectSelect').addEventListener('change', updateAvailability);
+$('#bankSearchInput')?.addEventListener('input', updateAvailability);
+$('#pyqOnlyToggle')?.addEventListener('change', updateAvailability);
+$('#negSelect')?.addEventListener('change', () => {
+  if (mode === 'mock') updateAvailability();
+});
 $('#startBtn').addEventListener('click', start);
 
 $('#quickSprintBtn')?.addEventListener('click', () => {
