@@ -147,6 +147,8 @@
       "answer": 0,
       "explanation": "Baisagu is the spring New Year festival celebrated by the Bodo community."
     },
+
+    
     {
       "id": "ac-012",
       "exam": "ADRE",
@@ -502,14 +504,15 @@
       "id": "ac-039",
       "exam": "ADRE",
       "subject": "Assam Culture",
-      "topic": "Great Personalities",
-      "difficulty": "easy",
-      "priority": "pyq",
-      "examTag": "SLRC / ADRE 2022",
-      "question": "Who was the first person from Assam to clear the Indian Civil Service (ICS) examination?",
-      "options": ["Anundoram Borooah", "Hemchandra Barua", "Jamchonga Nampui", "Gopinath Bordoloi"],
+      "topic": "Traditional Assamese Jewellery",
+      "difficulty": "Easy",
+      "priority": "standard",
+      "examTag": "SLRC / ADRE 2027",
+      "question": " Which of the following ornament is worn on ear?",
+      "options": ["Keru", "Joonbiri", "Dholbiri", "Doogdoogi"],
       "answer": 0,
-      "explanation": "Anundoram Borooah became the first Assamese (and fifth Indian) to pass the ICS examination in 1872."
+      "explanation": • Keru: Traditional earrings (often crescent- or moon-shaped, decorated with enamel or gemstones).• Jon biri: Necklace / pendant motif (named after the crescent moon, though matching sets sometimes exist). • Dholbiri: Necklace with a drum-shaped pendant inspired by the Bihu dhol.
+• Doogdooogi (Dugdugi): Neck locket or pendant (traditionally heart-shaped and worn on a chain or necklace)
     },
     {
       "id": "ac-040",
