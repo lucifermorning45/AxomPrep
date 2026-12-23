@@ -632,6 +632,7 @@ function launchSession(questionList, titleText, sessionMode) {
   answers = {};
   flagged = new Set();
   completed = false;
+  isDailySession = false;
   mode = sessionMode;
   seconds = mode === 'mock' ? session.length * 60 : 0;
 
@@ -771,6 +772,7 @@ function finish(auto = false) {
   const unanswered = session.length - Object.keys(answers).length;
   if (!auto && unanswered > 0 && !confirm(`You have ${unanswered} unanswered question(s). Submit anyway?`)) return;
 
+  const wasDaily = isDailySession;
   completed = true;
   clearInterval(timer);
   const correctCount = session.reduce((n, q, i) => n + (answers[i] === q.answer ? 1 : 0), 0);
@@ -783,6 +785,12 @@ function finish(auto = false) {
   const wrongQuestions = session.filter((q, i) => answers[i] !== q.answer);
 
   saveProgress(correctCount, session.length, attempted);
+  updateStreakOnSession();
+  recordSessionHistory(session._customTitle, correctCount, session.length, pct);
+  if (wasDaily) {
+    markDailyCompleted();
+    isDailySession = false;
+  }
 
   const subjMap = {};
   session.forEach((q, i) => {
@@ -887,6 +895,8 @@ async function init() {
     initHeroMiniQuiz();
     updateSavedUI();
     updateMistakesUI();
+    renderStreakAndDaily();
+    renderHistory();
     await renderProgress();
     updateAvailability();
   } catch (e) {
@@ -931,6 +941,13 @@ $('#negSelect')?.addEventListener('change', () => {
 });
 $('#startBtn').addEventListener('click', start);
 
+$('#dailyChallengeBtn')?.addEventListener('click', () => {
+  if (!bank.length) return;
+  const pool = seededShuffle(bank, `axomprep-daily-${todayKey()}`).slice(0, Math.min(10, bank.length));
+  launchSession(pool, `Daily Challenge · ${todayKey()}`, 'practice');
+  isDailySession = true;
+});
+
 $('#quickSprintBtn')?.addEventListener('click', () => {
   if (!bank.length) return;
   launchSession(pickFreshQuestions(bank, Math.min(10, bank.length), 'the question bank'), 'Quick 10-Question Sprint', 'practice');
@@ -974,8 +991,13 @@ $('#resetProgress').addEventListener('click', () => {
     localStorage.removeItem(STORAGE_SUBJECT_STATS);
     localStorage.removeItem(STORAGE_ATTEMPTED);
     localStorage.removeItem(STORAGE_MISTAKES);
+    localStorage.removeItem(STORAGE_STREAK);
+    localStorage.removeItem(STORAGE_HISTORY);
+    localStorage.removeItem(STORAGE_DAILY);
     renderSubjects();
     updateMistakesUI();
+    renderStreakAndDaily();
+    renderHistory();
     renderProgress();
     updateAvailability();
     toast('Practice statistics reset.');
