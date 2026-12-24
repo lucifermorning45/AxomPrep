@@ -218,7 +218,7 @@ function normalizeQuestion(q, source, i) {
 async function loadBank() {
   const results = await Promise.allSettled(
     BANK_FILES.map(async (entry) => {
-      const response = await fetch(entry.url);
+      const response = await fetch(entry.url, { cache: 'no-store' });
       if (!response.ok) throw new Error(`${entry.url} returned ${response.status}`);
       const data = await response.json();
       if (!Array.isArray(data.questions)) throw new Error(`${entry.url} has no questions array`);
@@ -228,13 +228,10 @@ async function loadBank() {
 
   const loaded = results.filter(x => x.status === 'fulfilled').flatMap(x => x.value);
   const seenIds = new Set();
-  const seenPrompts = new Set();
 
   bank = loaded.filter(q => {
-    const normPrompt = q.question.toLowerCase().replace(/[^a-z0-9]/g, '');
-    if (seenIds.has(q.id) || seenPrompts.has(normPrompt)) return false;
+    if (seenIds.has(q.id)) return false;
     seenIds.add(q.id);
-    seenPrompts.add(normPrompt);
     return true;
   });
 
