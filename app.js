@@ -3,7 +3,6 @@ const BANK_FILES = [
   { url: './adre-model-100-en.json', prefix: 'starter' },
   { url: './adre-advanced-120-en.json', prefix: 'advanced' },
   { url: './assam-pyq-pack-en.json', prefix: 'pyq' },
-  { url: './assam-history-pack-en.json', prefix: 'history' },
   { url: './assam-geography-env-pack-en.json', prefix: 'geo' },
   { url: './assam-culture-lit-econ-pack-en.json', prefix: 'culture' },
   { url: './indian-history-polity-pack-en.json', prefix: 'ihp' },
