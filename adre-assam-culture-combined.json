@@ -3137,4 +3137,999 @@
       "question": "The Assam Valley Literary Award is instituted by the:",
       "options": [
         "Jnanpith Trust",
-        "Sahitya Akade
+        "Sahitya Akademi",
+        "Asom Sahitya Sabha",
+        "Williamson Magor Education Trust"
+      ],
+      "answer": 3,
+      "explanation": "It has been given since 1990.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-198",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Institutions and Honours",
+      "difficulty": "medium",
+      "question": "The Jyoti Chitraban film studio is located in:",
+      "options": [
+        "Jorhat",
+        "Tezpur",
+        "Dibrugarh",
+        "Guwahati"
+      ],
+      "answer": 3,
+      "explanation": "It is named in honour of Jyoti Prasad Agarwala.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-199",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Institutions and Honours",
+      "difficulty": "hard",
+      "question": "The historic Baan Theatre stage is in:",
+      "options": [
+        "Goalpara",
+        "Jorhat",
+        "Dibrugarh",
+        "Tezpur"
+      ],
+      "answer": 3,
+      "explanation": "It is one of Assam's oldest theatre institutions.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-200",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Institutions and Honours",
+      "difficulty": "hard",
+      "question": "The highest literary-cultural state honour 'Assam Ratna' was first conferred in 2009 on:",
+      "options": [
+        "Nilmani Phookan",
+        "Bhupen Hazarika",
+        "Kanak Sen Deka",
+        "Mamoni Raisom Goswami"
+      ],
+      "answer": 1,
+      "explanation": "Bhupen Hazarika was its first recipient.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-201b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Language and Script",
+      "difficulty": "medium",
+      "question": "Under which Schedule of the Constitution is Assamese listed?",
+      "options": [
+        "Seventh",
+        "Fifth",
+        "Eighth",
+        "Sixth"
+      ],
+      "answer": 2,
+      "explanation": "Assamese is one of the 22 scheduled languages listed in the Eighth Schedule of the Constitution of India.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-203b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Language and Script",
+      "difficulty": "medium",
+      "question": "Which script is used to write Assamese?",
+      "options": [
+        "Eastern Nagari",
+        "Roman",
+        "Tirhuta",
+        "Devanagari"
+      ],
+      "answer": 0,
+      "explanation": "The modern Assamese script (Eastern Nagari / Kamarupi script) is used to write Assamese.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-205b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Language and Script",
+      "difficulty": "hard",
+      "question": "Bodo was added to the Eighth Schedule by which amendment?",
+      "options": [
+        "100th",
+        "92nd",
+        "86th",
+        "71st"
+      ],
+      "answer": 1,
+      "explanation": "The 92nd Constitutional Amendment Act (2003) added Bodo, Dogri, Maithili, and Santhali to the Eighth Schedule.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-206b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Language and Script",
+      "difficulty": "hard",
+      "question": "The additional official language of the Barak Valley districts is:",
+      "options": [
+        "Hindi",
+        "Manipuri",
+        "Sylheti Nagri",
+        "Bengali"
+      ],
+      "answer": 3,
+      "explanation": "Under the 1961 amendment to the Assam Official Language Act, Bengali is used for official purposes in the Barak Valley.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-207b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Language and Script",
+      "difficulty": "medium",
+      "question": "The Assam Official Language Act was passed in:",
+      "options": [
+        "1956",
+        "1971",
+        "1960",
+        "1963"
+      ],
+      "answer": 2,
+      "explanation": "The Assam Official Language Act was enacted in 1960 establishing Assamese as the state official language.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-210b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Language and Script",
+      "difficulty": "hard",
+      "question": "The Khamyang and Phake languages belong to the:",
+      "options": [
+        "Tani group",
+        "Tai group",
+        "Bodo-Garo group",
+        "Kuki-Chin group"
+      ],
+      "answer": 1,
+      "explanation": "Khamyang and Tai Phake belong to the Tai-Kadai (Kra-Dai) language family.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-211b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Language and Script",
+      "difficulty": "hard",
+      "question": "The Mising language belongs to which branch?",
+      "options": [
+        "Tai",
+        "Kuki-Chin",
+        "Bodo-Garo",
+        "Tani"
+      ],
+      "answer": 3,
+      "explanation": "Mising belongs to the Tani branch of Tibeto-Burman languages.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-213b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Language and Script",
+      "difficulty": "hard",
+      "question": "Which missionary published 'Grammatical Notices of the Asamese Language' in 1848?",
+      "options": [
+        "Miles Bronson",
+        "William Carey",
+        "Oliver Cutter",
+        "Nathan Brown"
+      ],
+      "answer": 3,
+      "explanation": "Nathan Brown published 'Grammatical Notices of the Asamese Language' in 1848.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-218b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Religion and Philosophy",
+      "difficulty": "medium",
+      "question": "The head of a Sattra is called the:",
+      "options": [
+        "Sutradhar",
+        "Burhagohain",
+        "Sattradhikar",
+        "Gaonburha"
+      ],
+      "answer": 2,
+      "explanation": "The Sattradhikar is the spiritual and administrative head of a Sattra.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-219b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Religion and Philosophy",
+      "difficulty": "hard",
+      "question": "The celibate monks living in a Sattra are known as:",
+      "options": [
+        "Udasin bhakats",
+        "Medhis",
+        "Gayans",
+        "Grihasthi bhakats"
+      ],
+      "answer": 0,
+      "explanation": "Udasin (or Kewalia) bhakats are celibate monks residing inside a Sattra.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-221b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Religion and Philosophy",
+      "difficulty": "medium",
+      "question": "Which Sattra was founded by Damodardev and is in Cooch Behar?",
+      "options": [
+        "Baikunthapur",
+        "Barpeta",
+        "Kamalabari",
+        "Auniati"
+      ],
+      "answer": 0,
+      "explanation": "Damodardev established Vaishnavite centres associated with Koch Behar/Baikunthapur.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-223b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Religion and Philosophy",
+      "difficulty": "hard",
+      "question": "The Mahapurushiya, Brahma, Purusha, Nika and Kala are forms of:",
+      "options": [
+        "Mudra",
+        "Borgeet",
+        "Sanghati",
+        "Bhaona"
+      ],
+      "answer": 2,
+      "explanation": "Sanghatis (Samhatis) are the orders/sects of the Assamese Neo-Vaishnavite movement.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-224b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Religion and Philosophy",
+      "difficulty": "hard",
+      "question": "Aniruddhadev is associated with which Sanghati?",
+      "options": [
+        "Nika Sanghati",
+        "Kala Sanghati",
+        "Purusha Sanghati",
+        "Brahma Sanghati"
+      ],
+      "answer": 1,
+      "explanation": "Aniruddhadev founded the Mayamara Sattra under the Kala Sanghati.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-231b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Religion and Philosophy",
+      "difficulty": "medium",
+      "question": "The traditional Tai Ahom priests include the:",
+      "options": [
+        "Medhi and Pathak",
+        "Oja and Daina",
+        "Roja and Hudoi",
+        "Deodhai and Bailung"
+      ],
+      "answer": 3,
+      "explanation": "Deodhai, Bailung, and Mohan priests conduct traditional Tai Ahom rituals.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-232b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Religion and Philosophy",
+      "difficulty": "hard",
+      "question": "The Ahom creator deity is:",
+      "options": [
+        "Hemphu",
+        "Kechaikhati",
+        "Bathou Borai",
+        "Pha Tu Ching"
+      ],
+      "answer": 3,
+      "explanation": "Pha Tu Ching (Lengdon/Pha-Tu-Ching) is a supreme deity in Tai Ahom cosmology.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-234b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Religion and Philosophy",
+      "difficulty": "hard",
+      "question": "Hemphu is a principal deity of the:",
+      "options": [
+        "Karbi",
+        "Rabha",
+        "Tiwa",
+        "Dimasa"
+      ],
+      "answer": 0,
+      "explanation": "Hemphu is a major household deity in Karbi traditional belief.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-236b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Religion and Philosophy",
+      "difficulty": "hard",
+      "question": "Sukreswar Temple in Guwahati is dedicated to:",
+      "options": [
+        "Ganesha",
+        "Shiva",
+        "Surya",
+        "Vishnu"
+      ],
+      "answer": 1,
+      "explanation": "Sukreswar Temple on Itakhuli hill beside the Brahmaputra is dedicated to Lord Shiva.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-237b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Religion and Philosophy",
+      "difficulty": "medium",
+      "question": "Ugratara Temple is located in:",
+      "options": [
+        "Guwahati",
+        "Sivasagar",
+        "Tezpur",
+        "Nagaon"
+      ],
+      "answer": 0,
+      "explanation": "Ugratara Temple is a Shakti shrine in Uzan Bazar, Guwahati.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-246b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Tribes and Communities",
+      "difficulty": "medium",
+      "question": "The Sixth Schedule hill district formerly called North Cachar Hills is:",
+      "options": [
+        "Karbi Anglong",
+        "Hojai",
+        "Cachar",
+        "Dima Hasao"
+      ],
+      "answer": 3,
+      "explanation": "North Cachar Hills was renamed Dima Hasao in 2010.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-248b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Tribes and Communities",
+      "difficulty": "hard",
+      "question": "Under the 2020 Bodo Accord, the BTAD was renamed:",
+      "options": [
+        "Bodoland Autonomous State",
+        "Bodoland Territorial Region",
+        "Bodo Hill District",
+        "Bodo Kachari Region"
+      ],
+      "answer": 1,
+      "explanation": "The 2020 Bodo Peace Accord renamed BTAD to Bodoland Territorial Region (BTR).",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-262b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Tribes and Communities",
+      "difficulty": "hard",
+      "question": "The Sonowal Kacharis are traditionally associated in name with:",
+      "options": [
+        "Elephant catching",
+        "Salt making",
+        "Gold washing",
+        "Silk weaving"
+      ],
+      "answer": 2,
+      "explanation": "Sonowal derives from collecting gold dust ('son') from river sands.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-263b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Tribes and Communities",
+      "difficulty": "hard",
+      "question": "Hudum Puja, performed by women to invoke rain, is linked with the:",
+      "options": [
+        "Karbi",
+        "Koch Rajbongshi",
+        "Tai Phake",
+        "Dimasa"
+      ],
+      "answer": 1,
+      "explanation": "Hudum Puja is a traditional rain-invoking ritual in Goalpara/Koch Rajbongshi areas.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-267b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Festivals and Melas",
+      "difficulty": "medium",
+      "question": "The community feast on the eve of Magh Bihu is called:",
+      "options": [
+        "Jolpan",
+        "Husori",
+        "Meji",
+        "Uruka"
+      ],
+      "answer": 3,
+      "explanation": "Uruka is the night of feasting before Magh (Bhogali) Bihu.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-269b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Festivals and Melas",
+      "difficulty": "medium",
+      "question": "The lamp lit on a tall bamboo pole during Kati Bihu is:",
+      "options": [
+        "Saki Bati",
+        "Akash Banti",
+        "Deo Saki",
+        "Meji"
+      ],
+      "answer": 1,
+      "explanation": "Akash Banti (sky lamp) is hoisted on Kati Bihu evening.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-270b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Festivals and Melas",
+      "difficulty": "hard",
+      "question": "Ashokastami Mela is associated with:",
+      "options": [
+        "Ashwaklanta and Umananda",
+        "Maibang",
+        "Charaideo",
+        "Jonbeel"
+      ],
+      "answer": 0,
+      "explanation": "Ashokastami Mela is held at Ashwaklanta and Umananda in North Guwahati.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-279b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Folk Theatre, Dance and Music",
+      "difficulty": "hard",
+      "question": "The pipe instrument 'Kali' is mainly associated with:",
+      "options": [
+        "Karbi rituals only",
+        "Kamrup and western Assam music",
+        "Barak boat songs",
+        "Tai monasteries"
+      ],
+      "answer": 1,
+      "explanation": "Kali is a traditional wind instrument used in Kamrupi/western Assam folk music.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-286b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Folk Theatre, Dance and Music",
+      "difficulty": "hard",
+      "question": "Sattriya's two broad styles include Paurashik and:",
+      "options": [
+        "Raas only",
+        "Stri (feminine)",
+        "Tandav Utsav",
+        "Loka"
+      ],
+      "answer": 1,
+      "explanation": "Sattriya distinguishes between Paurashik (masculine) and Stri (feminine) nritya.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-291b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Books and Authors",
+      "difficulty": "hard",
+      "question": "'Kanakhowa' is a popular devotional poem by:",
+      "options": [
+        "Sridhar Kandali",
+        "Ananta Kandali",
+        "Harihar Vipra",
+        "Madhav Kandali"
+      ],
+      "answer": 0,
+      "explanation": "Sridhar Kandali composed 'Kankhowa' in the Vaishnavite tradition.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-292b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Books and Authors",
+      "difficulty": "hard",
+      "question": "'Lava-Kushar Yuddha' was composed by the pre-Sankari poet:",
+      "options": [
+        "Hema Saraswati",
+        "Kaviratna Saraswati",
+        "Rudra Kandali",
+        "Harihar Vipra"
+      ],
+      "answer": 3,
+      "explanation": "Harihar Vipra composed 'Lava-Kushar Yuddha' in the pre-Sankari period.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-293b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Books and Authors",
+      "difficulty": "hard",
+      "question": "'Jayadratha Vadha' is a work of:",
+      "options": [
+        "Hema Saraswati",
+        "Kaviratna Saraswati",
+        "Madhav Kandali",
+        "Harihar Vipra"
+      ],
+      "answer": 1,
+      "explanation": "Kaviratna Saraswati composed 'Jayadratha Vadha'.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-298b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Books and Authors",
+      "difficulty": "medium",
+      "question": "'Chenabar Sot' is a novel by:",
+      "options": [
+        "Anuradha Sarma Pujari",
+        "Mamoni Raisom Goswami",
+        "Nirupama Borgohain",
+        "Rita Chowdhury"
+      ],
+      "answer": 1,
+      "explanation": "Mamoni Raisom Goswami wrote 'Chenabar Sot'.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-300b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Books and Authors",
+      "difficulty": "hard",
+      "question": "'Felanee' is a novel by:",
+      "options": [
+        "Moushumi Kandali",
+        "Arupa Patangia Kalita",
+        "Rita Chowdhury",
+        "Mamoni Raisom Goswami"
+      ],
+      "answer": 1,
+      "explanation": "Arupa Patangia Kalita authored 'Felanee'.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-305b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Books and Authors",
+      "difficulty": "hard",
+      "question": "'Awahan' magazine was edited by:",
+      "options": [
+        "Ambikagiri Raichoudhury",
+        "Bezbaroa",
+        "Kamaleswar Chaliha",
+        "Dinanath Sharma"
+      ],
+      "answer": 3,
+      "explanation": "Dinanath Sharma edited the landmark magazine Awahan (started in 1929).",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-312b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Awards and Personalities",
+      "difficulty": "medium",
+      "question": "Who is called 'Deshbhakta' in Assam?",
+      "options": [
+        "Gopinath Bordoloi",
+        "Nabin Chandra Bordoloi",
+        "Kuladhar Chaliha",
+        "Tarun Ram Phukan"
+      ],
+      "answer": 3,
+      "explanation": "Tarun Ram Phukan is remembered as Deshbhakta.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-318b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Awards and Personalities",
+      "difficulty": "medium",
+      "question": "Who is called 'Agnikobi'?",
+      "options": [
+        "Raghunath Choudhary",
+        "Amulya Barua",
+        "Kamalakanta Bhattacharya",
+        "Ambikagiri Raichoudhury"
+      ],
+      "answer": 2,
+      "explanation": "Kamalakanta Bhattacharya is known as Agnikobi.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-321b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Awards and Personalities",
+      "difficulty": "hard",
+      "question": "'Bakul Bonor Kabi' is a title of:",
+      "options": [
+        "Chandra Kumar Agarwala",
+        "Raghunath Choudhary",
+        "Ananda Chandra Barua",
+        "Jatindra Nath Duara"
+      ],
+      "answer": 2,
+      "explanation": "Ananda Chandra Barua is known as Bakul Bonor Kabi.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-324b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "History and Heritage",
+      "difficulty": "hard",
+      "question": "The Nidhanpur copper plates were issued by:",
+      "options": [
+        "Harjaravarman",
+        "Brahmapala",
+        "Pushyavarman",
+        "Bhaskaravarman"
+      ],
+      "answer": 3,
+      "explanation": "Bhaskaravarman issued the Nidhanpur copper-plate grant in the 7th century CE.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-327b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "History and Heritage",
+      "difficulty": "hard",
+      "question": "Bamuni Hills ruins are located at:",
+      "options": [
+        "Goalpara",
+        "Tezpur",
+        "Diphu",
+        "Guwahati"
+      ],
+      "answer": 1,
+      "explanation": "Bamuni Hills archaeological ruins are in Tezpur.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-331b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "History and Heritage",
+      "difficulty": "medium",
+      "question": "The Kachari ruins are a heritage site in:",
+      "options": [
+        "Dhubri",
+        "Dimapur",
+        "Tezpur",
+        "Sivasagar"
+      ],
+      "answer": 1,
+      "explanation": "Dimapur contains historic Kachari monolith ruins.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-332b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "History and Heritage",
+      "difficulty": "hard",
+      "question": "Ambari, an archaeological site, is located in:",
+      "options": [
+        "Jorhat",
+        "Tezpur",
+        "Guwahati",
+        "Haflong"
+      ],
+      "answer": 2,
+      "explanation": "Ambari excavations in Guwahati yielded medieval sculptures and pottery.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-339b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "History and Heritage",
+      "difficulty": "medium",
+      "question": "Mula Gabharu is remembered for:",
+      "options": [
+        "Fighting against Turbak's invasion",
+        "Weaving Vrindavani Vastra",
+        "Writing Borgeet",
+        "Building Sivadol"
+      ],
+      "answer": 0,
+      "explanation": "Mula Gabharu fought against Turbak's invasion in the 16th century.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-344b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "History and Heritage",
+      "difficulty": "hard",
+      "question": "The Phulaguri Dhawa peasant uprising took place in:",
+      "options": [
+        "1857",
+        "1894",
+        "1861",
+        "1921"
+      ],
+      "answer": 2,
+      "explanation": "The Phulaguri Dhawa peasant uprising occurred in 1861 in Nagaon.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-345b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "History and Heritage",
+      "difficulty": "hard",
+      "question": "Patharughat, known for a peasant massacre in 1894, is in:",
+      "options": [
+        "Nagaon",
+        "Darrang",
+        "Barpeta",
+        "Kamrup"
+      ],
+      "answer": 1,
+      "explanation": "Patharughat is in Darrang district.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-354b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Art, Craft and GI",
+      "difficulty": "hard",
+      "question": "Sitalpati, a cool mat craft, is associated mainly with the:",
+      "options": [
+        "Karbi hills",
+        "Barak Valley and Goalpara region",
+        "Dhemaji",
+        "Majuli"
+      ],
+      "answer": 1,
+      "explanation": "Sitalpati mats are woven from murta cane in Barak Valley/Goalpara and Cooch Behar.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-355b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Art, Craft and GI",
+      "difficulty": "hard",
+      "question": "The Ahom-era royal brocade fabric with gold thread was called:",
+      "options": [
+        "Riha",
+        "Kingkhap",
+        "Gadu",
+        "Endi"
+      ],
+      "answer": 1,
+      "explanation": "Kingkhap was a rich brocade textile associated with royal/ceremonial attire.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-364b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Geography of Culture",
+      "difficulty": "hard",
+      "question": "Dirgheshwari Temple is in:",
+      "options": [
+        "Dhubri",
+        "Silchar",
+        "Sivasagar",
+        "North Guwahati"
+      ],
+      "answer": 3,
+      "explanation": "Dirgheshwari Temple stands on a hill in North Guwahati.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-365b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Geography of Culture",
+      "difficulty": "hard",
+      "question": "Bhubaneswar (Bhuban) Temple, a Shiva pilgrimage, is in:",
+      "options": [
+        "Kamrup",
+        "Sonitpur",
+        "Cachar",
+        "Tinsukia"
+      ],
+      "answer": 2,
+      "explanation": "Bhuban Mahadev Temple sits on the Bhuban hills in Cachar district.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-371b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Attire, Food and Customs",
+      "difficulty": "hard",
+      "question": "The Karbi traditional rice alcohol is called:",
+      "options": [
+        "Zou",
+        "Apong",
+        "Hor",
+        "Judima"
+      ],
+      "answer": 2,
+      "explanation": "Hor is the traditional Karbi rice beverage.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-376b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Attire, Food and Customs",
+      "difficulty": "hard",
+      "question": "'Tolani Biya' is a ritual marking:",
+      "options": [
+        "A house warming",
+        "A girl's attainment of puberty",
+        "A death anniversary",
+        "A child's first rice"
+      ],
+      "answer": 1,
+      "explanation": "Tolani Biya (Santi Biya) is a traditional Assamese rite marking puberty.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-379b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Music, Dance and Theatre",
+      "difficulty": "hard",
+      "question": "Which traditional Karbi wind instrument is a bamboo flute?",
+      "options": [
+        "Siphung",
+        "Pongsi",
+        "Gogona",
+        "Taal"
+      ],
+      "answer": 1,
+      "explanation": "Pongsi is the traditional Karbi bamboo flute (fixed from the Muri-option error in the draft).",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-380b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Music, Dance and Theatre",
+      "difficulty": "hard",
+      "question": "'Khram' is a drum used by the:",
+      "options": [
+        "Mising",
+        "Tiwa",
+        "Assamese Muslims",
+        "Dimasa"
+      ],
+      "answer": 3,
+      "explanation": "Khram is a traditional Dimasa drum.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-385b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Language, Religion and Tribes",
+      "difficulty": "hard",
+      "question": "The Moran community historically led which uprising along with Moamaria disciples?",
+      "options": [
+        "Phulaguri Dhawa",
+        "Patharughat revolt",
+        "Jaintia revolt",
+        "Moamaria rebellion"
+      ],
+      "answer": 3,
+      "explanation": "The Moamaria rebellion in the 18th century deeply impacted the Ahom kingdom.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-391b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Festivals and Traditions",
+      "difficulty": "hard",
+      "question": "The Karbi Youth Festival is held at:",
+      "options": [
+        "Sadiya",
+        "Haflong",
+        "Jagiroad",
+        "Taralangso"
+      ],
+      "answer": 3,
+      "explanation": "The Karbi Youth Festival takes place at Taralangso near Diphu.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-396b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Crafts and Attire",
+      "difficulty": "hard",
+      "question": "The traditional Bodo scarf-like upper garment worn by women is:",
+      "options": [
+        "Riha",
+        "Mekhela",
+        "Gadu",
+        "Jwmgra"
+      ],
+      "answer": 3,
+      "explanation": "Jwmgra is worn along with the Dokhona.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    },
+    {
+      "id": "adre-en-culture-399b",
+      "exam": "ADRE",
+      "subject": "Assam Culture",
+      "topic": "Crafts and Attire",
+      "difficulty": "medium",
+      "question": "The Jhumoir dance involving a record mass performance in February 2025 took place in:",
+      "options": [
+        "Jorhat",
+        "Tezpur",
+        "Guwahati",
+        "Dibrugarh"
+      ],
+      "answer": 2,
+      "explanation": "A mass Jhumoir performance took place at Sarusajai Stadium in Guwahati in February 2025.",
+      "source": "Original AxomPrep model question; independently authored for practice."
+    }
+  ]
+}
