@@ -5652,10 +5652,10 @@
       "difficulty": "medium",
       "question": "Agnigarh in Tezpur is associated with the legend of:",
       "options": [
-        "Sati Joymoti",
+        "Sati Joymoti and Gadadhar Singha",
         "Beula and Lakhindar",
         "Usha and Aniruddha",
-        "Chilarai"
+        "Sati Sadhani and Nityapal"
       ],
       "answer": 2,
       "explanation": "Banasura is said to have guarded Usha there.",
@@ -5669,10 +5669,10 @@
       "difficulty": "medium",
       "question": "The Kareng Ghar of the Ahoms stands at:",
       "options": [
-        "Maibang",
-        "Hajo",
+        "Charaideo",
+        "jorhat",
         "Garhgaon",
-        "Khaspur"
+        "Rangpur"
       ],
       "answer": 2,
       "explanation": "It was a royal palace.",
@@ -5729,23 +5729,7 @@
       "explanation": "It is near Dighalipukhuri.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-335",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "History and Heritage",
-      "difficulty": "medium",
-      "question": "The Battle of Saraighat (1671) was fought on the:",
-      "options": [
-        "Dikhow",
-        "Barak",
-        "Manas",
-        "Brahmaputra"
-      ],
-      "answer": 3,
-      "explanation": "Lachit Borphukan led the Ahoms.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+   
     {
       "id": "adre-en-culture-336",
       "exam": "ADRE",
@@ -5755,9 +5739,9 @@
       "question": "The Ahom capital Rangpur is near present-day:",
       "options": [
         "Sivasagar",
-        "Dhubri",
-        "Tezpur",
-        "Guwahati"
+        "Jorhat",
+        "Dibrugarh",
+        "Charaideo"
       ],
       "answer": 0,
       "explanation": "Rudra Singha developed it.",
@@ -5768,7 +5752,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "History and Heritage",
-      "difficulty": "hard",
+      "difficulty": "easy",
       "question": "The Ahom capital Charaideo was established by:",
       "options": [
         "Pratap Singha",
@@ -5797,23 +5781,7 @@
       "explanation": "She endured torture without revealing him.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-340",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "History and Heritage",
-      "difficulty": "medium",
-      "question": "Kanaklata Barua was martyred in 1942 at:",
-      "options": [
-        "Dhekiajuli",
-        "Gohpur",
-        "Barhampur",
-        "Sarupathar"
-      ],
-      "answer": 1,
-      "explanation": "She carried the national flag to the police station.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+   
     {
       "id": "adre-en-culture-341",
       "exam": "ADRE",
@@ -5822,7 +5790,7 @@
       "difficulty": "medium",
       "question": "Kushal Konwar was martyred in:",
       "options": [
-        "1931",
+        "1941",
         "1943",
         "1942",
         "1945"
@@ -5836,11 +5804,11 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "History and Heritage",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "Maniram Dewan was executed in:",
       "options": [
         "1861",
-        "1826",
+        "1860",
         "1857",
         "1858"
       ],
@@ -5853,13 +5821,13 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "History and Heritage",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "The Treaty of Yandabo was signed in:",
       "options": [
-        "1842",
+        "1822",
         "1826",
         "1824",
-        "1838"
+        "1828"
       ],
       "answer": 1,
       "explanation": "It brought Assam under British control.",
@@ -5916,29 +5884,13 @@
       "explanation": "Tezpur Litchi is GI tagged.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-349",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Art, Craft and GI",
-      "difficulty": "medium",
-      "question": "Kaji Nemu, declared Assam's state fruit, is a:",
-      "options": [
-        "Orange",
-        "Melon",
-        "Lemon",
-        "Plum"
-      ],
-      "answer": 2,
-      "explanation": "It was declared state fruit in 2024.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-350",
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Art, Craft and GI",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "The state flower of Assam is the:",
       "options": [
         "Lotus",
@@ -5955,7 +5907,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Art, Craft and GI",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "The state tree of Assam is the:",
       "options": [
         "Teak",
@@ -5972,7 +5924,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Art, Craft and GI",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "The state bird of Assam is the:",
       "options": [
         "Greater adjutant",
@@ -5984,74 +5936,10 @@
       "explanation": "It is called Deo Hanh.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-353",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Art, Craft and GI",
-      "difficulty": "medium",
-      "question": "The flower worn in the hair during Bohag Bihu dance is:",
-      "options": [
-        "Palash",
-        "Sewali",
-        "Togor",
-        "Kopou Phool"
-      ],
-      "answer": 3,
-      "explanation": "It is the foxtail orchid.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-356",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Art, Craft and GI",
-      "difficulty": "medium",
-      "question": "The traditional Assamese handloom is called:",
-      "options": [
-        "Dheki",
-        "Ural",
-        "Tat Xal",
-        "Chalani"
-      ],
-      "answer": 2,
-      "explanation": "Weaving is done on the tat.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-357",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Art, Craft and GI",
-      "difficulty": "medium",
-      "question": "The Dheki is used for:",
-      "options": [
-        "Pottery",
-        "Weaving",
-        "Fishing",
-        "Husking and pounding rice"
-      ],
-      "answer": 3,
-      "explanation": "It is a foot-operated pounder.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-358",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Art, Craft and GI",
-      "difficulty": "medium",
-      "question": "Jakoi and Khaloi are used for:",
-      "options": [
-        "Fishing and keeping fish",
-        "Ploughing",
-        "Music",
-        "Weaving"
-      ],
-      "answer": 0,
-      "explanation": "Both are bamboo items.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+  
+   
+    
+   
     {
       "id": "adre-en-culture-359",
       "exam": "ADRE",
@@ -6077,13 +5965,13 @@
       "difficulty": "medium",
       "question": "The Cultural Capital of Assam title is commonly given to:",
       "options": [
-        "Diphu",
+        "Jorhat",
         "Silchar",
         "Tezpur",
-        "Dhubri"
+        "Guwahati"
       ],
       "answer": 2,
-      "explanation": "Tezpur is linked with many cultural pioneers.",
+      "explanation": "Tezpur is most commonly called the cultural capital of Assam, though Jorhat also carries the label in many contexts.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
     {
@@ -6100,7 +5988,7 @@
         "Ajanta"
       ],
       "answer": 2,
-      "explanation": "They are known for stone carvings.",
+      "explanation": "The Madan Kamdev Temple is on Dewangiri hill .",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
     {
@@ -6111,10 +5999,10 @@
       "difficulty": "medium",
       "question": "The Basistha Ashram is located in:",
       "options": [
-        "Guwahati",
-        "Dergaon",
-        "Tezpur",
-        "Hajo"
+        "Sandhyachal Hills",
+        "Chitrachal Hill",
+        "Sarania Hill ",
+        "Monikut Hill"
       ],
       "answer": 0,
       "explanation": "It lies near the Meghalaya boundary.",
@@ -6146,7 +6034,7 @@
       "question": "Khaspur, a former Dimasa capital with ruins, is in:",
       "options": [
         "Cachar",
-        "Sivasagar",
+        "Hojai",
         "Dima Hasao",
         "Nagaon"
       ],
@@ -6154,40 +6042,8 @@
       "explanation": "It is near Silchar.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-367",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Attire, Food and Customs",
-      "difficulty": "medium",
-      "question": "The Assamese sour fish curry is commonly called:",
-      "options": [
-        "Khar",
-        "Pitika",
-        "Masor Tenga",
-        "Poita"
-      ],
-      "answer": 2,
-      "explanation": "Tenga means sour.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-368",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Attire, Food and Customs",
-      "difficulty": "medium",
-      "question": "'Pitika' is:",
-      "options": [
-        "A rice beer",
-        "A woven cloth",
-        "A mashed dish",
-        "A sweet cake"
-      ],
-      "answer": 2,
-      "explanation": "Aloo pitika is common.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
+    
     {
       "id": "adre-en-culture-369",
       "exam": "ADRE",
@@ -6239,74 +6095,9 @@
       "explanation": "It is served at festivals.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-373",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Attire, Food and Customs",
-      "difficulty": "medium",
-      "question": "The offering of tamul-paan in Assamese culture signifies:",
-      "options": [
-        "Harvest loss",
-        "Mourning only",
-        "Respect and invitation",
-        "Trade tax"
-      ],
-      "answer": 2,
-      "explanation": "Areca nut and betel leaf honour guests.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-374",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Attire, Food and Customs",
-      "difficulty": "medium",
-      "question": "The Assamese wedding ritual of bringing water for the bride's bath is:",
-      "options": [
-        "Pani Tola",
-        "Ath Mongola",
-        "Juroon",
-        "Khoba Khobi"
-      ],
-      "answer": 0,
-      "explanation": "Women sing while fetching water.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-375",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Attire, Food and Customs",
-      "difficulty": "medium",
-      "question": "The ceremony where the groom's family presents gifts to the bride before the wedding is:",
-      "options": [
-        "Daiyan Diya",
-        "Pani Tola",
-        "Ath Mongola",
-        "Juroon"
-      ],
-      "answer": 3,
-      "explanation": "The mother-in-law applies sendur.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-377",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Attire, Food and Customs",
-      "difficulty": "medium",
-      "question": "The first rice-feeding ceremony of a child is:",
-      "options": [
-        "Tolani Biya",
-        "Juroon",
-        "Sraddha",
-        "Annaprasan"
-      ],
-      "answer": 3,
-      "explanation": "It is a common life-cycle rite.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
+    
+    
     {
       "id": "adre-en-culture-378",
       "exam": "ADRE",
@@ -6341,23 +6132,7 @@
       "explanation": "Pongsi is the traditional Karbi bamboo flute.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-381",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Music, Dance and Theatre",
-      "difficulty": "medium",
-      "question": "Which instrument is made of a gourd and strings and used by wandering devotional singers?",
-      "options": [
-        "Taal",
-        "Pepa",
-        "Tokari",
-        "Toka"
-      ],
-      "answer": 2,
-      "explanation": "It accompanies Tokari Geet.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-382",
       "exam": "ADRE",
@@ -6409,74 +6184,8 @@
       "explanation": "They have village monasteries.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-386",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Language, Religion and Tribes",
-      "difficulty": "medium",
-      "question": "The Manipuri community of Assam is largely concentrated in:",
-      "options": [
-        "Dhemaji",
-        "Barak Valley",
-        "Darrang",
-        "Kokrajhar"
-      ],
-      "answer": 1,
-      "explanation": "Hojai also has Manipuri settlements.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-387",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Language, Religion and Tribes",
-      "difficulty": "hard",
-      "question": "The Hmar, Kuki and Zeme Naga communities are notably present in:",
-      "options": [
-        "Dima Hasao",
-        "Majuli",
-        "Dhubri",
-        "Nalbari"
-      ],
-      "answer": 0,
-      "explanation": "It is a diverse hill district.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-388",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Language, Religion and Tribes",
-      "difficulty": "medium",
-      "question": "The Karbi Anglong district headquarters and cultural centre is:",
-      "options": [
-        "Haflong",
-        "Diphu",
-        "Hamren",
-        "Bokajan"
-      ],
-      "answer": 1,
-      "explanation": "Karbi Youth Festival is held near Diphu.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-389",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Language, Religion and Tribes",
-      "difficulty": "medium",
-      "question": "The headquarters of Dima Hasao is:",
-      "options": [
-        "Maibang",
-        "Haflong",
-        "Diphu",
-        "Umrangso"
-      ],
-      "answer": 1,
-      "explanation": "Haflong is a hill town.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
+   
     {
       "id": "adre-en-culture-390",
       "exam": "ADRE",
@@ -6528,25 +6237,9 @@
       "explanation": "It coincides with Magh Bihu.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
+    
     {
       "id": "adre-en-culture-394",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Crafts and Attire",
-      "difficulty": "medium",
-      "question": "Bamboo and cane craft in Assam is especially used to make:",
-      "options": [
-        "Jaapi and baskets",
-        "Terracotta dolls",
-        "Silk yarn",
-        "Bell-metal plates"
-      ],
-      "answer": 0,
-      "explanation": "These are widespread household crafts.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-395",
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Crafts and Attire",
@@ -6563,7 +6256,7 @@
       "source": "Original AxomPrep model question; independently authored for practice."
     },
     {
-      "id": "adre-en-culture-397",
+      "id": "adre-en-culture-395",
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Crafts and Attire",
@@ -6595,40 +6288,9 @@
       "answer": 1,
       "explanation": "It is draped over the shoulders.",
       "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-399",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Crafts and Attire",
-      "difficulty": "medium",
-      "question": "The Jhumoir dance involving a record mass performance in 2025 took place in:",
-      "options": [
-        "Jorhat",
-        "Tezpur",
-        "Guwahati",
-        "Dibrugarh"
-      ],
-      "answer": 2,
-      "explanation": "About 8,000 dancers performed in February 2025.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-400",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Crafts and Attire",
-      "difficulty": "medium",
-      "question": "The traditional Assamese bell-metal dish with a stand used to serve betel nut is the:",
-      "options": [
-        "Kahi",
-        "Lota",
-        "Ban Bati",
-        "Bota"
-      ],
-      "answer": 3,
-      "explanation": "The bota holds tamul-paan.",
-      "source": "Original AxomPrep model question; independently authored for practice."
     }
+    
+   
+   
   ]
 }
