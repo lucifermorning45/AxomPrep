@@ -77,7 +77,7 @@
       "question": "Who composed the Naam Ghosha?",
       "options": [
         "Sankardev",
-        "Damodardev",
+        "Madahav Kandali",
         "Madhavdev",
         "Ananta Kandali"
       ],
@@ -113,7 +113,7 @@
         "Pali",
         "Brajavali",
         "Sadri",
-        "Ahom"
+        "Sanskrit"
       ],
       "answer": 1,
       "explanation": "Brajavali is an artificial literary language with Maithili and Assamese elements.",
@@ -170,23 +170,7 @@
       "explanation": "It was woven under Sankardev's guidance; a large piece is in the British Museum.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-012",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Neo-Vaishnavism",
-      "difficulty": "medium",
-      "question": "Sankardev's birthplace, Alipukhuri near Bardowa, is in which district?",
-      "options": [
-        "Nagaon",
-        "Sivasagar",
-        "Majuli",
-        "Barpeta"
-      ],
-      "answer": 0,
-      "explanation": "Bardowa in Nagaon is associated with his birth in 1449.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+
     {
       "id": "adre-en-culture-013",
       "exam": "ADRE",
@@ -209,7 +193,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Neo-Vaishnavism",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "question": "Which Majuli Satra is especially renowned for mask making?",
       "options": [
         "Auniati Satra",
@@ -226,7 +210,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Neo-Vaishnavism",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "question": "Who is called the father of Assamese prose?",
       "options": [
         "Sridhar Kandali",
@@ -246,7 +230,7 @@
       "difficulty": "medium",
       "question": "In which year did the Sangeet Natak Akademi recognise Sattriya as a classical dance?",
       "options": [
-        "1987",
+        "2001",
         "2004",
         "2000",
         "1995"
@@ -362,7 +346,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Performing Arts",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "Husori is best described as:",
       "options": [
         "A marriage song",
@@ -430,7 +414,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Performing Arts",
-      "difficulty": "medium",
+      "difficulty": "Hard",
       "question": "Oi Nitom is a folk song tradition of the:",
       "options": [
         "Mising",
@@ -566,7 +550,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Festivals",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "Kati Bihu is also known as:",
       "options": [
         "Rongali Bihu",
@@ -583,13 +567,13 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Festivals",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "Meji and Bhelaghar are associated with:",
       "options": [
-        "Kati Bihu",
+        "Kangali Bihu",
         "Ali-Ai-Ligang",
-        "Bohag Bihu",
-        "Magh Bihu"
+        "Rongali Bihu",
+        "Bhogali Bihu"
       ],
       "answer": 3,
       "explanation": "They are built for Uruka and burnt at Magh Bihu.",
@@ -600,7 +584,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Festivals",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "The first day of Rongali Bihu, falling on the last day of Chot, is:",
       "options": [
         "Tator Bihu",
@@ -705,9 +689,9 @@
       "difficulty": "medium",
       "question": "Jonbeel Mela, known for barter trade, is held in:",
       "options": [
-        "Dhubri district",
+        "Kokrajhar district",
         "Dhemaji district",
-        "Karbi Anglong district",
+        "Nagaon District",
         "Morigaon district"
       ],
       "answer": 3,
@@ -758,7 +742,7 @@
       "options": [
         "Dhubri district",
         "Barpeta district",
-        "Golaghat district",
+        "Goalpara district",
         "Nalbari district"
       ],
       "answer": 0,
@@ -770,7 +754,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Art and Craft",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "Which place is called the Manchester of Assam for silk weaving?",
       "options": [
         "Mirza",
@@ -787,7 +771,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Art and Craft",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "Which Assam silk is known for its natural golden sheen?",
       "options": [
         "Tussar",
@@ -957,7 +941,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Painting and Manuscripts",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "Hastividyarnava is a treatise on:",
       "options": [
         "Horses",
@@ -979,7 +963,7 @@
       "options": [
         "2023",
         "2021",
-        "2019",
+        "2025",
         "2024"
       ],
       "answer": 3,
@@ -991,7 +975,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Architecture and Heritage",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "Rang Ghar was built during the reign of:",
       "options": [
         "Gadadhar Singha",
@@ -1077,12 +1061,12 @@
       "subject": "Assam Culture",
       "topic": "Architecture and Heritage",
       "difficulty": "medium",
-      "question": "The Umananda Temple stands on an island in the:",
+      "question": "The Umananda Temple located on which hill :",
       "options": [
-        "Subansiri",
-        "Manas",
-        "Brahmaputra",
-        "Barak"
+        "Sarania Hill",
+        "Chitrachal Hill",
+        "Bhasmachal Hill",
+        "Monikut Hill"
       ],
       "answer": 2,
       "explanation": "Peacock Island is in the Brahmaputra at Guwahati.",
@@ -1096,7 +1080,7 @@
       "difficulty": "hard",
       "question": "The present Kamakhya temple was rebuilt in 1565 under:",
       "options": [
-        "Bhaskaravarman",
+        "Godadhar Singha",
         "Biswa Singha",
         "Rudra Singha",
         "Naranarayan"
@@ -1149,7 +1133,7 @@
       "options": [
         "1846",
         "1889",
-        "1872",
+        "1848",
         "1836"
       ],
       "answer": 0,
@@ -1165,7 +1149,7 @@
       "question": "The magazine Jonaki was first published in 1889 from:",
       "options": [
         "Guwahati",
-        "Tezpur",
+        "Sivasagar",
         "Jorhat",
         "Calcutta"
       ],
@@ -1195,7 +1179,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Literature",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "Who wrote 'Burhi Aair Sadhu'?",
       "options": [
         "Ambikagiri Raichoudhury",
@@ -1229,10 +1213,10 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Literature",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "The first president of the Asam Sahitya Sabha was:",
       "options": [
-        "Rajanikanta Bordoloi",
+        "Kaliram Medhi",
         "Chandradhar Barua",
         "Padmanath Gohain Baruah",
         "Lakshminath Bezbaroa"
@@ -1280,7 +1264,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Literature",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "Birendra Kumar Bhattacharya won the Jnanpith Award for:",
       "options": [
         "Mrityunjay",
@@ -1297,7 +1281,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Literature",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "The second Jnanpith laureate from Assam was:",
       "options": [
         "Navakanta Barua",
@@ -1343,40 +1327,7 @@
       "explanation": "Its release marks the birth of Assamese cinema.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-087",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Personalities and Cinema",
-      "difficulty": "medium",
-      "question": "Silpi Divas in Assam commemorates:",
-      "options": [
-        "Jyoti Prasad Agarwala",
-        "Phani Sarma",
-        "Bishnu Prasad Rabha",
-        "Bhupen Hazarika"
-      ],
-      "answer": 0,
-      "explanation": "It is observed on 17 January, his death anniversary.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-088",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Personalities and Cinema",
-      "difficulty": "medium",
-      "question": "Who is popularly known as Kalaguru?",
-      "options": [
-        "Jyoti Prasad Agarwala",
-        "Phani Sarma",
-        "Parvati Prasad Baruva",
-        "Bishnu Prasad Rabha"
-      ],
-      "answer": 3,
-      "explanation": "Rabha Divas is observed on 20 June.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-089",
       "exam": "ADRE",
@@ -1402,7 +1353,7 @@
       "difficulty": "medium",
       "question": "Bhupen Hazarika received the Dadasaheb Phalke Award for which year?",
       "options": [
-        "1977",
+        "2019",
         "2012",
         "2004",
         "1992"
@@ -1411,23 +1362,7 @@
       "explanation": "The award honours lifetime contribution to Indian cinema.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-091",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Culture Revision",
-      "difficulty": "medium",
-      "question": "The collection 'Kirtan Ghosha' is chiefly the work of:",
-      "options": [
-        "Ananta Kandali",
-        "Azan Fakir",
-        "Sankardev",
-        "Bhattadeva"
-      ],
-      "answer": 2,
-      "explanation": "It is a central scripture of Assamese Vaishnavism.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-092",
       "exam": "ADRE",
@@ -1531,23 +1466,6 @@
       "source": "Original AxomPrep model question; independently authored for practice."
     },
     {
-      "id": "adre-en-culture-099",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Culture Revision",
-      "difficulty": "medium",
-      "question": "The Bihu dance and drum performance that set Guinness World Records in 2023 was held in:",
-      "options": [
-        "Sivasagar",
-        "Dibrugarh",
-        "Jorhat",
-        "Guwahati"
-      ],
-      "answer": 3,
-      "explanation": "It took place at Sarusajai Stadium in April 2023.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
       "id": "adre-en-culture-100",
       "exam": "ADRE",
       "subject": "Assam Culture",
@@ -1572,7 +1490,7 @@
       "difficulty": "medium",
       "question": "Who wrote the novel 'Iyaruingam'?",
       "options": [
-        "Jogesh Das",
+        "Indira Goswami",
         "Syed Abdul Malik",
         "Birendra Kumar Bhattacharya",
         "Homen Borgohain"
@@ -1691,7 +1609,7 @@
       "difficulty": "medium",
       "question": "'Adha Lekha Dastabej' is the autobiography of:",
       "options": [
-        "Preeti Barua",
+        "Rita Chowdhury",
         "Nirupama Borgohain",
         "Nalinibala Devi",
         "Mamoni Raisom Goswami"
@@ -1927,10 +1845,10 @@
       "subject": "Assam Culture",
       "topic": "Authors and Books",
       "difficulty": "medium",
-      "question": "Nilmani Phookan was selected for which year's Jnanpith Award?",
+      "question": "Nilmani Phookan jr was selected for which year's Jnanpith Award?",
       "options": [
-        "2015",
-        "2000",
+        "2020",
+        "2024",
         "2023",
         "2021"
       ],
@@ -1944,7 +1862,7 @@
       "subject": "Assam Culture",
       "topic": "Authors and Books",
       "difficulty": "hard",
-      "question": "Nilmani Phookan received the Sahitya Akademi Award (1981) for:",
+      "question": "Nilmani Phookan jr received the Sahitya Akademi Award (1981) for:",
       "options": [
         "Kavita",
         "Nrityarata Prithivi",
