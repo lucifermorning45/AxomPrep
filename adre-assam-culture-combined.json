@@ -3687,23 +3687,7 @@
       "explanation": "Hor is the traditional Karbi rice beverage.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-376b",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Attire, Food and Customs",
-      "difficulty": "hard",
-      "question": "'Tolani Biya' is a ritual marking:",
-      "options": [
-        "A house warming",
-        "A girl's attainment of puberty",
-        "A death anniversary",
-        "A child's first rice"
-      ],
-      "answer": 1,
-      "explanation": "Tolani Biya (Santi Biya) is a traditional Assamese rite marking puberty.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-379b",
       "exam": "ADRE",
@@ -4487,23 +4471,7 @@
       "explanation": "Rabha areas lie in western Assam.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-264",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Festivals and Melas",
-      "difficulty": "medium",
-      "question": "Assamese month Bohag begins roughly in:",
-      "options": [
-        "Mid-July",
-        "Mid-January",
-        "Mid-October",
-        "Mid-April"
-      ],
-      "answer": 3,
-      "explanation": "It starts the Assamese year.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-265",
       "exam": "ADRE",
@@ -4512,12 +4480,12 @@
       "difficulty": "medium",
       "question": "Manuh Bihu falls on:",
       "options": [
-        "The last day of Ahin",
-        "The last day of Chot",
-        "The first day of Magh",
-        "The first day of Bohag"
+        "The last day of chot",
+        "The first day of Bohag",
+        "The second day of Bohag",
+        "The seventh day of Bohag"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "People bathe, wear new clothes and seek blessings.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
@@ -4589,23 +4557,7 @@
       "explanation": "It promoted conservation in Umrangso.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-273",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Festivals and Melas",
-      "difficulty": "medium",
-      "question": "Ras Mahotsav of Assam is most famous in:",
-      "options": [
-        "Majuli",
-        "Dhubri",
-        "Haflong",
-        "Hailakandi"
-      ],
-      "answer": 0,
-      "explanation": "Sattras stage Krishna's Raas.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-274",
       "exam": "ADRE",
@@ -4623,23 +4575,7 @@
       "explanation": "Nalbari's Raas draws large crowds.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-275",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Folk Theatre, Dance and Music",
-      "difficulty": "medium",
-      "question": "The main drum of Bihu is the:",
-      "options": [
-        "Dhol",
-        "Khram",
-        "Mridanga",
-        "Khol"
-      ],
-      "answer": 0,
-      "explanation": "It leads the Bihu rhythm.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-276",
       "exam": "ADRE",
@@ -4657,23 +4593,7 @@
       "explanation": "Taals are made of bell metal.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-277",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Folk Theatre, Dance and Music",
-      "difficulty": "medium",
-      "question": "The Bihu song-dance performed openly in fields is:",
-      "options": [
-        "Mukoli Bihu",
-        "Ojapali",
-        "Jeng Bihu",
-        "Bhaona"
-      ],
-      "answer": 0,
-      "explanation": "Mukoli means open.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-278",
       "exam": "ADRE",
@@ -4776,46 +4696,14 @@
       "explanation": "Holi is celebrated as Doul.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-285",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Folk Theatre, Dance and Music",
-      "difficulty": "medium",
-      "question": "Ankiya Bhaona was introduced by:",
-      "options": [
-        "Jyoti Prasad",
-        "Lakshminath Bezbaroa",
-        "Madhav Kandali",
-        "Sankardev"
-      ],
-      "answer": 3,
-      "explanation": "It is a one-act devotional theatre.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-287",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Folk Theatre, Dance and Music",
-      "difficulty": "hard",
-      "question": "The dance number performed by the Sutradhar belongs to:",
-      "options": [
-        "Gosai Prabesh",
-        "Mati Akhara",
-        "Sutradhari Nach",
-        "Deodhani"
-      ],
-      "answer": 2,
-      "explanation": "It opens the Bhaona.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
+   
     {
       "id": "adre-en-culture-288",
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Folk Theatre, Dance and Music",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "The Assamese singer Zubeen Garg made his debut album in 1992 titled:",
       "options": [
         "Pakhi",
