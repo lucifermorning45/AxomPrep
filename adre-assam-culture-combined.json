@@ -682,23 +682,7 @@
       "explanation": "The Tiwa-linked fair is held near Jagiroad.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-046",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Festivals",
-      "difficulty": "medium",
-      "question": "Ambubachi Mela is held at:",
-      "options": [
-        "Basistha",
-        "Kamakhya",
-        "Hayagriva Madhava",
-        "Umananda"
-      ],
-      "answer": 1,
-      "explanation": "It takes place at Kamakhya temple in Ahaar.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-048",
       "exam": "ADRE",
@@ -755,8 +739,8 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Art and Craft",
-      "difficulty": "easy",
-      "question": "Which Assam silk is known for its natural golden sheen?",
+      "difficulty": "medium",
+      "question": "Which Assam silk received GI registration in 2007?",
       "options": [
         "Tussar",
         "Muga",
@@ -764,7 +748,7 @@
         "Eri"
       ],
       "answer": 1,
-      "explanation": "Muga received GI registration in 2007.",
+      "explanation": "Muga silk is a rare, naturally golden-yellow variety of wild silk produced almost exclusively in Assam, India, known for its durability and shimmering sheen.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
     {
@@ -852,23 +836,7 @@
       "explanation": "Tokou leaves form the covering of the hat.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-057",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Art and Craft",
-      "difficulty": "medium",
-      "question": "The traditional offering tray on a stand made of bell metal or brass is:",
-      "options": [
-        "Xorai",
-        "Dunori",
-        "Bota",
-        "Kahi"
-      ],
-      "answer": 0,
-      "explanation": "The xorai is a symbol of respect.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-058",
       "exam": "ADRE",
@@ -1270,7 +1238,7 @@
       "options": [
         "Navakanta Barua",
         "Mamoni Raisom Goswami",
-        "Nilmani Phookan",
+        "Nilmani Phookan jr",
         "Saurabh Kumar Chaliha"
       ],
       "answer": 1,
@@ -2299,23 +2267,7 @@
       "explanation": "It is performed with the muri and khram.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-152",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Dance and Theatre",
-      "difficulty": "medium",
-      "question": "Which of these is a pure dance number of the Sattriya repertoire?",
-      "options": [
-        "Husori",
-        "Chali",
-        "Bagurumba",
-        "Jhumur"
-      ],
-      "answer": 1,
-      "explanation": "Chali is a graceful basic number.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-153",
       "exam": "ADRE",
@@ -2333,23 +2285,7 @@
       "explanation": "It is a folk theatre of western Assam.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-154",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Dance and Theatre",
-      "difficulty": "medium",
-      "question": "Putala Nach refers to:",
-      "options": [
-        "Sword dance",
-        "Drum dance",
-        "Puppet dance",
-        "Mask dance"
-      ],
-      "answer": 2,
-      "explanation": "Putala means doll or puppet.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-155",
       "exam": "ADRE",
@@ -2486,23 +2422,7 @@
       "explanation": "These floor exercises train dancers.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-164",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Music and Songs",
-      "difficulty": "medium",
-      "question": "Biya Naam are songs sung at:",
-      "options": [
-        "Harvesting",
-        "Weddings",
-        "Boat races",
-        "Funerals"
-      ],
-      "answer": 1,
-      "explanation": "Women sing them during wedding rituals.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-165",
       "exam": "ADRE",
@@ -2588,23 +2508,7 @@
       "explanation": "He was a celebrated exponent of Bihu and folk songs.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-170",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Music and Songs",
-      "difficulty": "medium",
-      "question": "'Sudha Kantha' is a title of:",
-      "options": [
-        "Khagen Mahanta",
-        "Jayanta Hazarika",
-        "Bhupen Hazarika",
-        "Rameshwar Pathak"
-      ],
-      "answer": 2,
-      "explanation": "It refers to his nectar-like voice.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+  
     {
       "id": "adre-en-culture-171",
       "exam": "ADRE",
@@ -2639,23 +2543,7 @@
       "explanation": "They follow raga-based singing.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-173",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Music and Songs",
-      "difficulty": "medium",
-      "question": "Tokari Geet takes its name from:",
-      "options": [
-        "A type of drum",
-        "A festival",
-        "A village",
-        "A stringed instrument"
-      ],
-      "answer": 3,
-      "explanation": "The tokari accompanies these devotional songs.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-174",
       "exam": "ADRE",
@@ -2700,11 +2588,11 @@
       "options": [
         "Sarbeswar Chakraborty",
         "Padum Barua",
-        "Prabin Bora",
+        "Jahnu Barua",
         "Nip Barua"
       ],
       "answer": 1,
-      "explanation": "It was released in 1976.",
+      "explanation": "It was released in 1976 adapted from the novel of the same name by Lakshmi Nandan Bora.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
     {
@@ -3202,23 +3090,6 @@
       "source": "Original AxomPrep model question; independently authored for practice."
     },
     {
-      "id": "adre-en-culture-218b",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Religion and Philosophy",
-      "difficulty": "medium",
-      "question": "The head of a Sattra is called the:",
-      "options": [
-        "Sutradhar",
-        "Burhagohain",
-        "Sattradhikar",
-        "Gaonburha"
-      ],
-      "answer": 2,
-      "explanation": "The Sattradhikar is the spiritual and administrative head of a Sattra.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
       "id": "adre-en-culture-219b",
       "exam": "ADRE",
       "subject": "Assam Culture",
@@ -3406,23 +3277,7 @@
       "explanation": "Hudum Puja is a traditional rain-invoking ritual in Goalpara/Koch Rajbongshi areas.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-267b",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Festivals and Melas",
-      "difficulty": "medium",
-      "question": "The community feast on the eve of Magh Bihu is called:",
-      "options": [
-        "Jolpan",
-        "Husori",
-        "Meji",
-        "Uruka"
-      ],
-      "answer": 3,
-      "explanation": "Uruka is the night of feasting before Magh (Bhogali) Bihu.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-269b",
       "exam": "ADRE",
@@ -3593,23 +3448,7 @@
       "explanation": "Dinanath Sharma edited the landmark magazine Awahan (started in 1929).",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-312b",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Awards and Personalities",
-      "difficulty": "medium",
-      "question": "Who is called 'Deshbhakta' in Assam?",
-      "options": [
-        "Gopinath Bordoloi",
-        "Nabin Chandra Bordoloi",
-        "Kuladhar Chaliha",
-        "Tarun Ram Phukan"
-      ],
-      "answer": 3,
-      "explanation": "Tarun Ram Phukan is remembered as Deshbhakta.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-318b",
       "exam": "ADRE",
@@ -3740,7 +3579,7 @@
         "1857",
         "1894",
         "1861",
-        "1921"
+        "1893"
       ],
       "answer": 2,
       "explanation": "The Phulaguri Dhawa peasant uprising occurred in 1861 in Nagaon.",
@@ -3811,7 +3650,7 @@
         "North Guwahati"
       ],
       "answer": 3,
-      "explanation": "Dirgheshwari Temple stands on a hill in North Guwahati.",
+      "explanation": "Built as a brick temple during the reign of Ahom king Swargadeo Siva Singha (supervised by Tarun Duwarah Barphukan).",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
     {
@@ -4137,23 +3976,7 @@
       "explanation": "Scriptures and relics are kept there.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-222",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Religion and Philosophy",
-      "difficulty": "medium",
-      "question": "Sankardev's chief disciple and successor was:",
-      "options": [
-        "Madhavdev",
-        "Harideva",
-        "Gopaldev",
-        "Damodardev"
-      ],
-      "answer": 0,
-      "explanation": "Madhavdev led the movement after him.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+   
     {
       "id": "adre-en-culture-225",
       "exam": "ADRE",
