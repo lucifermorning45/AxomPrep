@@ -529,40 +529,8 @@
       "explanation": "The khol is central to Borgeet and Bhaona.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-037",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Festivals",
-      "difficulty": "easy",
-      "question": "Kati Bihu is also known as:",
-      "options": [
-        "Rongali Bihu",
-        "Manuh Bihu",
-        "Kongali Bihu",
-        "Bhogali Bihu"
-      ],
-      "answer": 2,
-      "explanation": "Granaries are lean at this time, hence Kongali.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-038",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Festivals",
-      "difficulty": "easy",
-      "question": "Meji and Bhelaghar are associated with:",
-      "options": [
-        "Kangali Bihu",
-        "Ali-Ai-Ligang",
-        "Rongali Bihu",
-        "Bhogali Bihu"
-      ],
-      "answer": 3,
-      "explanation": "They are built for Uruka and burnt at Magh Bihu.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+  
+    
     {
       "id": "adre-en-culture-039",
       "exam": "ADRE",
@@ -1337,7 +1305,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Culture Revision",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "A Namghar is primarily used for:",
       "options": [
         "Community prayer and performance",
@@ -2388,23 +2356,7 @@
       "explanation": "Bor or Cho masks cover the whole body.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-162",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Dance and Theatre",
-      "difficulty": "hard",
-      "question": "A performance genre in which puppets present devotional stories is:",
-      "options": [
-        "Deodhani",
-        "Mati Akhara",
-        "Ojapali",
-        "Putala Bhaona"
-      ],
-      "answer": 3,
-      "explanation": "It combines puppetry with Bhaona narratives.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+ 
     {
       "id": "adre-en-culture-163",
       "exam": "ADRE",
@@ -2868,23 +2820,7 @@
       "explanation": "Its headquarters is now in Jorhat.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-196",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Institutions",
-      "difficulty": "medium",
-      "question": "Srimanta Sankaradeva Kalakshetra is located in:",
-      "options": [
-        "Barpeta",
-        "Guwahati",
-        "Majuli",
-        "Nagaon"
-      ],
-      "answer": 1,
-      "explanation": "The cultural complex is at Panjabari.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+  
     {
       "id": "adre-en-culture-197",
       "exam": "ADRE",
