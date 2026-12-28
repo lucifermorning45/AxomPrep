@@ -341,23 +341,7 @@
       "explanation": "Gumrag Soman is central to Ali-Ai-Ligang.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-024",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Performing Arts",
-      "difficulty": "easy",
-      "question": "Husori is best described as:",
-      "options": [
-        "A marriage song",
-        "A boat-race song",
-        "Group carol singing of Rongali Bihu",
-        "A harvest ritual of Kati Bihu"
-      ],
-      "answer": 2,
-      "explanation": "Husori parties visit households and offer blessings.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+   
     {
       "id": "adre-en-culture-025",
       "exam": "ADRE",
@@ -2927,40 +2911,7 @@
       "explanation": "It is part of traditional ceremonial attire.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-190",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Attire, Ornaments and Traditions",
-      "difficulty": "medium",
-      "question": "The motif-rich Gamosa presented to honour a guest is commonly called:",
-      "options": [
-        "Phulam Gamosa",
-        "Uka Gamosa",
-        "Tiyoni Gamosa",
-        "Anakota Gamosa"
-      ],
-      "answer": 0,
-      "explanation": "Phulam means flowered or woven with motifs.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-191",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Attire, Ornaments and Traditions",
-      "difficulty": "medium",
-      "question": "Jolpan in Assamese culture refers to:",
-      "options": [
-        "A traditional breakfast or snack",
-        "A silk loom",
-        "A boat",
-        "A wedding song"
-      ],
-      "answer": 0,
-      "explanation": "It often includes chira, muri, curd and jaggery.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-192",
       "exam": "ADRE",
@@ -3403,40 +3354,7 @@
       "explanation": "Sukreswar Temple on Itakhuli hill beside the Brahmaputra is dedicated to Lord Shiva.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-237b",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Religion and Philosophy",
-      "difficulty": "medium",
-      "question": "Ugratara Temple is located in:",
-      "options": [
-        "Guwahati",
-        "Sivasagar",
-        "Tezpur",
-        "Nagaon"
-      ],
-      "answer": 0,
-      "explanation": "Ugratara Temple is a Shakti shrine in Uzan Bazar, Guwahati.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "adre-en-culture-246b",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Tribes and Communities",
-      "difficulty": "medium",
-      "question": "The Sixth Schedule hill district formerly called North Cachar Hills is:",
-      "options": [
-        "Karbi Anglong",
-        "Hojai",
-        "Cachar",
-        "Dima Hasao"
-      ],
-      "answer": 3,
-      "explanation": "North Cachar Hills was renamed Dima Hasao in 2010.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-248b",
       "exam": "ADRE",
@@ -3565,7 +3483,7 @@
       "question": "Sattriya's two broad styles include Paurashik and:",
       "options": [
         "Raas only",
-        "Stri (feminine)",
+        "Stri",
         "Tandav Utsav",
         "Loka"
       ],
@@ -5363,7 +5281,7 @@
       "exam": "ADRE",
       "subject": "Assam Culture",
       "topic": "Awards and Personalities",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "question": "Who is known as 'Sahityarathi'?",
       "options": [
         "Benudhar Sharma",
@@ -5375,23 +5293,7 @@
       "explanation": "The title means charioteer of literature.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "adre-en-culture-313",
-      "exam": "ADRE",
-      "subject": "Assam Culture",
-      "topic": "Awards and Personalities",
-      "difficulty": "medium",
-      "question": "Who is honoured with the title 'Lokapriya'?",
-      "options": [
-        "Gopinath Bordoloi",
-        "Ambikagiri",
-        "Bimala Prasad Chaliha",
-        "Tarun Ram Phukan"
-      ],
-      "answer": 0,
-      "explanation": "He was Assam's first Chief Minister after independence.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "adre-en-culture-314",
       "exam": "ADRE",
