@@ -170,23 +170,7 @@
       "explanation": "Statement 3 is wrong: The tradition long predates British rule.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "apsc-en-culture-017",
-      "exam": "APSC",
-      "subject": "Assam Culture",
-      "topic": "Ancient Assam",
-      "difficulty": "hard",
-      "question": "With reference to the Charaideo Moidams, consider the following statements:\n1. They are linked with Tai Ahom royal burial practice.\n2. They were inscribed by UNESCO in the cultural category.\n3. They were inscribed as India's first mixed World Heritage Site.\nWhich of the statements given above are correct?",
-      "options": [
-        "1 and 3 only",
-        "2 only",
-        "1 and 2 only",
-        "3 only"
-      ],
-      "answer": 2,
-      "explanation": "Statement 3 is wrong: Khangchendzonga is India's mixed site; the Moidams are cultural.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "apsc-en-culture-018",
       "exam": "APSC",
@@ -958,11 +942,11 @@
       "subject": "Assam Culture",
       "topic": "Literature",
       "difficulty": "hard",
-      "question": "Consider the following pairs (work with genre):\n1. Burhi Aair Sadhu : Dictionary\n2. Mor Jiwan Sonwaran : Autobiography\n3. Katha Guru Charit : Hagiography\n4. Hemkosh : Folk tales\nHow many of the pairs given above are correctly matched?",
+      "question": "Consider the following pairs (work with genre):\n1. Burhi Aair Sadhu : Folk tales\n2. Mor Jiwan Sonwaran : Autobiography\n3. Katha Guru Charit : Hagiography\n4. Hemkosh : Dictionary\nHow many of the pairs given above are correctly matched?",
       "options": [
         "Only three pairs",
         "Only one pair",
-        "None of the pairs",
+        "all of the pairs",
         "Only two pairs"
       ],
       "answer": 3,
@@ -1072,40 +1056,6 @@
       "source": "Original AxomPrep model question; independently authored for practice."
     },
     {
-      "id": "apsc-en-culture-084",
-      "exam": "APSC",
-      "subject": "Assam Culture",
-      "topic": "Religious Heritage",
-      "difficulty": "hard",
-      "question": "Consider the following pairs-based statements on shrines:\n1. Hayagriva Madhava temple is at Hajo.\n2. Poa Mecca is at Hajo.\n3. Umananda is on a river island at Guwahati.\n4. Ugratara temple is at Tezpur.\nWhich of the statements given above are correct?",
-      "options": [
-        "1 and 4 only",
-        "1, 2 and 3 only",
-        "3 and 4 only",
-        "1, 3 and 4 only"
-      ],
-      "answer": 1,
-      "explanation": "Statement 4 is wrong: Ugratara temple is in Guwahati.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
-      "id": "apsc-en-culture-085",
-      "exam": "APSC",
-      "subject": "Assam Culture",
-      "topic": "Religious Heritage",
-      "difficulty": "hard",
-      "question": "Consider the following statements about Kamakhya:\n1. It is located on Nilachal Hill.\n2. Ambubachi Mela is held there.\n3. Its present form owes much to Koch reconstruction.\n4. Its principal worship centres on an idol of Vishnu.\nWhich of the statements given above are correct?",
-      "options": [
-        "2 and 3 only",
-        "2 and 4 only",
-        "1 and 3 only",
-        "1, 2 and 3 only"
-      ],
-      "answer": 3,
-      "explanation": "Statement 4 is wrong: It is a Shakti shrine with no anthropomorphic main idol.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
-    {
       "id": "apsc-en-culture-086",
       "exam": "APSC",
       "subject": "Assam Culture",
@@ -1139,23 +1089,7 @@
       "explanation": "Correct pairs: Bathou - Siju plant; Eka Sarana - Namghar; Tai Buddhists - Poi Sangken; Sikhs - Dhubri Gurdwara.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "apsc-en-culture-088",
-      "exam": "APSC",
-      "subject": "Assam Culture",
-      "topic": "Musical Instruments",
-      "difficulty": "hard",
-      "question": "Consider the following statements:\n1. Pepa is made with buffalo horn.\n2. Gogona is a jaw harp.\n3. Toka is a bamboo clapper.\n4. Khol is a bowed string instrument.\nWhich of the statements given above are correct?",
-      "options": [
-        "1 and 4 only",
-        "1 and 2 only",
-        "3 and 4 only",
-        "1, 2 and 3 only"
-      ],
-      "answer": 3,
-      "explanation": "Statement 4 is wrong: Khol is a drum.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+  
     {
       "id": "apsc-en-culture-089",
       "exam": "APSC",
@@ -1292,23 +1226,7 @@
       "explanation": "Correct pairs: Sualkuchi - Silk textiles; Sarthebari - Bell metal; Asharikandi - Terracotta; Hajo - Brass metalwork.",
       "source": "Original AxomPrep model question; independently authored for practice."
     },
-    {
-      "id": "apsc-en-culture-098",
-      "exam": "APSC",
-      "subject": "Assam Culture",
-      "topic": "Craft",
-      "difficulty": "hard",
-      "question": "Assertion (A): Sualkuchi is a major centre of Assam's silk industry.\nReason (R): It is associated with a long weaving tradition.\nSelect the correct answer.",
-      "options": [
-        "Both A and R are true and R is the correct explanation of A",
-        "Both A and R are true but R is not the correct explanation of A",
-        "A is true but R is false",
-        "A is false but R is true"
-      ],
-      "answer": 0,
-      "explanation": "The weaving tradition underlies its importance.",
-      "source": "Original AxomPrep model question; independently authored for practice."
-    },
+    
     {
       "id": "apsc-en-culture-099",
       "exam": "APSC",
