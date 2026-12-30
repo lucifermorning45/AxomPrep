@@ -17,7 +17,7 @@ const BANK_FILES = [
   { url: './assam-adre-final-mix-pack-en.json', prefix: 'b13' },
   { url: './national-gs-english-power-pack-en.json', prefix: 'b14' },
   { url: './adre-assam-culture-combined.json', prefix: 'culturecomb' },
-  { url: './apsc-assam-culture-100-en-clean.json', prefix: 'apsc-cult' }
+  { url: './apsc-assam-culture-100-en-clean-v2.json', prefix: 'apsc-cult' }
 ];
 const STORAGE_PROGRESS = 'axomprep_progress_v2';
 const STORAGE_SAVED = 'axomprep_saved_ids_v1';
